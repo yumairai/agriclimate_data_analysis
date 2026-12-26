@@ -1,0 +1,4 @@
+Komoditas,Baris,Wilayah_unik,Tahun,Tahun_tersedia,Baris_tanpa_kode,Tahun_tidak_valid,Duplikat_nama_tahun,Yield_kosong,Yield_format_rusak (titik berulang),Luas_Panen_terisi,Produksi_terisi
+Padi,190,28,2015-2025 (7 tahun),"2015, 2016, 2017, 2018, 2019, 2020, 2025",28,0,0,0,0,28,28
+Jagung,243,27,2015-2024 (9 tahun),"2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024",27,0,0,0,0,0,0
+Cabai Rawit,216,27,2018-2025 (8 tahun),"2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025",0,0,0,0,0,0,0

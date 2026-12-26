@@ -1,0 +1,1441 @@
+Komoditas,Skenario,Model,FiturSet,Tahun,W,Fase,y,pred
+Jagung,utama,Nol,-,2015,BOGOR,El Nino,-21.512,0.0
+Jagung,utama,Nol,-,2015,SUKABUMI,El Nino,-6.803,0.0
+Jagung,utama,Nol,-,2015,CIANJUR,El Nino,-3.707,0.0
+Jagung,utama,Nol,-,2015,GARUT,El Nino,-5.433,0.0
+Jagung,utama,Nol,-,2015,TASIKMALAYA,El Nino,-4.883,0.0
+Jagung,utama,Nol,-,2015,CIAMIS,El Nino,-15.198,0.0
+Jagung,utama,Nol,-,2015,KUNINGAN,El Nino,4.181,0.0
+Jagung,utama,Nol,-,2015,CIREBON,El Nino,-4.327,0.0
+Jagung,utama,Nol,-,2015,MAJALENGKA,El Nino,-5.546,0.0
+Jagung,utama,Nol,-,2015,SUMEDANG,El Nino,-3.138,0.0
+Jagung,utama,Nol,-,2015,INDRAMAYU,El Nino,-10.205,0.0
+Jagung,utama,Nol,-,2015,SUBANG,El Nino,9.323,0.0
+Jagung,utama,Nol,-,2015,PURWAKARTA,El Nino,-17.426,0.0
+Jagung,utama,Nol,-,2015,KARAWANG,El Nino,-36.905,0.0
+Jagung,utama,Nol,-,2015,BANDUNG BARAT,El Nino,-34.348,0.0
+Jagung,utama,Nol,-,2015,PANGANDARAN,El Nino,-46.335,0.0
+Jagung,utama,Nol,-,2015,KOTA BANJAR,El Nino,0.044,0.0
+Jagung,utama,Rata-rata global,-,2015,BOGOR,El Nino,-21.512,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,SUKABUMI,El Nino,-6.803,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,CIANJUR,El Nino,-3.707,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,GARUT,El Nino,-5.433,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,TASIKMALAYA,El Nino,-4.883,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,CIAMIS,El Nino,-15.198,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,KUNINGAN,El Nino,4.181,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,CIREBON,El Nino,-4.327,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,MAJALENGKA,El Nino,-5.546,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,SUMEDANG,El Nino,-3.138,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,INDRAMAYU,El Nino,-10.205,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,SUBANG,El Nino,9.323,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,PURWAKARTA,El Nino,-17.426,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,KARAWANG,El Nino,-36.905,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,BANDUNG BARAT,El Nino,-34.348,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,PANGANDARAN,El Nino,-46.335,0.02850387596899233
+Jagung,utama,Rata-rata global,-,2015,KOTA BANJAR,El Nino,0.044,0.02850387596899233
+Jagung,utama,Rata-rata per wilayah,-,2015,BOGOR,El Nino,-21.512,0.0038333333333335773
+Jagung,utama,Rata-rata per wilayah,-,2015,SUKABUMI,El Nino,-6.803,-0.00037500000000012523
+Jagung,utama,Rata-rata per wilayah,-,2015,CIANJUR,El Nino,-3.707,0.014874999999999972
+Jagung,utama,Rata-rata per wilayah,-,2015,GARUT,El Nino,-5.433,0.004500000000000032
+Jagung,utama,Rata-rata per wilayah,-,2015,TASIKMALAYA,El Nino,-4.883,0.0
+Jagung,utama,Rata-rata per wilayah,-,2015,CIAMIS,El Nino,-15.198,0.0030000000000000027
+Jagung,utama,Rata-rata per wilayah,-,2015,KUNINGAN,El Nino,4.181,-0.019375000000000142
+Jagung,utama,Rata-rata per wilayah,-,2015,CIREBON,El Nino,-4.327,0.0033749999999998503
+Jagung,utama,Rata-rata per wilayah,-,2015,MAJALENGKA,El Nino,-5.546,0.0003749999999999032
+Jagung,utama,Rata-rata per wilayah,-,2015,SUMEDANG,El Nino,-3.138,0.0
+Jagung,utama,Rata-rata per wilayah,-,2015,INDRAMAYU,El Nino,-10.205,0.024249999999999883
+Jagung,utama,Rata-rata per wilayah,-,2015,SUBANG,El Nino,9.323,0.07074999999999965
+Jagung,utama,Rata-rata per wilayah,-,2015,PURWAKARTA,El Nino,-17.426,0.00016666666666672233
+Jagung,utama,Rata-rata per wilayah,-,2015,KARAWANG,El Nino,-36.905,0.037666666666666515
+Jagung,utama,Rata-rata per wilayah,-,2015,BANDUNG BARAT,El Nino,-34.348,0.0
+Jagung,utama,Rata-rata per wilayah,-,2015,PANGANDARAN,El Nino,-46.335,0.0004285714285713179
+Jagung,utama,Rata-rata per wilayah,-,2015,KOTA BANJAR,El Nino,0.044,0.32662499999999994
+Jagung,utama,Median per wilayah,-,2015,BOGOR,El Nino,-21.512,-3.4484999999999997
+Jagung,utama,Median per wilayah,-,2015,SUKABUMI,El Nino,-6.803,-0.23700000000000002
+Jagung,utama,Median per wilayah,-,2015,CIANJUR,El Nino,-3.707,3.6885000000000003
+Jagung,utama,Median per wilayah,-,2015,GARUT,El Nino,-5.433,1.6345
+Jagung,utama,Median per wilayah,-,2015,TASIKMALAYA,El Nino,-4.883,0.3095
+Jagung,utama,Median per wilayah,-,2015,CIAMIS,El Nino,-15.198,1.5839999999999999
+Jagung,utama,Median per wilayah,-,2015,KUNINGAN,El Nino,4.181,-2.1635
+Jagung,utama,Median per wilayah,-,2015,CIREBON,El Nino,-4.327,2.2115
+Jagung,utama,Median per wilayah,-,2015,MAJALENGKA,El Nino,-5.546,0.98
+Jagung,utama,Median per wilayah,-,2015,SUMEDANG,El Nino,-3.138,-1.9815
+Jagung,utama,Median per wilayah,-,2015,INDRAMAYU,El Nino,-10.205,2.6995
+Jagung,utama,Median per wilayah,-,2015,SUBANG,El Nino,9.323,-3.4005
+Jagung,utama,Median per wilayah,-,2015,PURWAKARTA,El Nino,-17.426,0.5455
+Jagung,utama,Median per wilayah,-,2015,KARAWANG,El Nino,-36.905,0.911
+Jagung,utama,Median per wilayah,-,2015,BANDUNG BARAT,El Nino,-34.348,3.8415
+Jagung,utama,Median per wilayah,-,2015,PANGANDARAN,El Nino,-46.335,5.157
+Jagung,utama,Median per wilayah,-,2015,KOTA BANJAR,El Nino,0.044,0.8074999999999999
+Jagung,utama,Ridge,ENSO saja,2015,BOGOR,El Nino,-21.512,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,SUKABUMI,El Nino,-6.803,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,CIANJUR,El Nino,-3.707,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,GARUT,El Nino,-5.433,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,TASIKMALAYA,El Nino,-4.883,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,CIAMIS,El Nino,-15.198,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,KUNINGAN,El Nino,4.181,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,CIREBON,El Nino,-4.327,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,MAJALENGKA,El Nino,-5.546,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,SUMEDANG,El Nino,-3.138,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,INDRAMAYU,El Nino,-10.205,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,SUBANG,El Nino,9.323,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,PURWAKARTA,El Nino,-17.426,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,KARAWANG,El Nino,-36.905,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,BANDUNG BARAT,El Nino,-34.348,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,PANGANDARAN,El Nino,-46.335,-0.4886403232616909
+Jagung,utama,Ridge,ENSO saja,2015,KOTA BANJAR,El Nino,0.044,-0.4886403232616909
+Jagung,utama,Ridge,Iklim lokal,2015,BOGOR,El Nino,-21.512,-4.374680143596119
+Jagung,utama,Ridge,Iklim lokal,2015,SUKABUMI,El Nino,-6.803,-2.9473779384773273
+Jagung,utama,Ridge,Iklim lokal,2015,CIANJUR,El Nino,-3.707,-3.9690039255223732
+Jagung,utama,Ridge,Iklim lokal,2015,GARUT,El Nino,-5.433,-4.45350979786197
+Jagung,utama,Ridge,Iklim lokal,2015,TASIKMALAYA,El Nino,-4.883,-4.4411260040823635
+Jagung,utama,Ridge,Iklim lokal,2015,CIAMIS,El Nino,-15.198,-3.9325232909965946
+Jagung,utama,Ridge,Iklim lokal,2015,KUNINGAN,El Nino,4.181,-2.310485212299527
+Jagung,utama,Ridge,Iklim lokal,2015,CIREBON,El Nino,-4.327,-1.0419182200447712
+Jagung,utama,Ridge,Iklim lokal,2015,MAJALENGKA,El Nino,-5.546,-2.1364307762122
+Jagung,utama,Ridge,Iklim lokal,2015,SUMEDANG,El Nino,-3.138,-3.1249542349629733
+Jagung,utama,Ridge,Iklim lokal,2015,INDRAMAYU,El Nino,-10.205,-1.5469779533182635
+Jagung,utama,Ridge,Iklim lokal,2015,SUBANG,El Nino,9.323,-3.033703187923706
+Jagung,utama,Ridge,Iklim lokal,2015,PURWAKARTA,El Nino,-17.426,-3.8963763234148487
+Jagung,utama,Ridge,Iklim lokal,2015,KARAWANG,El Nino,-36.905,-3.9522458082698977
+Jagung,utama,Ridge,Iklim lokal,2015,BANDUNG BARAT,El Nino,-34.348,-4.313690563381595
+Jagung,utama,Ridge,Iklim lokal,2015,PANGANDARAN,El Nino,-46.335,-3.3125075684986562
+Jagung,utama,Ridge,Iklim lokal,2015,KOTA BANJAR,El Nino,0.044,-3.2393097188235944
+Jagung,utama,Ridge,Iklim+ENSO,2015,BOGOR,El Nino,-21.512,3.334488673266188
+Jagung,utama,Ridge,Iklim+ENSO,2015,SUKABUMI,El Nino,-6.803,5.982501775655857
+Jagung,utama,Ridge,Iklim+ENSO,2015,CIANJUR,El Nino,-3.707,4.223866307592452
+Jagung,utama,Ridge,Iklim+ENSO,2015,GARUT,El Nino,-5.433,3.5043832557868626
+Jagung,utama,Ridge,Iklim+ENSO,2015,TASIKMALAYA,El Nino,-4.883,3.344123231399813
+Jagung,utama,Ridge,Iklim+ENSO,2015,CIAMIS,El Nino,-15.198,4.198015988867471
+Jagung,utama,Ridge,Iklim+ENSO,2015,KUNINGAN,El Nino,4.181,7.152177768807362
+Jagung,utama,Ridge,Iklim+ENSO,2015,CIREBON,El Nino,-4.327,9.373118737259718
+Jagung,utama,Ridge,Iklim+ENSO,2015,MAJALENGKA,El Nino,-5.546,7.434006660765285
+Jagung,utama,Ridge,Iklim+ENSO,2015,SUMEDANG,El Nino,-3.138,5.753448805257703
+Jagung,utama,Ridge,Iklim+ENSO,2015,INDRAMAYU,El Nino,-10.205,8.454699667512404
+Jagung,utama,Ridge,Iklim+ENSO,2015,SUBANG,El Nino,9.323,5.8334199941975315
+Jagung,utama,Ridge,Iklim+ENSO,2015,PURWAKARTA,El Nino,-17.426,4.334136743395122
+Jagung,utama,Ridge,Iklim+ENSO,2015,KARAWANG,El Nino,-36.905,4.180271659386886
+Jagung,utama,Ridge,Iklim+ENSO,2015,BANDUNG BARAT,El Nino,-34.348,3.4857340382530495
+Jagung,utama,Ridge,Iklim+ENSO,2015,PANGANDARAN,El Nino,-46.335,5.465905210210998
+Jagung,utama,Ridge,Iklim+ENSO,2015,KOTA BANJAR,El Nino,0.044,5.380219139285609
+Jagung,utama,EBM sederhana,ENSO saja,2015,BOGOR,El Nino,-21.512,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,SUKABUMI,El Nino,-6.803,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,CIANJUR,El Nino,-3.707,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,GARUT,El Nino,-5.433,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,TASIKMALAYA,El Nino,-4.883,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,CIAMIS,El Nino,-15.198,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,KUNINGAN,El Nino,4.181,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,CIREBON,El Nino,-4.327,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,MAJALENGKA,El Nino,-5.546,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,SUMEDANG,El Nino,-3.138,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,INDRAMAYU,El Nino,-10.205,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,SUBANG,El Nino,9.323,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,PURWAKARTA,El Nino,-17.426,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,KARAWANG,El Nino,-36.905,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,BANDUNG BARAT,El Nino,-34.348,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,PANGANDARAN,El Nino,-46.335,-2.3035458486487217
+Jagung,utama,EBM sederhana,ENSO saja,2015,KOTA BANJAR,El Nino,0.044,-2.3035458486487217
+Jagung,utama,EBM sederhana,Iklim lokal,2015,BOGOR,El Nino,-21.512,-8.648448412048673
+Jagung,utama,EBM sederhana,Iklim lokal,2015,SUKABUMI,El Nino,-6.803,-4.727008091385037
+Jagung,utama,EBM sederhana,Iklim lokal,2015,CIANJUR,El Nino,-3.707,-4.955853891605346
+Jagung,utama,EBM sederhana,Iklim lokal,2015,GARUT,El Nino,-5.433,-4.196069281929341
+Jagung,utama,EBM sederhana,Iklim lokal,2015,TASIKMALAYA,El Nino,-4.883,-4.167049724137172
+Jagung,utama,EBM sederhana,Iklim lokal,2015,CIAMIS,El Nino,-15.198,-5.6094557862580645
+Jagung,utama,EBM sederhana,Iklim lokal,2015,KUNINGAN,El Nino,4.181,-0.111858020781749
+Jagung,utama,EBM sederhana,Iklim lokal,2015,CIREBON,El Nino,-4.327,1.8990007002792542
+Jagung,utama,EBM sederhana,Iklim lokal,2015,MAJALENGKA,El Nino,-5.546,-0.32890208091624307
+Jagung,utama,EBM sederhana,Iklim lokal,2015,SUMEDANG,El Nino,-3.138,-4.023419900184457
+Jagung,utama,EBM sederhana,Iklim lokal,2015,INDRAMAYU,El Nino,-10.205,-1.0346092854276558
+Jagung,utama,EBM sederhana,Iklim lokal,2015,SUBANG,El Nino,9.323,-3.191464996528553
+Jagung,utama,EBM sederhana,Iklim lokal,2015,PURWAKARTA,El Nino,-17.426,-7.1540247731231705
+Jagung,utama,EBM sederhana,Iklim lokal,2015,KARAWANG,El Nino,-36.905,-8.897398250385722
+Jagung,utama,EBM sederhana,Iklim lokal,2015,BANDUNG BARAT,El Nino,-34.348,-6.714179727755008
+Jagung,utama,EBM sederhana,Iklim lokal,2015,PANGANDARAN,El Nino,-46.335,-1.5507274196949012
+Jagung,utama,EBM sederhana,Iklim lokal,2015,KOTA BANJAR,El Nino,0.044,-4.745022154171018
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,BOGOR,El Nino,-21.512,-7.855970069875066
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,SUKABUMI,El Nino,-6.803,-4.554499960899234
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,CIANJUR,El Nino,-3.707,-4.710235549111357
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,GARUT,El Nino,-5.433,-4.441747389553881
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,TASIKMALAYA,El Nino,-4.883,-4.1190328204084725
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,CIAMIS,El Nino,-15.198,-5.395148258120612
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,KUNINGAN,El Nino,4.181,-0.9352921820401798
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,CIREBON,El Nino,-4.327,0.4198535544975439
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,MAJALENGKA,El Nino,-5.546,-1.190683588218203
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,SUMEDANG,El Nino,-3.138,-4.092427204265117
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,INDRAMAYU,El Nino,-10.205,-1.8522287270946587
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,SUBANG,El Nino,9.323,-3.2761392047038997
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,PURWAKARTA,El Nino,-17.426,-6.705560458071056
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,KARAWANG,El Nino,-36.905,-8.304955957421893
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,BANDUNG BARAT,El Nino,-34.348,-6.204413253302408
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,PANGANDARAN,El Nino,-46.335,-1.6448458145863472
+Jagung,utama,EBM sederhana,Iklim+ENSO,2015,KOTA BANJAR,El Nino,0.044,-4.712374546036733
+Jagung,utama,Nol,-,2016,BOGOR,Netral,17.914,0.0
+Jagung,utama,Nol,-,2016,SUKABUMI,Netral,0.528,0.0
+Jagung,utama,Nol,-,2016,CIANJUR,Netral,4.39,0.0
+Jagung,utama,Nol,-,2016,GARUT,Netral,7.463,0.0
+Jagung,utama,Nol,-,2016,TASIKMALAYA,Netral,3.947,0.0
+Jagung,utama,Nol,-,2016,CIAMIS,Netral,34.533,0.0
+Jagung,utama,Nol,-,2016,KUNINGAN,Netral,3.349,0.0
+Jagung,utama,Nol,-,2016,CIREBON,Netral,1.439,0.0
+Jagung,utama,Nol,-,2016,MAJALENGKA,Netral,10.777,0.0
+Jagung,utama,Nol,-,2016,SUMEDANG,Netral,8.404,0.0
+Jagung,utama,Nol,-,2016,INDRAMAYU,Netral,10.132,0.0
+Jagung,utama,Nol,-,2016,SUBANG,Netral,11.624,0.0
+Jagung,utama,Nol,-,2016,PURWAKARTA,Netral,13.33,0.0
+Jagung,utama,Nol,-,2016,KARAWANG,Netral,33.072,0.0
+Jagung,utama,Nol,-,2016,BANDUNG BARAT,Netral,40.014,0.0
+Jagung,utama,Nol,-,2016,PANGANDARAN,Netral,32.003,0.0
+Jagung,utama,Nol,-,2016,KOTA BANJAR,Netral,11.968,0.0
+Jagung,utama,Rata-rata global,-,2016,BOGOR,Netral,17.914,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,SUKABUMI,Netral,0.528,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,CIANJUR,Netral,4.39,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,GARUT,Netral,7.463,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,TASIKMALAYA,Netral,3.947,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,CIAMIS,Netral,34.533,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,KUNINGAN,Netral,3.349,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,CIREBON,Netral,1.439,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,MAJALENGKA,Netral,10.777,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,SUMEDANG,Netral,8.404,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,INDRAMAYU,Netral,10.132,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,SUBANG,Netral,11.624,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,PURWAKARTA,Netral,13.33,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,KARAWANG,Netral,33.072,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,BANDUNG BARAT,Netral,40.014,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,PANGANDARAN,Netral,32.003,0.00915503875968993
+Jagung,utama,Rata-rata global,-,2016,KOTA BANJAR,Netral,11.968,0.00915503875968993
+Jagung,utama,Rata-rata per wilayah,-,2016,BOGOR,Netral,17.914,-0.03416666666666698
+Jagung,utama,Rata-rata per wilayah,-,2016,SUKABUMI,Netral,0.528,-0.00012500000000015277
+Jagung,utama,Rata-rata per wilayah,-,2016,CIANJUR,Netral,4.39,0.006624999999999659
+Jagung,utama,Rata-rata per wilayah,-,2016,GARUT,Netral,7.463,0.00025000000000005573
+Jagung,utama,Rata-rata per wilayah,-,2016,TASIKMALAYA,Netral,3.947,0.00012500000000004174
+Jagung,utama,Rata-rata per wilayah,-,2016,CIAMIS,Netral,34.533,-0.002124999999999847
+Jagung,utama,Rata-rata per wilayah,-,2016,KUNINGAN,Netral,3.349,-0.015374999999999917
+Jagung,utama,Rata-rata per wilayah,-,2016,CIREBON,Netral,1.439,0.0007500000000000284
+Jagung,utama,Rata-rata per wilayah,-,2016,MAJALENGKA,Netral,10.777,0.000125000000000014
+Jagung,utama,Rata-rata per wilayah,-,2016,SUMEDANG,Netral,8.404,-0.0016250000000000986
+Jagung,utama,Rata-rata per wilayah,-,2016,INDRAMAYU,Netral,10.132,0.003374999999999906
+Jagung,utama,Rata-rata per wilayah,-,2016,SUBANG,Netral,11.624,0.11800000000000033
+Jagung,utama,Rata-rata per wilayah,-,2016,PURWAKARTA,Netral,13.33,-0.011833333333333437
+Jagung,utama,Rata-rata per wilayah,-,2016,KARAWANG,Netral,33.072,-0.009500000000000175
+Jagung,utama,Rata-rata per wilayah,-,2016,BANDUNG BARAT,Netral,40.014,-0.029874999999999874
+Jagung,utama,Rata-rata per wilayah,-,2016,PANGANDARAN,Netral,32.003,-0.12371428571428529
+Jagung,utama,Rata-rata per wilayah,-,2016,KOTA BANJAR,Netral,11.968,0.2173750000000001
+Jagung,utama,Median per wilayah,-,2016,BOGOR,Netral,17.914,-6.359500000000001
+Jagung,utama,Median per wilayah,-,2016,SUKABUMI,Netral,0.528,0.921
+Jagung,utama,Median per wilayah,-,2016,CIANJUR,Netral,4.39,1.5795
+Jagung,utama,Median per wilayah,-,2016,GARUT,Netral,7.463,-0.521
+Jagung,utama,Median per wilayah,-,2016,TASIKMALAYA,Netral,3.947,-0.698
+Jagung,utama,Median per wilayah,-,2016,CIAMIS,Netral,34.533,-0.5165
+Jagung,utama,Median per wilayah,-,2016,KUNINGAN,Netral,3.349,-2.114
+Jagung,utama,Median per wilayah,-,2016,CIREBON,Netral,1.439,2.358
+Jagung,utama,Median per wilayah,-,2016,MAJALENGKA,Netral,10.777,0.31249999999999994
+Jagung,utama,Median per wilayah,-,2016,SUMEDANG,Netral,8.404,-0.224
+Jagung,utama,Median per wilayah,-,2016,INDRAMAYU,Netral,10.132,-1.833
+Jagung,utama,Median per wilayah,-,2016,SUBANG,Netral,11.624,-3.1670000000000003
+Jagung,utama,Median per wilayah,-,2016,PURWAKARTA,Netral,13.33,0.5305
+Jagung,utama,Median per wilayah,-,2016,KARAWANG,Netral,33.072,-2.9235
+Jagung,utama,Median per wilayah,-,2016,BANDUNG BARAT,Netral,40.014,-2.6165000000000003
+Jagung,utama,Median per wilayah,-,2016,PANGANDARAN,Netral,32.003,1.3
+Jagung,utama,Median per wilayah,-,2016,KOTA BANJAR,Netral,11.968,1.049
+Jagung,utama,Ridge,ENSO saja,2016,BOGOR,Netral,17.914,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,SUKABUMI,Netral,0.528,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,CIANJUR,Netral,4.39,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,GARUT,Netral,7.463,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,TASIKMALAYA,Netral,3.947,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,CIAMIS,Netral,34.533,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,KUNINGAN,Netral,3.349,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,CIREBON,Netral,1.439,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,MAJALENGKA,Netral,10.777,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,SUMEDANG,Netral,8.404,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,INDRAMAYU,Netral,10.132,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,SUBANG,Netral,11.624,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,PURWAKARTA,Netral,13.33,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,KARAWANG,Netral,33.072,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,BANDUNG BARAT,Netral,40.014,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,PANGANDARAN,Netral,32.003,-3.371907051974857
+Jagung,utama,Ridge,ENSO saja,2016,KOTA BANJAR,Netral,11.968,-3.371907051974857
+Jagung,utama,Ridge,Iklim lokal,2016,BOGOR,Netral,17.914,0.8299295553592057
+Jagung,utama,Ridge,Iklim lokal,2016,SUKABUMI,Netral,0.528,0.7855519784255695
+Jagung,utama,Ridge,Iklim lokal,2016,CIANJUR,Netral,4.39,0.766434522039859
+Jagung,utama,Ridge,Iklim lokal,2016,GARUT,Netral,7.463,0.6959349548861714
+Jagung,utama,Ridge,Iklim lokal,2016,TASIKMALAYA,Netral,3.947,0.5229964632498245
+Jagung,utama,Ridge,Iklim lokal,2016,CIAMIS,Netral,34.533,0.6277470922175106
+Jagung,utama,Ridge,Iklim lokal,2016,KUNINGAN,Netral,3.349,0.9823857891384449
+Jagung,utama,Ridge,Iklim lokal,2016,CIREBON,Netral,1.439,1.0528781184948703
+Jagung,utama,Ridge,Iklim lokal,2016,MAJALENGKA,Netral,10.777,0.9681975474410867
+Jagung,utama,Ridge,Iklim lokal,2016,SUMEDANG,Netral,8.404,0.8936120693754425
+Jagung,utama,Ridge,Iklim lokal,2016,INDRAMAYU,Netral,10.132,1.0836851387240314
+Jagung,utama,Ridge,Iklim lokal,2016,SUBANG,Netral,11.624,0.9399324981375463
+Jagung,utama,Ridge,Iklim lokal,2016,PURWAKARTA,Netral,13.33,0.8824875617879151
+Jagung,utama,Ridge,Iklim lokal,2016,KARAWANG,Netral,33.072,0.9249731333998175
+Jagung,utama,Ridge,Iklim lokal,2016,BANDUNG BARAT,Netral,40.014,0.7731934812379657
+Jagung,utama,Ridge,Iklim lokal,2016,PANGANDARAN,Netral,32.003,0.6553183557908465
+Jagung,utama,Ridge,Iklim lokal,2016,KOTA BANJAR,Netral,11.968,0.6506553311667849
+Jagung,utama,Ridge,Iklim+ENSO,2016,BOGOR,Netral,17.914,-3.240142781198353
+Jagung,utama,Ridge,Iklim+ENSO,2016,SUKABUMI,Netral,0.528,-3.8509421791908127
+Jagung,utama,Ridge,Iklim+ENSO,2016,CIANJUR,Netral,4.39,-4.020006810983241
+Jagung,utama,Ridge,Iklim+ENSO,2016,GARUT,Netral,7.463,-4.863335317360471
+Jagung,utama,Ridge,Iklim+ENSO,2016,TASIKMALAYA,Netral,3.947,-5.409125913039221
+Jagung,utama,Ridge,Iklim+ENSO,2016,CIAMIS,Netral,34.533,-4.646676152096888
+Jagung,utama,Ridge,Iklim+ENSO,2016,KUNINGAN,Netral,3.349,-2.978108383569855
+Jagung,utama,Ridge,Iklim+ENSO,2016,CIREBON,Netral,1.439,-2.8199671580848817
+Jagung,utama,Ridge,Iklim+ENSO,2016,MAJALENGKA,Netral,10.777,-3.2455537120809366
+Jagung,utama,Ridge,Iklim+ENSO,2016,SUMEDANG,Netral,8.404,-3.491125344729739
+Jagung,utama,Ridge,Iklim+ENSO,2016,INDRAMAYU,Netral,10.132,-2.5601253044100774
+Jagung,utama,Ridge,Iklim+ENSO,2016,SUBANG,Netral,11.624,-3.120539536199494
+Jagung,utama,Ridge,Iklim+ENSO,2016,PURWAKARTA,Netral,13.33,-3.2683222938422203
+Jagung,utama,Ridge,Iklim+ENSO,2016,KARAWANG,Netral,33.072,-3.1807983063143275
+Jagung,utama,Ridge,Iklim+ENSO,2016,BANDUNG BARAT,Netral,40.014,-3.6793557283384732
+Jagung,utama,Ridge,Iklim+ENSO,2016,PANGANDARAN,Netral,32.003,-4.829852480476765
+Jagung,utama,Ridge,Iklim+ENSO,2016,KOTA BANJAR,Netral,11.968,-4.539201906361044
+Jagung,utama,EBM sederhana,ENSO saja,2016,BOGOR,Netral,17.914,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,SUKABUMI,Netral,0.528,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,CIANJUR,Netral,4.39,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,GARUT,Netral,7.463,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,TASIKMALAYA,Netral,3.947,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,CIAMIS,Netral,34.533,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,KUNINGAN,Netral,3.349,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,CIREBON,Netral,1.439,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,MAJALENGKA,Netral,10.777,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,SUMEDANG,Netral,8.404,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,INDRAMAYU,Netral,10.132,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,SUBANG,Netral,11.624,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,PURWAKARTA,Netral,13.33,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,KARAWANG,Netral,33.072,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,BANDUNG BARAT,Netral,40.014,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,PANGANDARAN,Netral,32.003,-3.6332058335952784
+Jagung,utama,EBM sederhana,ENSO saja,2016,KOTA BANJAR,Netral,11.968,-3.6332058335952784
+Jagung,utama,EBM sederhana,Iklim lokal,2016,BOGOR,Netral,17.914,2.2422121120283274
+Jagung,utama,EBM sederhana,Iklim lokal,2016,SUKABUMI,Netral,0.528,0.29107232415250306
+Jagung,utama,EBM sederhana,Iklim lokal,2016,CIANJUR,Netral,4.39,2.988815844370489
+Jagung,utama,EBM sederhana,Iklim lokal,2016,GARUT,Netral,7.463,2.01894207615453
+Jagung,utama,EBM sederhana,Iklim lokal,2016,TASIKMALAYA,Netral,3.947,-0.03064671960098808
+Jagung,utama,EBM sederhana,Iklim lokal,2016,CIAMIS,Netral,34.533,3.092354253096498
+Jagung,utama,EBM sederhana,Iklim lokal,2016,KUNINGAN,Netral,3.349,2.5284350181251454
+Jagung,utama,EBM sederhana,Iklim lokal,2016,CIREBON,Netral,1.439,2.5284350181251454
+Jagung,utama,EBM sederhana,Iklim lokal,2016,MAJALENGKA,Netral,10.777,1.838598326117111
+Jagung,utama,EBM sederhana,Iklim lokal,2016,SUMEDANG,Netral,8.404,0.3882936245945776
+Jagung,utama,EBM sederhana,Iklim lokal,2016,INDRAMAYU,Netral,10.132,2.83364963044951
+Jagung,utama,EBM sederhana,Iklim lokal,2016,SUBANG,Netral,11.624,1.838598326117111
+Jagung,utama,EBM sederhana,Iklim lokal,2016,PURWAKARTA,Netral,13.33,1.838598326117111
+Jagung,utama,EBM sederhana,Iklim lokal,2016,KARAWANG,Netral,33.072,1.838598326117111
+Jagung,utama,EBM sederhana,Iklim lokal,2016,BANDUNG BARAT,Netral,40.014,0.647693375391194
+Jagung,utama,EBM sederhana,Iklim lokal,2016,PANGANDARAN,Netral,32.003,3.921720044491269
+Jagung,utama,EBM sederhana,Iklim lokal,2016,KOTA BANJAR,Netral,11.968,2.8247401776162935
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,BOGOR,Netral,17.914,-2.7479260385577775
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,SUKABUMI,Netral,0.528,-4.412020304205216
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,CIANJUR,Netral,4.39,-2.475096367083332
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,GARUT,Netral,7.463,-2.6560013655487493
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,TASIKMALAYA,Netral,3.947,-4.401123971986971
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,CIAMIS,Netral,34.533,-2.5619762239590256
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,KUNINGAN,Netral,3.349,-2.8462185387236714
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,CIREBON,Netral,1.439,-2.8462185387236714
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,MAJALENGKA,Netral,10.777,-3.020409688591445
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,SUMEDANG,Netral,8.404,-4.969807942345042
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,INDRAMAYU,Netral,10.132,-2.657617769437123
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,SUBANG,Netral,11.624,-3.020409688591445
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,PURWAKARTA,Netral,13.33,-3.020409688591445
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,KARAWANG,Netral,33.072,-3.020409688591445
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,BANDUNG BARAT,Netral,40.014,-4.337842016131797
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,PANGANDARAN,Netral,32.003,-1.4248671412494534
+Jagung,utama,EBM sederhana,Iklim+ENSO,2016,KOTA BANJAR,Netral,11.968,-2.7347134915366524
+Jagung,utama,Nol,-,2017,BOGOR,Netral,-10.924,0.0
+Jagung,utama,Nol,-,2017,SUKABUMI,Netral,2.101,0.0
+Jagung,utama,Nol,-,2017,CIANJUR,Netral,7.702,0.0
+Jagung,utama,Nol,-,2017,GARUT,Netral,6.078,0.0
+Jagung,utama,Nol,-,2017,TASIKMALAYA,Netral,7.811,0.0
+Jagung,utama,Nol,-,2017,CIAMIS,Netral,-11.938,0.0
+Jagung,utama,Nol,-,2017,KUNINGAN,Netral,-6.964,0.0
+Jagung,utama,Nol,-,2017,CIREBON,Netral,3.686,0.0
+Jagung,utama,Nol,-,2017,MAJALENGKA,Netral,5.984,0.0
+Jagung,utama,Nol,-,2017,SUMEDANG,Netral,-2.791,0.0
+Jagung,utama,Nol,-,2017,INDRAMAYU,Netral,9.863,0.0
+Jagung,utama,Nol,-,2017,SUBANG,Netral,-2.679,0.0
+Jagung,utama,Nol,-,2017,PURWAKARTA,Netral,6.14,0.0
+Jagung,utama,Nol,-,2017,KARAWANG,Netral,19.373,0.0
+Jagung,utama,Nol,-,2017,BANDUNG BARAT,Netral,12.221,0.0
+Jagung,utama,Nol,-,2017,PANGANDARAN,Netral,23.513,0.0
+Jagung,utama,Nol,-,2017,KOTA BANJAR,Netral,-13.768,0.0
+Jagung,utama,Rata-rata global,-,2017,BOGOR,Netral,-10.924,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,SUKABUMI,Netral,2.101,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,CIANJUR,Netral,7.702,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,GARUT,Netral,6.078,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,TASIKMALAYA,Netral,7.811,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,CIAMIS,Netral,-11.938,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,KUNINGAN,Netral,-6.964,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,CIREBON,Netral,3.686,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,MAJALENGKA,Netral,5.984,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,SUMEDANG,Netral,-2.791,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,INDRAMAYU,Netral,9.863,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,SUBANG,Netral,-2.679,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,PURWAKARTA,Netral,6.14,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,KARAWANG,Netral,19.373,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,BANDUNG BARAT,Netral,12.221,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,PANGANDARAN,Netral,23.513,0.024375939849624013
+Jagung,utama,Rata-rata global,-,2017,KOTA BANJAR,Netral,-13.768,0.024375939849624013
+Jagung,utama,Rata-rata per wilayah,-,2017,BOGOR,Netral,-10.924,-0.024999999999999467
+Jagung,utama,Rata-rata per wilayah,-,2017,SUKABUMI,Netral,2.101,1.1102230246251565e-16
+Jagung,utama,Rata-rata per wilayah,-,2017,CIANJUR,Netral,7.702,0.007874999999999965
+Jagung,utama,Rata-rata per wilayah,-,2017,GARUT,Netral,6.078,0.0012500000000001295
+Jagung,utama,Rata-rata per wilayah,-,2017,TASIKMALAYA,Netral,7.811,0.00012500000000004174
+Jagung,utama,Rata-rata per wilayah,-,2017,CIAMIS,Netral,-11.938,-1.1102230246251565e-16
+Jagung,utama,Rata-rata per wilayah,-,2017,KUNINGAN,Netral,-6.964,-0.01812500000000017
+Jagung,utama,Rata-rata per wilayah,-,2017,CIREBON,Netral,3.686,0.0008750000000000702
+Jagung,utama,Rata-rata per wilayah,-,2017,MAJALENGKA,Netral,5.984,0.0001249999999998752
+Jagung,utama,Rata-rata per wilayah,-,2017,SUMEDANG,Netral,-2.791,-0.0004999999999998339
+Jagung,utama,Rata-rata per wilayah,-,2017,INDRAMAYU,Netral,9.863,0.005875000000000075
+Jagung,utama,Rata-rata per wilayah,-,2017,SUBANG,Netral,-2.679,0.10637500000000011
+Jagung,utama,Rata-rata per wilayah,-,2017,PURWAKARTA,Netral,6.14,-0.005500000000000098
+Jagung,utama,Rata-rata per wilayah,-,2017,KARAWANG,Netral,19.373,-0.00033333333333344467
+Jagung,utama,Rata-rata per wilayah,-,2017,BANDUNG BARAT,Netral,12.221,-0.00037500000000016513
+Jagung,utama,Rata-rata per wilayah,-,2017,PANGANDARAN,Netral,23.513,-0.05900000000000029
+Jagung,utama,Rata-rata per wilayah,-,2017,KOTA BANJAR,Netral,-13.768,0.35175
+Jagung,utama,Median per wilayah,-,2017,BOGOR,Netral,-10.924,-1.7655000000000003
+Jagung,utama,Median per wilayah,-,2017,SUKABUMI,Netral,2.101,0.6775
+Jagung,utama,Median per wilayah,-,2017,CIANJUR,Netral,7.702,1.9304999999999999
+Jagung,utama,Median per wilayah,-,2017,GARUT,Netral,6.078,-0.3665
+Jagung,utama,Median per wilayah,-,2017,TASIKMALAYA,Netral,7.811,-0.2685
+Jagung,utama,Median per wilayah,-,2017,CIAMIS,Netral,-11.938,1.1960000000000002
+Jagung,utama,Median per wilayah,-,2017,KUNINGAN,Netral,-6.964,0.2025
+Jagung,utama,Median per wilayah,-,2017,CIREBON,Netral,3.686,1.6195
+Jagung,utama,Median per wilayah,-,2017,MAJALENGKA,Netral,5.984,-0.9745
+Jagung,utama,Median per wilayah,-,2017,SUMEDANG,Netral,-2.791,-1.8925
+Jagung,utama,Median per wilayah,-,2017,INDRAMAYU,Netral,9.863,-1.9304999999999999
+Jagung,utama,Median per wilayah,-,2017,SUBANG,Netral,-2.679,-3.5945
+Jagung,utama,Median per wilayah,-,2017,PURWAKARTA,Netral,6.14,0.582
+Jagung,utama,Median per wilayah,-,2017,KARAWANG,Netral,19.373,-1.558
+Jagung,utama,Median per wilayah,-,2017,BANDUNG BARAT,Netral,12.221,-1.2990000000000002
+Jagung,utama,Median per wilayah,-,2017,PANGANDARAN,Netral,23.513,0.006
+Jagung,utama,Median per wilayah,-,2017,KOTA BANJAR,Netral,-13.768,-0.539
+Jagung,utama,Ridge,ENSO saja,2017,BOGOR,Netral,-10.924,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,SUKABUMI,Netral,2.101,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,CIANJUR,Netral,7.702,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,GARUT,Netral,6.078,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,TASIKMALAYA,Netral,7.811,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,CIAMIS,Netral,-11.938,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,KUNINGAN,Netral,-6.964,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,CIREBON,Netral,3.686,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,MAJALENGKA,Netral,5.984,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,SUMEDANG,Netral,-2.791,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,INDRAMAYU,Netral,9.863,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,SUBANG,Netral,-2.679,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,PURWAKARTA,Netral,6.14,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,KARAWANG,Netral,19.373,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,BANDUNG BARAT,Netral,12.221,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,PANGANDARAN,Netral,23.513,-0.08860825167149622
+Jagung,utama,Ridge,ENSO saja,2017,KOTA BANJAR,Netral,-13.768,-0.08860825167149622
+Jagung,utama,Ridge,Iklim lokal,2017,BOGOR,Netral,-10.924,1.0363541614977436
+Jagung,utama,Ridge,Iklim lokal,2017,SUKABUMI,Netral,2.101,1.8376658708349067
+Jagung,utama,Ridge,Iklim lokal,2017,CIANJUR,Netral,7.702,1.4749787816982038
+Jagung,utama,Ridge,Iklim lokal,2017,GARUT,Netral,6.078,0.8842585150019273
+Jagung,utama,Ridge,Iklim lokal,2017,TASIKMALAYA,Netral,7.811,0.8416327680046538
+Jagung,utama,Ridge,Iklim lokal,2017,CIAMIS,Netral,-11.938,0.9475592061650964
+Jagung,utama,Ridge,Iklim lokal,2017,KUNINGAN,Netral,-6.964,0.384350972268534
+Jagung,utama,Ridge,Iklim lokal,2017,CIREBON,Netral,3.686,-0.36852072319275153
+Jagung,utama,Ridge,Iklim lokal,2017,MAJALENGKA,Netral,5.984,0.0004597876061005028
+Jagung,utama,Ridge,Iklim lokal,2017,SUMEDANG,Netral,-2.791,0.24468202094202046
+Jagung,utama,Ridge,Iklim lokal,2017,INDRAMAYU,Netral,9.863,0.024910686521210822
+Jagung,utama,Ridge,Iklim lokal,2017,SUBANG,Netral,-2.679,0.2852524437845402
+Jagung,utama,Ridge,Iklim lokal,2017,PURWAKARTA,Netral,6.14,0.6715422669232909
+Jagung,utama,Ridge,Iklim lokal,2017,KARAWANG,Netral,19.373,0.20157720954824132
+Jagung,utama,Ridge,Iklim lokal,2017,BANDUNG BARAT,Netral,12.221,1.106134676328784
+Jagung,utama,Ridge,Iklim lokal,2017,PANGANDARAN,Netral,23.513,0.15644792291797688
+Jagung,utama,Ridge,Iklim lokal,2017,KOTA BANJAR,Netral,-13.768,0.9646251137749252
+Jagung,utama,Ridge,Iklim+ENSO,2017,BOGOR,Netral,-10.924,0.1440451887507152
+Jagung,utama,Ridge,Iklim+ENSO,2017,SUKABUMI,Netral,2.101,0.34929605024460214
+Jagung,utama,Ridge,Iklim+ENSO,2017,CIANJUR,Netral,7.702,0.24470582681626776
+Jagung,utama,Ridge,Iklim+ENSO,2017,GARUT,Netral,6.078,0.12533944301209715
+Jagung,utama,Ridge,Iklim+ENSO,2017,TASIKMALAYA,Netral,7.811,0.19837902722691406
+Jagung,utama,Ridge,Iklim+ENSO,2017,CIAMIS,Netral,-11.938,0.2688336193762797
+Jagung,utama,Ridge,Iklim+ENSO,2017,KUNINGAN,Netral,-6.964,-0.02011219968164813
+Jagung,utama,Ridge,Iklim+ENSO,2017,CIREBON,Netral,3.686,-0.2609728955076028
+Jagung,utama,Ridge,Iklim+ENSO,2017,MAJALENGKA,Netral,5.984,-0.14130658461525744
+Jagung,utama,Ridge,Iklim+ENSO,2017,SUMEDANG,Netral,-2.791,-0.10022450245940631
+Jagung,utama,Ridge,Iklim+ENSO,2017,INDRAMAYU,Netral,9.863,-0.14626850979839415
+Jagung,utama,Ridge,Iklim+ENSO,2017,SUBANG,Netral,-2.679,-0.06961650610932618
+Jagung,utama,Ridge,Iklim+ENSO,2017,PURWAKARTA,Netral,6.14,0.019573851197342555
+Jagung,utama,Ridge,Iklim+ENSO,2017,KARAWANG,Netral,19.373,-0.06420804690696752
+Jagung,utama,Ridge,Iklim+ENSO,2017,BANDUNG BARAT,Netral,12.221,0.14203494826211954
+Jagung,utama,Ridge,Iklim+ENSO,2017,PANGANDARAN,Netral,23.513,0.12236109636673201
+Jagung,utama,Ridge,Iklim+ENSO,2017,KOTA BANJAR,Netral,-13.768,0.31039505649331905
+Jagung,utama,EBM sederhana,ENSO saja,2017,BOGOR,Netral,-10.924,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,SUKABUMI,Netral,2.101,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,CIANJUR,Netral,7.702,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,GARUT,Netral,6.078,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,TASIKMALAYA,Netral,7.811,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,CIAMIS,Netral,-11.938,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,KUNINGAN,Netral,-6.964,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,CIREBON,Netral,3.686,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,MAJALENGKA,Netral,5.984,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,SUMEDANG,Netral,-2.791,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,INDRAMAYU,Netral,9.863,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,SUBANG,Netral,-2.679,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,PURWAKARTA,Netral,6.14,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,KARAWANG,Netral,19.373,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,BANDUNG BARAT,Netral,12.221,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,PANGANDARAN,Netral,23.513,2.1233976002088526
+Jagung,utama,EBM sederhana,ENSO saja,2017,KOTA BANJAR,Netral,-13.768,2.1233976002088526
+Jagung,utama,EBM sederhana,Iklim lokal,2017,BOGOR,Netral,-10.924,-2.349401544222085
+Jagung,utama,EBM sederhana,Iklim lokal,2017,SUKABUMI,Netral,2.101,0.9252597644897951
+Jagung,utama,EBM sederhana,Iklim lokal,2017,CIANJUR,Netral,7.702,0.6825512335190014
+Jagung,utama,EBM sederhana,Iklim lokal,2017,GARUT,Netral,6.078,-0.4792078989374407
+Jagung,utama,EBM sederhana,Iklim lokal,2017,TASIKMALAYA,Netral,7.811,1.0303691001518493
+Jagung,utama,EBM sederhana,Iklim lokal,2017,CIAMIS,Netral,-11.938,1.7618717281059175
+Jagung,utama,EBM sederhana,Iklim lokal,2017,KUNINGAN,Netral,-6.964,-0.8265426450168034
+Jagung,utama,EBM sederhana,Iklim lokal,2017,CIREBON,Netral,3.686,-1.0730706766442832
+Jagung,utama,EBM sederhana,Iklim lokal,2017,MAJALENGKA,Netral,5.984,-0.9188137494972843
+Jagung,utama,EBM sederhana,Iklim lokal,2017,SUMEDANG,Netral,-2.791,-1.0477581755161438
+Jagung,utama,EBM sederhana,Iklim lokal,2017,INDRAMAYU,Netral,9.863,-1.3576785048748348
+Jagung,utama,EBM sederhana,Iklim lokal,2017,SUBANG,Netral,-2.679,-1.2711470403805027
+Jagung,utama,EBM sederhana,Iklim lokal,2017,PURWAKARTA,Netral,6.14,-0.8456836779911872
+Jagung,utama,EBM sederhana,Iklim lokal,2017,KARAWANG,Netral,19.373,-2.3825051824958563
+Jagung,utama,EBM sederhana,Iklim lokal,2017,BANDUNG BARAT,Netral,12.221,-1.116576993948946
+Jagung,utama,EBM sederhana,Iklim lokal,2017,PANGANDARAN,Netral,23.513,1.5224758868702253
+Jagung,utama,EBM sederhana,Iklim lokal,2017,KOTA BANJAR,Netral,-13.768,1.5536061568405273
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,BOGOR,Netral,-10.924,-0.0027397152351279486
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,SUKABUMI,Netral,2.101,3.938556301209652
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,CIANJUR,Netral,7.702,3.637266376748442
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,GARUT,Netral,6.078,1.0596615680396697
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,TASIKMALAYA,Netral,7.811,2.570767375330791
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,CIAMIS,Netral,-11.938,3.1856037922765714
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,KUNINGAN,Netral,-6.964,0.5552217859809455
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,CIREBON,Netral,3.686,-0.0028765037703194496
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,MAJALENGKA,Netral,5.984,0.31123064609446793
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,SUMEDANG,Netral,-2.791,0.35477388426844014
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,INDRAMAYU,Netral,9.863,-0.014448820190669953
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,SUBANG,Netral,-2.679,0.15137636280468814
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,PURWAKARTA,Netral,6.14,0.7567053708499911
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,KARAWANG,Netral,19.373,-0.5405877040661835
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,BANDUNG BARAT,Netral,12.221,0.8010943253992403
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,PANGANDARAN,Netral,23.513,3.2265430025109607
+Jagung,utama,EBM sederhana,Iklim+ENSO,2017,KOTA BANJAR,Netral,-13.768,3.0027077954429204
+Jagung,utama,Nol,-,2018,BOGOR,Netral,45.75,0.0
+Jagung,utama,Nol,-,2018,SUKABUMI,Netral,1.623,0.0
+Jagung,utama,Nol,-,2018,CIANJUR,Netral,8.903,0.0
+Jagung,utama,Nol,-,2018,GARUT,Netral,-1.959,0.0
+Jagung,utama,Nol,-,2018,TASIKMALAYA,Netral,-1.864,0.0
+Jagung,utama,Nol,-,2018,CIAMIS,Netral,-9.597,0.0
+Jagung,utama,Nol,-,2018,KUNINGAN,Netral,-9.766,0.0
+Jagung,utama,Nol,-,2018,CIREBON,Netral,4.799,0.0
+Jagung,utama,Nol,-,2018,MAJALENGKA,Netral,-0.622,0.0
+Jagung,utama,Nol,-,2018,SUMEDANG,Netral,-1.259,0.0
+Jagung,utama,Nol,-,2018,INDRAMAYU,Netral,16.928,0.0
+Jagung,utama,Nol,-,2018,SUBANG,Netral,-9.474,0.0
+Jagung,utama,Nol,-,2018,PURWAKARTA,Netral,-1.376,0.0
+Jagung,utama,Nol,-,2018,KARAWANG,Netral,-2.333,0.0
+Jagung,utama,Nol,-,2018,BANDUNG BARAT,Netral,16.181,0.0
+Jagung,utama,Nol,-,2018,PANGANDARAN,Netral,-3.703,0.0
+Jagung,utama,Nol,-,2018,KOTA BANJAR,Netral,4.6,0.0
+Jagung,utama,Rata-rata global,-,2018,BOGOR,Netral,45.75,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,SUKABUMI,Netral,1.623,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,CIANJUR,Netral,8.903,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,GARUT,Netral,-1.959,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,TASIKMALAYA,Netral,-1.864,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,CIAMIS,Netral,-9.597,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,KUNINGAN,Netral,-9.766,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,CIREBON,Netral,4.799,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,MAJALENGKA,Netral,-0.622,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,SUMEDANG,Netral,-1.259,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,INDRAMAYU,Netral,16.928,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,SUBANG,Netral,-9.474,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,PURWAKARTA,Netral,-1.376,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,KARAWANG,Netral,-2.333,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,BANDUNG BARAT,Netral,16.181,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,PANGANDARAN,Netral,-3.703,0.026172932330827
+Jagung,utama,Rata-rata global,-,2018,KOTA BANJAR,Netral,4.6,0.026172932330827
+Jagung,utama,Rata-rata per wilayah,-,2018,BOGOR,Netral,45.75,0.04283333333333358
+Jagung,utama,Rata-rata per wilayah,-,2018,SUKABUMI,Netral,1.623,-0.00012500000000004174
+Jagung,utama,Rata-rata per wilayah,-,2018,CIANJUR,Netral,8.903,0.010749999999999926
+Jagung,utama,Rata-rata per wilayah,-,2018,GARUT,Netral,-1.959,0.0008750000000002436
+Jagung,utama,Rata-rata per wilayah,-,2018,TASIKMALAYA,Netral,-1.864,0.0
+Jagung,utama,Rata-rata per wilayah,-,2018,CIAMIS,Netral,-9.597,-1.6653345369377348e-16
+Jagung,utama,Rata-rata per wilayah,-,2018,KUNINGAN,Netral,-9.766,-0.025124999999999842
+Jagung,utama,Rata-rata per wilayah,-,2018,CIREBON,Netral,4.799,0.001624999999999821
+Jagung,utama,Rata-rata per wilayah,-,2018,MAJALENGKA,Netral,-0.622,0.0
+Jagung,utama,Rata-rata per wilayah,-,2018,SUMEDANG,Netral,-1.259,-0.0006249999999998757
+Jagung,utama,Rata-rata per wilayah,-,2018,INDRAMAYU,Netral,16.928,0.008250000000000313
+Jagung,utama,Rata-rata per wilayah,-,2018,SUBANG,Netral,-9.474,0.0701250000000001
+Jagung,utama,Rata-rata per wilayah,-,2018,PURWAKARTA,Netral,-1.376,-0.00700000000000008
+Jagung,utama,Rata-rata per wilayah,-,2018,KARAWANG,Netral,-2.333,-0.0001666666666666483
+Jagung,utama,Rata-rata per wilayah,-,2018,BANDUNG BARAT,Netral,16.181,0.004500000000000753
+Jagung,utama,Rata-rata per wilayah,-,2018,PANGANDARAN,Netral,-3.703,-0.04142857142857102
+Jagung,utama,Rata-rata per wilayah,-,2018,KOTA BANJAR,Netral,4.6,0.3496250000000001
+Jagung,utama,Median per wilayah,-,2018,BOGOR,Netral,45.75,-4.546
+Jagung,utama,Median per wilayah,-,2018,SUKABUMI,Netral,1.623,0.562
+Jagung,utama,Median per wilayah,-,2018,CIANJUR,Netral,8.903,1.8595
+Jagung,utama,Median per wilayah,-,2018,GARUT,Netral,-1.959,0.7625
+Jagung,utama,Median per wilayah,-,2018,TASIKMALAYA,Netral,-1.864,0.7865000000000001
+Jagung,utama,Median per wilayah,-,2018,CIAMIS,Netral,-9.597,1.17
+Jagung,utama,Median per wilayah,-,2018,KUNINGAN,Netral,-9.766,-0.0645
+Jagung,utama,Median per wilayah,-,2018,CIREBON,Netral,4.799,1.7865
+Jagung,utama,Median per wilayah,-,2018,MAJALENGKA,Netral,-0.622,-0.5819999999999999
+Jagung,utama,Median per wilayah,-,2018,SUMEDANG,Netral,-1.259,-2.1959999999999997
+Jagung,utama,Median per wilayah,-,2018,INDRAMAYU,Netral,16.928,-1.1870000000000003
+Jagung,utama,Median per wilayah,-,2018,SUBANG,Netral,-9.474,-2.644
+Jagung,utama,Median per wilayah,-,2018,PURWAKARTA,Netral,-1.376,1.077
+Jagung,utama,Median per wilayah,-,2018,KARAWANG,Netral,-2.333,-2.168
+Jagung,utama,Median per wilayah,-,2018,BANDUNG BARAT,Netral,16.181,-0.5655
+Jagung,utama,Median per wilayah,-,2018,PANGANDARAN,Netral,-3.703,-0.727
+Jagung,utama,Median per wilayah,-,2018,KOTA BANJAR,Netral,4.6,-0.5885
+Jagung,utama,Ridge,ENSO saja,2018,BOGOR,Netral,45.75,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,SUKABUMI,Netral,1.623,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,CIANJUR,Netral,8.903,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,GARUT,Netral,-1.959,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,TASIKMALAYA,Netral,-1.864,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,CIAMIS,Netral,-9.597,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,KUNINGAN,Netral,-9.766,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,CIREBON,Netral,4.799,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,MAJALENGKA,Netral,-0.622,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,SUMEDANG,Netral,-1.259,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,INDRAMAYU,Netral,16.928,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,SUBANG,Netral,-9.474,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,PURWAKARTA,Netral,-1.376,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,KARAWANG,Netral,-2.333,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,BANDUNG BARAT,Netral,16.181,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,PANGANDARAN,Netral,-3.703,-0.2816885531706952
+Jagung,utama,Ridge,ENSO saja,2018,KOTA BANJAR,Netral,4.6,-0.2816885531706952
+Jagung,utama,Ridge,Iklim lokal,2018,BOGOR,Netral,45.75,-2.804636651955104
+Jagung,utama,Ridge,Iklim lokal,2018,SUKABUMI,Netral,1.623,-1.9104357736747455
+Jagung,utama,Ridge,Iklim lokal,2018,CIANJUR,Netral,8.903,-2.4415281965801303
+Jagung,utama,Ridge,Iklim lokal,2018,GARUT,Netral,-1.959,-3.934344746861814
+Jagung,utama,Ridge,Iklim lokal,2018,TASIKMALAYA,Netral,-1.864,-3.8041567867310344
+Jagung,utama,Ridge,Iklim lokal,2018,CIAMIS,Netral,-9.597,-4.429600766072209
+Jagung,utama,Ridge,Iklim lokal,2018,KUNINGAN,Netral,-9.766,-4.448073127826665
+Jagung,utama,Ridge,Iklim lokal,2018,CIREBON,Netral,4.799,-4.368013111674962
+Jagung,utama,Ridge,Iklim lokal,2018,MAJALENGKA,Netral,-0.622,-4.878688315689713
+Jagung,utama,Ridge,Iklim lokal,2018,SUMEDANG,Netral,-1.259,-4.8035311145483455
+Jagung,utama,Ridge,Iklim lokal,2018,INDRAMAYU,Netral,16.928,-4.41039442325606
+Jagung,utama,Ridge,Iklim lokal,2018,SUBANG,Netral,-9.474,-3.7890634313383678
+Jagung,utama,Ridge,Iklim lokal,2018,PURWAKARTA,Netral,-1.376,-3.465923759839468
+Jagung,utama,Ridge,Iklim lokal,2018,KARAWANG,Netral,-2.333,-3.3607989280962873
+Jagung,utama,Ridge,Iklim lokal,2018,BANDUNG BARAT,Netral,16.181,-3.5423454205438802
+Jagung,utama,Ridge,Iklim lokal,2018,PANGANDARAN,Netral,-3.703,-3.4735223107305537
+Jagung,utama,Ridge,Iklim lokal,2018,KOTA BANJAR,Netral,4.6,-4.400086240961491
+Jagung,utama,Ridge,Iklim+ENSO,2018,BOGOR,Netral,45.75,-2.333974827347871
+Jagung,utama,Ridge,Iklim+ENSO,2018,SUKABUMI,Netral,1.623,-1.806347991417768
+Jagung,utama,Ridge,Iklim+ENSO,2018,CIANJUR,Netral,8.903,-2.1338013962810543
+Jagung,utama,Ridge,Iklim+ENSO,2018,GARUT,Netral,-1.959,-2.82891579845248
+Jagung,utama,Ridge,Iklim+ENSO,2018,TASIKMALAYA,Netral,-1.864,-2.7284671171493113
+Jagung,utama,Ridge,Iklim+ENSO,2018,CIAMIS,Netral,-9.597,-3.0882166501362227
+Jagung,utama,Ridge,Iklim+ENSO,2018,KUNINGAN,Netral,-9.766,-3.1600061487511515
+Jagung,utama,Ridge,Iklim+ENSO,2018,CIREBON,Netral,4.799,-3.103194175470881
+Jagung,utama,Ridge,Iklim+ENSO,2018,MAJALENGKA,Netral,-0.622,-3.356149803881667
+Jagung,utama,Ridge,Iklim+ENSO,2018,SUMEDANG,Netral,-1.259,-3.3211760675678685
+Jagung,utama,Ridge,Iklim+ENSO,2018,INDRAMAYU,Netral,16.928,-3.106390298471229
+Jagung,utama,Ridge,Iklim+ENSO,2018,SUBANG,Netral,-9.474,-2.7706313762626125
+Jagung,utama,Ridge,Iklim+ENSO,2018,PURWAKARTA,Netral,-1.376,-2.665560873282032
+Jagung,utama,Ridge,Iklim+ENSO,2018,KARAWANG,Netral,-2.333,-2.555328096379012
+Jagung,utama,Ridge,Iklim+ENSO,2018,BANDUNG BARAT,Netral,16.181,-2.7136175429969174
+Jagung,utama,Ridge,Iklim+ENSO,2018,PANGANDARAN,Netral,-3.703,-2.5293843529964666
+Jagung,utama,Ridge,Iklim+ENSO,2018,KOTA BANJAR,Netral,4.6,-3.1011413064056503
+Jagung,utama,EBM sederhana,ENSO saja,2018,BOGOR,Netral,45.75,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,SUKABUMI,Netral,1.623,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,CIANJUR,Netral,8.903,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,GARUT,Netral,-1.959,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,TASIKMALAYA,Netral,-1.864,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,CIAMIS,Netral,-9.597,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,KUNINGAN,Netral,-9.766,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,CIREBON,Netral,4.799,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,MAJALENGKA,Netral,-0.622,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,SUMEDANG,Netral,-1.259,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,INDRAMAYU,Netral,16.928,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,SUBANG,Netral,-9.474,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,PURWAKARTA,Netral,-1.376,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,KARAWANG,Netral,-2.333,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,BANDUNG BARAT,Netral,16.181,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,PANGANDARAN,Netral,-3.703,-1.8487039119033042
+Jagung,utama,EBM sederhana,ENSO saja,2018,KOTA BANJAR,Netral,4.6,-1.8487039119033042
+Jagung,utama,EBM sederhana,Iklim lokal,2018,BOGOR,Netral,45.75,-0.18937794066599076
+Jagung,utama,EBM sederhana,Iklim lokal,2018,SUKABUMI,Netral,1.623,0.3840434471871579
+Jagung,utama,EBM sederhana,Iklim lokal,2018,CIANJUR,Netral,8.903,0.7823434608689914
+Jagung,utama,EBM sederhana,Iklim lokal,2018,GARUT,Netral,-1.959,-2.3455073647580877
+Jagung,utama,EBM sederhana,Iklim lokal,2018,TASIKMALAYA,Netral,-1.864,-2.5556284027786953
+Jagung,utama,EBM sederhana,Iklim lokal,2018,CIAMIS,Netral,-9.597,-0.11384760146591508
+Jagung,utama,EBM sederhana,Iklim lokal,2018,KUNINGAN,Netral,-9.766,-2.3670903428337713
+Jagung,utama,EBM sederhana,Iklim lokal,2018,CIREBON,Netral,4.799,-2.3670903428337713
+Jagung,utama,EBM sederhana,Iklim lokal,2018,MAJALENGKA,Netral,-0.622,0.4597744850147223
+Jagung,utama,EBM sederhana,Iklim lokal,2018,SUMEDANG,Netral,-1.259,0.24418593665402402
+Jagung,utama,EBM sederhana,Iklim lokal,2018,INDRAMAYU,Netral,16.928,-2.371713525242636
+Jagung,utama,EBM sederhana,Iklim lokal,2018,SUBANG,Netral,-9.474,-0.742608160868204
+Jagung,utama,EBM sederhana,Iklim lokal,2018,PURWAKARTA,Netral,-1.376,-0.2122810323570463
+Jagung,utama,EBM sederhana,Iklim lokal,2018,KARAWANG,Netral,-2.333,-0.46086347962641905
+Jagung,utama,EBM sederhana,Iklim lokal,2018,BANDUNG BARAT,Netral,16.181,-0.2616751506244135
+Jagung,utama,EBM sederhana,Iklim lokal,2018,PANGANDARAN,Netral,-3.703,-2.452852257370708
+Jagung,utama,EBM sederhana,Iklim lokal,2018,KOTA BANJAR,Netral,4.6,-2.56025158518756
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,BOGOR,Netral,45.75,-0.13024432489671262
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,SUKABUMI,Netral,1.623,0.5463650251044669
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,CIANJUR,Netral,8.903,1.1899177037828232
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,GARUT,Netral,-1.959,-1.293094514687693
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,TASIKMALAYA,Netral,-1.864,-1.4334066914421566
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,CIAMIS,Netral,-9.597,0.3115877090710429
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,KUNINGAN,Netral,-9.766,-1.2440519543768482
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,CIREBON,Netral,4.799,-1.2440519543768482
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,MAJALENGKA,Netral,-0.622,0.7072861647394071
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,SUMEDANG,Netral,-1.259,0.594121699012838
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,INDRAMAYU,Netral,16.928,-0.9518107772259712
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,SUBANG,Netral,-9.474,-0.024602687246558633
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,PURWAKARTA,Netral,-1.376,0.2554131608285182
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,KARAWANG,Netral,-2.333,0.03705201146738617
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,BANDUNG BARAT,Netral,16.181,0.11706939518225683
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,PANGANDARAN,Netral,-3.703,-1.4386316628735425
+Jagung,utama,EBM sederhana,Iklim+ENSO,2018,KOTA BANJAR,Netral,4.6,-1.14116551429128
+Jagung,utama,Nol,-,2019,BOGOR,Netral,-28.424,0.0
+Jagung,utama,Nol,-,2019,SUKABUMI,Netral,0.319,0.0
+Jagung,utama,Nol,-,2019,CIANJUR,Netral,-10.485,0.0
+Jagung,utama,Nol,-,2019,GARUT,Netral,-5.818,0.0
+Jagung,utama,Nol,-,2019,TASIKMALAYA,Netral,-9.299,0.0
+Jagung,utama,Nol,-,2019,CIAMIS,Netral,5.561,0.0
+Jagung,utama,Nol,-,2019,KUNINGAN,Netral,6.953,0.0
+Jagung,utama,Nol,-,2019,CIREBON,Netral,5.408,0.0
+Jagung,utama,Nol,-,2019,MAJALENGKA,Netral,-4.676,0.0
+Jagung,utama,Nol,-,2019,SUMEDANG,Netral,-2.227,0.0
+Jagung,utama,Nol,-,2019,INDRAMAYU,Netral,-14.496,0.0
+Jagung,utama,Nol,-,2019,SUBANG,Netral,-7.267,0.0
+Jagung,utama,Nol,-,2019,PURWAKARTA,Netral,1.5,0.0
+Jagung,utama,Nol,-,2019,KARAWANG,Netral,-8.894,0.0
+Jagung,utama,Nol,-,2019,BANDUNG BARAT,Netral,-25.863,0.0
+Jagung,utama,Nol,-,2019,PANGANDARAN,Netral,12.617,0.0
+Jagung,utama,Nol,-,2019,KOTA BANJAR,Netral,9.773,0.0
+Jagung,utama,Rata-rata global,-,2019,BOGOR,Netral,-28.424,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,SUKABUMI,Netral,0.319,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,CIANJUR,Netral,-10.485,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,GARUT,Netral,-5.818,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,TASIKMALAYA,Netral,-9.299,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,CIAMIS,Netral,5.561,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,KUNINGAN,Netral,6.953,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,CIREBON,Netral,5.408,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,MAJALENGKA,Netral,-4.676,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,SUMEDANG,Netral,-2.227,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,INDRAMAYU,Netral,-14.496,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,SUBANG,Netral,-7.267,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,PURWAKARTA,Netral,1.5,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,KARAWANG,Netral,-8.894,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,BANDUNG BARAT,Netral,-25.863,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,PANGANDARAN,Netral,12.617,0.025857142857142777
+Jagung,utama,Rata-rata global,-,2019,KOTA BANJAR,Netral,9.773,0.025857142857142777
+Jagung,utama,Rata-rata per wilayah,-,2019,BOGOR,Netral,-28.424,-0.06849999999999941
+Jagung,utama,Rata-rata per wilayah,-,2019,SUKABUMI,Netral,0.319,-0.00012499999999970868
+Jagung,utama,Rata-rata per wilayah,-,2019,CIANJUR,Netral,-10.485,0.004999999999999949
+Jagung,utama,Rata-rata per wilayah,-,2019,GARUT,Netral,-5.818,0.00012499999999995154
+Jagung,utama,Rata-rata per wilayah,-,2019,TASIKMALAYA,Netral,-9.299,-5.551115123125783e-17
+Jagung,utama,Rata-rata per wilayah,-,2019,CIAMIS,Netral,5.561,-2.220446049250313e-16
+Jagung,utama,Rata-rata per wilayah,-,2019,KUNINGAN,Netral,6.953,-0.0058749999999998526
+Jagung,utama,Rata-rata per wilayah,-,2019,CIREBON,Netral,5.408,0.002124999999999655
+Jagung,utama,Rata-rata per wilayah,-,2019,MAJALENGKA,Netral,-4.676,-0.00012500000000004174
+Jagung,utama,Rata-rata per wilayah,-,2019,SUMEDANG,Netral,-2.227,-0.001000000000000112
+Jagung,utama,Rata-rata per wilayah,-,2019,INDRAMAYU,Netral,-14.496,0.004124999999999934
+Jagung,utama,Rata-rata per wilayah,-,2019,SUBANG,Netral,-7.267,0.07687499999999992
+Jagung,utama,Rata-rata per wilayah,-,2019,PURWAKARTA,Netral,1.5,-0.005833333333333209
+Jagung,utama,Rata-rata per wilayah,-,2019,KARAWANG,Netral,-8.894,3.1456319031046104e-16
+Jagung,utama,Rata-rata per wilayah,-,2019,BANDUNG BARAT,Netral,-25.863,-0.010875000000000384
+Jagung,utama,Rata-rata per wilayah,-,2019,PANGANDARAN,Netral,12.617,-0.031142857142857305
+Jagung,utama,Rata-rata per wilayah,-,2019,KOTA BANJAR,Netral,9.773,0.41787500000000044
+Jagung,utama,Median per wilayah,-,2019,BOGOR,Netral,-28.424,-4.991
+Jagung,utama,Median per wilayah,-,2019,SUKABUMI,Netral,0.319,0.9390000000000001
+Jagung,utama,Median per wilayah,-,2019,CIANJUR,Netral,-10.485,2.8575
+Jagung,utama,Median per wilayah,-,2019,GARUT,Netral,-5.818,0.2125
+Jagung,utama,Median per wilayah,-,2019,TASIKMALAYA,Netral,-9.299,-0.06900000000000006
+Jagung,utama,Median per wilayah,-,2019,CIAMIS,Netral,5.561,-2.1445
+Jagung,utama,Median per wilayah,-,2019,KUNINGAN,Netral,6.953,-1.513
+Jagung,utama,Median per wilayah,-,2019,CIREBON,Netral,5.408,1.93
+Jagung,utama,Median per wilayah,-,2019,MAJALENGKA,Netral,-4.676,0.5200000000000001
+Jagung,utama,Median per wilayah,-,2019,SUMEDANG,Netral,-2.227,-1.832
+Jagung,utama,Median per wilayah,-,2019,INDRAMAYU,Netral,-14.496,2.3145
+Jagung,utama,Median per wilayah,-,2019,SUBANG,Netral,-7.267,-2.4225
+Jagung,utama,Median per wilayah,-,2019,PURWAKARTA,Netral,1.5,0.351
+Jagung,utama,Median per wilayah,-,2019,KARAWANG,Netral,-8.894,-2.037
+Jagung,utama,Median per wilayah,-,2019,BANDUNG BARAT,Netral,-25.863,2.194
+Jagung,utama,Median per wilayah,-,2019,PANGANDARAN,Netral,12.617,-0.172
+Jagung,utama,Median per wilayah,-,2019,KOTA BANJAR,Netral,9.773,-0.17450000000000004
+Jagung,utama,Ridge,ENSO saja,2019,BOGOR,Netral,-28.424,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,SUKABUMI,Netral,0.319,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,CIANJUR,Netral,-10.485,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,GARUT,Netral,-5.818,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,TASIKMALAYA,Netral,-9.299,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,CIAMIS,Netral,5.561,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,KUNINGAN,Netral,6.953,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,CIREBON,Netral,5.408,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,MAJALENGKA,Netral,-4.676,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,SUMEDANG,Netral,-2.227,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,INDRAMAYU,Netral,-14.496,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,SUBANG,Netral,-7.267,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,PURWAKARTA,Netral,1.5,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,KARAWANG,Netral,-8.894,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,BANDUNG BARAT,Netral,-25.863,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,PANGANDARAN,Netral,12.617,-0.06937257975689443
+Jagung,utama,Ridge,ENSO saja,2019,KOTA BANJAR,Netral,9.773,-0.06937257975689443
+Jagung,utama,Ridge,Iklim lokal,2019,BOGOR,Netral,-28.424,-3.510202822739247
+Jagung,utama,Ridge,Iklim lokal,2019,SUKABUMI,Netral,0.319,-3.865300106581327
+Jagung,utama,Ridge,Iklim lokal,2019,CIANJUR,Netral,-10.485,-3.7969833129339294
+Jagung,utama,Ridge,Iklim lokal,2019,GARUT,Netral,-5.818,-4.702368308486924
+Jagung,utama,Ridge,Iklim lokal,2019,TASIKMALAYA,Netral,-9.299,-5.237267938094582
+Jagung,utama,Ridge,Iklim lokal,2019,CIAMIS,Netral,5.561,-5.179021615598812
+Jagung,utama,Ridge,Iklim lokal,2019,KUNINGAN,Netral,6.953,-3.6135319319060804
+Jagung,utama,Ridge,Iklim lokal,2019,CIREBON,Netral,5.408,-3.635264818052496
+Jagung,utama,Ridge,Iklim lokal,2019,MAJALENGKA,Netral,-4.676,-4.215490297385535
+Jagung,utama,Ridge,Iklim lokal,2019,SUMEDANG,Netral,-2.227,-4.276764378079965
+Jagung,utama,Ridge,Iklim lokal,2019,INDRAMAYU,Netral,-14.496,-4.333455524242942
+Jagung,utama,Ridge,Iklim lokal,2019,SUBANG,Netral,-7.267,-3.9174152777538445
+Jagung,utama,Ridge,Iklim lokal,2019,PURWAKARTA,Netral,1.5,-3.7248703040952456
+Jagung,utama,Ridge,Iklim lokal,2019,KARAWANG,Netral,-8.894,-3.407813374532983
+Jagung,utama,Ridge,Iklim lokal,2019,BANDUNG BARAT,Netral,-25.863,-4.161676776627609
+Jagung,utama,Ridge,Iklim lokal,2019,PANGANDARAN,Netral,12.617,-5.169834951715998
+Jagung,utama,Ridge,Iklim lokal,2019,KOTA BANJAR,Netral,9.773,-4.874177642067335
+Jagung,utama,Ridge,Iklim+ENSO,2019,BOGOR,Netral,-28.424,-1.3558781350844047
+Jagung,utama,Ridge,Iklim+ENSO,2019,SUKABUMI,Netral,0.319,-1.3753637113010817
+Jagung,utama,Ridge,Iklim+ENSO,2019,CIANJUR,Netral,-10.485,-1.3859428141942782
+Jagung,utama,Ridge,Iklim+ENSO,2019,GARUT,Netral,-5.818,-1.5364005249826524
+Jagung,utama,Ridge,Iklim+ENSO,2019,TASIKMALAYA,Netral,-9.299,-1.6687571214497283
+Jagung,utama,Ridge,Iklim+ENSO,2019,CIAMIS,Netral,5.561,-1.615556187208884
+Jagung,utama,Ridge,Iklim+ENSO,2019,KUNINGAN,Netral,6.953,-1.237964870410928
+Jagung,utama,Ridge,Iklim+ENSO,2019,CIREBON,Netral,5.408,-1.2107924030046382
+Jagung,utama,Ridge,Iklim+ENSO,2019,MAJALENGKA,Netral,-4.676,-1.371996729958989
+Jagung,utama,Ridge,Iklim+ENSO,2019,SUMEDANG,Netral,-2.227,-1.4182393793472858
+Jagung,utama,Ridge,Iklim+ENSO,2019,INDRAMAYU,Netral,-14.496,-1.379823150053757
+Jagung,utama,Ridge,Iklim+ENSO,2019,SUBANG,Netral,-7.267,-1.3594653482329906
+Jagung,utama,Ridge,Iklim+ENSO,2019,PURWAKARTA,Netral,1.5,-1.3533636993230924
+Jagung,utama,Ridge,Iklim+ENSO,2019,KARAWANG,Netral,-8.894,-1.2860708073268607
+Jagung,utama,Ridge,Iklim+ENSO,2019,BANDUNG BARAT,Netral,-25.863,-1.467309896412229
+Jagung,utama,Ridge,Iklim+ENSO,2019,PANGANDARAN,Netral,12.617,-1.5225017353720673
+Jagung,utama,Ridge,Iklim+ENSO,2019,KOTA BANJAR,Netral,9.773,-1.5402245036256832
+Jagung,utama,EBM sederhana,ENSO saja,2019,BOGOR,Netral,-28.424,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,SUKABUMI,Netral,0.319,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,CIANJUR,Netral,-10.485,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,GARUT,Netral,-5.818,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,TASIKMALAYA,Netral,-9.299,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,CIAMIS,Netral,5.561,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,KUNINGAN,Netral,6.953,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,CIREBON,Netral,5.408,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,MAJALENGKA,Netral,-4.676,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,SUMEDANG,Netral,-2.227,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,INDRAMAYU,Netral,-14.496,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,SUBANG,Netral,-7.267,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,PURWAKARTA,Netral,1.5,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,KARAWANG,Netral,-8.894,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,BANDUNG BARAT,Netral,-25.863,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,PANGANDARAN,Netral,12.617,-2.764655563740978
+Jagung,utama,EBM sederhana,ENSO saja,2019,KOTA BANJAR,Netral,9.773,-2.764655563740978
+Jagung,utama,EBM sederhana,Iklim lokal,2019,BOGOR,Netral,-28.424,-4.883163710718783
+Jagung,utama,EBM sederhana,Iklim lokal,2019,SUKABUMI,Netral,0.319,-6.43884352959047
+Jagung,utama,EBM sederhana,Iklim lokal,2019,CIANJUR,Netral,-10.485,-6.979093565141942
+Jagung,utama,EBM sederhana,Iklim lokal,2019,GARUT,Netral,-5.818,-5.714519251894048
+Jagung,utama,EBM sederhana,Iklim lokal,2019,TASIKMALAYA,Netral,-9.299,-7.213011604238636
+Jagung,utama,EBM sederhana,Iklim lokal,2019,CIAMIS,Netral,5.561,-5.971941292411337
+Jagung,utama,EBM sederhana,Iklim lokal,2019,KUNINGAN,Netral,6.953,-3.100500219352731
+Jagung,utama,EBM sederhana,Iklim lokal,2019,CIREBON,Netral,5.408,-2.038692647937883
+Jagung,utama,EBM sederhana,Iklim lokal,2019,MAJALENGKA,Netral,-4.676,-4.799695967934946
+Jagung,utama,EBM sederhana,Iklim lokal,2019,SUMEDANG,Netral,-2.227,-4.77730542104452
+Jagung,utama,EBM sederhana,Iklim lokal,2019,INDRAMAYU,Netral,-14.496,-3.0127659572418284
+Jagung,utama,EBM sederhana,Iklim lokal,2019,SUBANG,Netral,-7.267,-5.111967584804083
+Jagung,utama,EBM sederhana,Iklim lokal,2019,PURWAKARTA,Netral,1.5,-5.503358073434832
+Jagung,utama,EBM sederhana,Iklim lokal,2019,KARAWANG,Netral,-8.894,-4.54738394974116
+Jagung,utama,EBM sederhana,Iklim lokal,2019,BANDUNG BARAT,Netral,-25.863,-5.450551598913108
+Jagung,utama,EBM sederhana,Iklim lokal,2019,PANGANDARAN,Netral,12.617,-2.6403143185069147
+Jagung,utama,EBM sederhana,Iklim lokal,2019,KOTA BANJAR,Netral,9.773,-5.285471562526194
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,BOGOR,Netral,-28.424,-2.5053637812367846
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,SUKABUMI,Netral,0.319,-4.310529380713915
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,CIANJUR,Netral,-10.485,-4.73226583738091
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,GARUT,Netral,-5.818,-3.8919128048806524
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,TASIKMALAYA,Netral,-9.299,-5.545108420739719
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,CIAMIS,Netral,5.561,-4.684962108992483
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,KUNINGAN,Netral,6.953,-1.939794453547627
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,CIREBON,Netral,5.408,-2.6859775412705282
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,MAJALENGKA,Netral,-4.676,-3.1537457647085585
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,SUMEDANG,Netral,-2.227,-3.1452414813850655
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,INDRAMAYU,Netral,-14.496,-2.738974028620195
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,SUBANG,Netral,-7.267,-3.3297194843632454
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,PURWAKARTA,Netral,1.5,-3.3705056147490673
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,KARAWANG,Netral,-8.894,-2.459304061808038
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,BANDUNG BARAT,Netral,-25.863,-3.442805623290192
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,PANGANDARAN,Netral,12.617,-2.276108281271675
+Jagung,utama,EBM sederhana,Iklim+ENSO,2019,KOTA BANJAR,Netral,9.773,-3.727490549545764
+Jagung,utama,Nol,-,2020,BOGOR,La Nina,-15.85,0.0
+Jagung,utama,Nol,-,2020,SUKABUMI,La Nina,3.013,0.0
+Jagung,utama,Nol,-,2020,CIANJUR,La Nina,-13.915,0.0
+Jagung,utama,Nol,-,2020,GARUT,La Nina,-9.642,0.0
+Jagung,utama,Nol,-,2020,TASIKMALAYA,La Nina,-0.763,0.0
+Jagung,utama,Nol,-,2020,CIAMIS,La Nina,2.23,0.0
+Jagung,utama,Nol,-,2020,KUNINGAN,La Nina,-4.942,0.0
+Jagung,utama,Nol,-,2020,CIREBON,La Nina,-16.418,0.0
+Jagung,utama,Nol,-,2020,MAJALENGKA,La Nina,-11.717,0.0
+Jagung,utama,Nol,-,2020,SUMEDANG,La Nina,-13.92,0.0
+Jagung,utama,Nol,-,2020,INDRAMAYU,La Nina,-17.505,0.0
+Jagung,utama,Nol,-,2020,SUBANG,La Nina,-12.818,0.0
+Jagung,utama,Nol,-,2020,PURWAKARTA,La Nina,-7.392,0.0
+Jagung,utama,Nol,-,2020,KARAWANG,La Nina,-7.006,0.0
+Jagung,utama,Nol,-,2020,BANDUNG BARAT,La Nina,-9.484,0.0
+Jagung,utama,Nol,-,2020,PANGANDARAN,La Nina,-0.406,0.0
+Jagung,utama,Nol,-,2020,KOTA BANJAR,La Nina,-2.705,0.0
+Jagung,utama,Rata-rata global,-,2020,BOGOR,La Nina,-15.85,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,SUKABUMI,La Nina,3.013,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,CIANJUR,La Nina,-13.915,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,GARUT,La Nina,-9.642,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,TASIKMALAYA,La Nina,-0.763,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,CIAMIS,La Nina,2.23,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,KUNINGAN,La Nina,-4.942,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,CIREBON,La Nina,-16.418,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,MAJALENGKA,La Nina,-11.717,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,SUMEDANG,La Nina,-13.92,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,INDRAMAYU,La Nina,-17.505,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,SUBANG,La Nina,-12.818,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,PURWAKARTA,La Nina,-7.392,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,KARAWANG,La Nina,-7.006,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,BANDUNG BARAT,La Nina,-9.484,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,PANGANDARAN,La Nina,-0.406,0.016418604651162814
+Jagung,utama,Rata-rata global,-,2020,KOTA BANJAR,La Nina,-2.705,0.016418604651162814
+Jagung,utama,Rata-rata per wilayah,-,2020,BOGOR,La Nina,-15.85,-0.03166666666666732
+Jagung,utama,Rata-rata per wilayah,-,2020,SUKABUMI,La Nina,3.013,-0.0002500000000000835
+Jagung,utama,Rata-rata per wilayah,-,2020,CIANJUR,La Nina,-13.915,0.002875000000000183
+Jagung,utama,Rata-rata per wilayah,-,2020,GARUT,La Nina,-9.642,-0.00025000000000005573
+Jagung,utama,Rata-rata per wilayah,-,2020,TASIKMALAYA,La Nina,-0.763,0.00012500000000004174
+Jagung,utama,Rata-rata per wilayah,-,2020,CIAMIS,La Nina,2.23,0.00012499999999993072
+Jagung,utama,Rata-rata per wilayah,-,2020,KUNINGAN,La Nina,-4.942,-0.01949999999999985
+Jagung,utama,Rata-rata per wilayah,-,2020,CIREBON,La Nina,-16.418,-0.0018750000000000155
+Jagung,utama,Rata-rata per wilayah,-,2020,MAJALENGKA,La Nina,-11.717,0.00012499999999998623
+Jagung,utama,Rata-rata per wilayah,-,2020,SUMEDANG,La Nina,-13.92,-0.0031249999999997113
+Jagung,utama,Rata-rata per wilayah,-,2020,INDRAMAYU,La Nina,-17.505,0.0024999999999999467
+Jagung,utama,Rata-rata per wilayah,-,2020,SUBANG,La Nina,-12.818,0.058374999999999955
+Jagung,utama,Rata-rata per wilayah,-,2020,PURWAKARTA,La Nina,-7.392,-0.009000000000000044
+Jagung,utama,Rata-rata per wilayah,-,2020,KARAWANG,La Nina,-7.006,-0.00016666666666683336
+Jagung,utama,Rata-rata per wilayah,-,2020,BANDUNG BARAT,La Nina,-9.484,-0.006000000000000144
+Jagung,utama,Rata-rata per wilayah,-,2020,PANGANDARAN,La Nina,-0.406,-0.04157142857142863
+Jagung,utama,Rata-rata per wilayah,-,2020,KOTA BANJAR,La Nina,-2.705,0.2986249999999995
+Jagung,utama,Median per wilayah,-,2020,BOGOR,La Nina,-15.85,-3.475
+Jagung,utama,Median per wilayah,-,2020,SUKABUMI,La Nina,3.013,0.6105
+Jagung,utama,Median per wilayah,-,2020,CIANJUR,La Nina,-13.915,2.233
+Jagung,utama,Median per wilayah,-,2020,GARUT,La Nina,-9.642,-0.769
+Jagung,utama,Median per wilayah,-,2020,TASIKMALAYA,La Nina,-0.763,0.38550000000000006
+Jagung,utama,Median per wilayah,-,2020,CIAMIS,La Nina,2.23,-2.3295000000000003
+Jagung,utama,Median per wilayah,-,2020,KUNINGAN,La Nina,-4.942,0.6255
+Jagung,utama,Median per wilayah,-,2020,CIREBON,La Nina,-16.418,0.4755
+Jagung,utama,Median per wilayah,-,2020,MAJALENGKA,La Nina,-11.717,-0.5765
+Jagung,utama,Median per wilayah,-,2020,SUMEDANG,La Nina,-13.92,-2.681
+Jagung,utama,Median per wilayah,-,2020,INDRAMAYU,La Nina,-17.505,2.0164999999999997
+Jagung,utama,Median per wilayah,-,2020,SUBANG,La Nina,-12.818,-3.0715
+Jagung,utama,Median per wilayah,-,2020,PURWAKARTA,La Nina,-7.392,-0.8585
+Jagung,utama,Median per wilayah,-,2020,KARAWANG,La Nina,-7.006,-2.047
+Jagung,utama,Median per wilayah,-,2020,BANDUNG BARAT,La Nina,-9.484,3.331
+Jagung,utama,Median per wilayah,-,2020,PANGANDARAN,La Nina,-0.406,-1.862
+Jagung,utama,Median per wilayah,-,2020,KOTA BANJAR,La Nina,-2.705,1.8359999999999999
+Jagung,utama,Ridge,ENSO saja,2020,BOGOR,La Nina,-15.85,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,SUKABUMI,La Nina,3.013,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,CIANJUR,La Nina,-13.915,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,GARUT,La Nina,-9.642,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,TASIKMALAYA,La Nina,-0.763,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,CIAMIS,La Nina,2.23,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,KUNINGAN,La Nina,-4.942,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,CIREBON,La Nina,-16.418,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,MAJALENGKA,La Nina,-11.717,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,SUMEDANG,La Nina,-13.92,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,INDRAMAYU,La Nina,-17.505,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,SUBANG,La Nina,-12.818,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,PURWAKARTA,La Nina,-7.392,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,KARAWANG,La Nina,-7.006,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,BANDUNG BARAT,La Nina,-9.484,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,PANGANDARAN,La Nina,-0.406,3.2179241325362757
+Jagung,utama,Ridge,ENSO saja,2020,KOTA BANJAR,La Nina,-2.705,3.2179241325362757
+Jagung,utama,Ridge,Iklim lokal,2020,BOGOR,La Nina,-15.85,0.5844172460965499
+Jagung,utama,Ridge,Iklim lokal,2020,SUKABUMI,La Nina,3.013,1.2151323872201114
+Jagung,utama,Ridge,Iklim lokal,2020,CIANJUR,La Nina,-13.915,0.7469332933445613
+Jagung,utama,Ridge,Iklim lokal,2020,GARUT,La Nina,-9.642,0.11101715520220778
+Jagung,utama,Ridge,Iklim lokal,2020,TASIKMALAYA,La Nina,-0.763,0.2223839073341467
+Jagung,utama,Ridge,Iklim lokal,2020,CIAMIS,La Nina,2.23,0.8761638071444698
+Jagung,utama,Ridge,Iklim lokal,2020,KUNINGAN,La Nina,-4.942,0.8782210917157932
+Jagung,utama,Ridge,Iklim lokal,2020,CIREBON,La Nina,-16.418,0.4486708111379599
+Jagung,utama,Ridge,Iklim lokal,2020,MAJALENGKA,La Nina,-11.717,0.4858342010838986
+Jagung,utama,Ridge,Iklim lokal,2020,SUMEDANG,La Nina,-13.92,0.19403173220830122
+Jagung,utama,Ridge,Iklim lokal,2020,INDRAMAYU,La Nina,-17.505,-0.21858045207101473
+Jagung,utama,Ridge,Iklim lokal,2020,SUBANG,La Nina,-12.818,-0.14875866133921323
+Jagung,utama,Ridge,Iklim lokal,2020,PURWAKARTA,La Nina,-7.392,0.18030887787152922
+Jagung,utama,Ridge,Iklim lokal,2020,KARAWANG,La Nina,-7.006,0.19394120490721933
+Jagung,utama,Ridge,Iklim lokal,2020,BANDUNG BARAT,La Nina,-9.484,0.45810735759085497
+Jagung,utama,Ridge,Iklim lokal,2020,PANGANDARAN,La Nina,-0.406,-0.05780822768580101
+Jagung,utama,Ridge,Iklim lokal,2020,KOTA BANJAR,La Nina,-2.705,0.8518853587767158
+Jagung,utama,Ridge,Iklim+ENSO,2020,BOGOR,La Nina,-15.85,1.078130786195933
+Jagung,utama,Ridge,Iklim+ENSO,2020,SUKABUMI,La Nina,3.013,1.4314754464005726
+Jagung,utama,Ridge,Iklim+ENSO,2020,CIANJUR,La Nina,-13.915,1.177044102133105
+Jagung,utama,Ridge,Iklim+ENSO,2020,GARUT,La Nina,-9.642,0.8851038868187318
+Jagung,utama,Ridge,Iklim+ENSO,2020,TASIKMALAYA,La Nina,-0.763,1.020586736290667
+Jagung,utama,Ridge,Iklim+ENSO,2020,CIAMIS,La Nina,2.23,1.3480722727506758
+Jagung,utama,Ridge,Iklim+ENSO,2020,KUNINGAN,La Nina,-4.942,1.233287536389797
+Jagung,utama,Ridge,Iklim+ENSO,2020,CIREBON,La Nina,-16.418,0.9741012886444994
+Jagung,utama,Ridge,Iklim+ENSO,2020,MAJALENGKA,La Nina,-11.717,1.0068570359978521
+Jagung,utama,Ridge,Iklim+ENSO,2020,SUMEDANG,La Nina,-13.92,0.8380437938023463
+Jagung,utama,Ridge,Iklim+ENSO,2020,INDRAMAYU,La Nina,-17.505,0.5966723320707973
+Jagung,utama,Ridge,Iklim+ENSO,2020,SUBANG,La Nina,-12.818,0.6353682914314228
+Jagung,utama,Ridge,Iklim+ENSO,2020,PURWAKARTA,La Nina,-7.392,0.8120569027349577
+Jagung,utama,Ridge,Iklim+ENSO,2020,KARAWANG,La Nina,-7.006,0.8461762033525625
+Jagung,utama,Ridge,Iklim+ENSO,2020,BANDUNG BARAT,La Nina,-9.484,1.000509351269159
+Jagung,utama,Ridge,Iklim+ENSO,2020,PANGANDARAN,La Nina,-0.406,0.8895405139357199
+Jagung,utama,Ridge,Iklim+ENSO,2020,KOTA BANJAR,La Nina,-2.705,1.332777949986814
+Jagung,utama,EBM sederhana,ENSO saja,2020,BOGOR,La Nina,-15.85,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,SUKABUMI,La Nina,3.013,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,CIANJUR,La Nina,-13.915,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,GARUT,La Nina,-9.642,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,TASIKMALAYA,La Nina,-0.763,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,CIAMIS,La Nina,2.23,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,KUNINGAN,La Nina,-4.942,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,CIREBON,La Nina,-16.418,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,MAJALENGKA,La Nina,-11.717,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,SUMEDANG,La Nina,-13.92,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,INDRAMAYU,La Nina,-17.505,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,SUBANG,La Nina,-12.818,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,PURWAKARTA,La Nina,-7.392,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,KARAWANG,La Nina,-7.006,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,BANDUNG BARAT,La Nina,-9.484,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,PANGANDARAN,La Nina,-0.406,2.4088599631048933
+Jagung,utama,EBM sederhana,ENSO saja,2020,KOTA BANJAR,La Nina,-2.705,2.4088599631048933
+Jagung,utama,EBM sederhana,Iklim lokal,2020,BOGOR,La Nina,-15.85,-0.5244221761180943
+Jagung,utama,EBM sederhana,Iklim lokal,2020,SUKABUMI,La Nina,3.013,-0.2281712933069327
+Jagung,utama,EBM sederhana,Iklim lokal,2020,CIANJUR,La Nina,-13.915,-0.5724459640725195
+Jagung,utama,EBM sederhana,Iklim lokal,2020,GARUT,La Nina,-9.642,-2.324880016424715
+Jagung,utama,EBM sederhana,Iklim lokal,2020,TASIKMALAYA,La Nina,-0.763,-2.2016751140482556
+Jagung,utama,EBM sederhana,Iklim lokal,2020,CIAMIS,La Nina,2.23,0.24355269746099828
+Jagung,utama,EBM sederhana,Iklim lokal,2020,KUNINGAN,La Nina,-4.942,-0.40156575983110776
+Jagung,utama,EBM sederhana,Iklim lokal,2020,CIREBON,La Nina,-16.418,-0.6324032163688953
+Jagung,utama,EBM sederhana,Iklim lokal,2020,MAJALENGKA,La Nina,-11.717,-0.5974220029424575
+Jagung,utama,EBM sederhana,Iklim lokal,2020,SUMEDANG,La Nina,-13.92,0.60909071050182
+Jagung,utama,EBM sederhana,Iklim lokal,2020,INDRAMAYU,La Nina,-17.505,-1.0679372055545964
+Jagung,utama,EBM sederhana,Iklim lokal,2020,SUBANG,La Nina,-12.818,-0.28119212730741927
+Jagung,utama,EBM sederhana,Iklim lokal,2020,PURWAKARTA,La Nina,-7.392,-0.6180450321029097
+Jagung,utama,EBM sederhana,Iklim lokal,2020,KARAWANG,La Nina,-7.006,-0.18218311395168899
+Jagung,utama,EBM sederhana,Iklim lokal,2020,BANDUNG BARAT,La Nina,-9.484,-0.6580391834247379
+Jagung,utama,EBM sederhana,Iklim lokal,2020,PANGANDARAN,La Nina,-0.406,-1.9349472066174729
+Jagung,utama,EBM sederhana,Iklim lokal,2020,KOTA BANJAR,La Nina,-2.705,0.5681093167966276
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,BOGOR,La Nina,-15.85,0.5227981626637432
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,SUKABUMI,La Nina,3.013,0.9760505065309752
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,CIANJUR,La Nina,-13.915,0.4849899377951134
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,GARUT,La Nina,-9.642,-0.5120663176257383
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,TASIKMALAYA,La Nina,-0.763,-0.30903969976215895
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,CIAMIS,La Nina,2.23,1.607319479582659
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,KUNINGAN,La Nina,-4.942,0.7007770548901084
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,CIREBON,La Nina,-16.418,0.37089902231638244
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,MAJALENGKA,La Nina,-11.717,0.4100538305841714
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,SUMEDANG,La Nina,-13.92,1.3714699017682817
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,INDRAMAYU,La Nina,-17.505,0.31018986099991036
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,SUBANG,La Nina,-12.818,0.8022139907639589
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,PURWAKARTA,La Nina,-7.392,0.28388108717743216
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,KARAWANG,La Nina,-7.006,0.9240345083169192
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,BANDUNG BARAT,La Nina,-9.484,0.3748694404542398
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,PANGANDARAN,La Nina,-0.406,-0.526912251210591
+Jagung,utama,EBM sederhana,Iklim+ENSO,2020,KOTA BANJAR,La Nina,-2.705,1.5917544328326856
+Jagung,utama,Nol,-,2021,BOGOR,La Nina,18.893,0.0
+Jagung,utama,Nol,-,2021,SUKABUMI,La Nina,-6.628,0.0
+Jagung,utama,Nol,-,2021,CIANJUR,La Nina,-5.973,0.0
+Jagung,utama,Nol,-,2021,GARUT,La Nina,8.334,0.0
+Jagung,utama,Nol,-,2021,TASIKMALAYA,La Nina,3.094,0.0
+Jagung,utama,Nol,-,2021,CIAMIS,La Nina,2.562,0.0
+Jagung,utama,Nol,-,2021,KUNINGAN,La Nina,-0.272,0.0
+Jagung,utama,Nol,-,2021,CIREBON,La Nina,-0.764,0.0
+Jagung,utama,Nol,-,2021,MAJALENGKA,La Nina,-6.256,0.0
+Jagung,utama,Nol,-,2021,SUMEDANG,La Nina,15.718,0.0
+Jagung,utama,Nol,-,2021,INDRAMAYU,La Nina,-6.651,0.0
+Jagung,utama,Nol,-,2021,SUBANG,La Nina,-1.191,0.0
+Jagung,utama,Nol,-,2021,PURWAKARTA,La Nina,2.462,0.0
+Jagung,utama,Nol,-,2021,KARAWANG,La Nina,2.702,0.0
+Jagung,utama,Nol,-,2021,BANDUNG BARAT,La Nina,-3.891,0.0
+Jagung,utama,Nol,-,2021,PANGANDARAN,La Nina,-13.524,0.0
+Jagung,utama,Nol,-,2021,KOTA BANJAR,La Nina,-19.837,0.0
+Jagung,utama,Rata-rata global,-,2021,BOGOR,La Nina,18.893,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,SUKABUMI,La Nina,-6.628,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,CIANJUR,La Nina,-5.973,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,GARUT,La Nina,8.334,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,TASIKMALAYA,La Nina,3.094,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,CIAMIS,La Nina,2.562,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,KUNINGAN,La Nina,-0.272,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,CIREBON,La Nina,-0.764,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,MAJALENGKA,La Nina,-6.256,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,SUMEDANG,La Nina,15.718,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,INDRAMAYU,La Nina,-6.651,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,SUBANG,La Nina,-1.191,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,PURWAKARTA,La Nina,2.462,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,KARAWANG,La Nina,2.702,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,BANDUNG BARAT,La Nina,-3.891,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,PANGANDARAN,La Nina,-13.524,0.011713178294573802
+Jagung,utama,Rata-rata global,-,2021,KOTA BANJAR,La Nina,-19.837,0.011713178294573802
+Jagung,utama,Rata-rata per wilayah,-,2021,BOGOR,La Nina,18.893,-0.01466666666666668
+Jagung,utama,Rata-rata per wilayah,-,2021,SUKABUMI,La Nina,-6.628,-2.220446049250313e-16
+Jagung,utama,Rata-rata per wilayah,-,2021,CIANJUR,La Nina,-5.973,0.006500000000000006
+Jagung,utama,Rata-rata per wilayah,-,2021,GARUT,La Nina,8.334,0.0032500000000000306
+Jagung,utama,Rata-rata per wilayah,-,2021,TASIKMALAYA,La Nina,3.094,6.938893903907228e-17
+Jagung,utama,Rata-rata per wilayah,-,2021,CIAMIS,La Nina,2.562,0.0001250000000002638
+Jagung,utama,Rata-rata per wilayah,-,2021,KUNINGAN,La Nina,-0.272,-0.014625000000000332
+Jagung,utama,Rata-rata per wilayah,-,2021,CIREBON,La Nina,-0.764,0.0008750000000000147
+Jagung,utama,Rata-rata per wilayah,-,2021,MAJALENGKA,La Nina,-6.256,0.00012499999999970868
+Jagung,utama,Rata-rata per wilayah,-,2021,SUMEDANG,La Nina,15.718,0.0003749999999998477
+Jagung,utama,Rata-rata per wilayah,-,2021,INDRAMAYU,La Nina,-6.651,0.005125000000000046
+Jagung,utama,Rata-rata per wilayah,-,2021,SUBANG,La Nina,-1.191,0.1127499999999998
+Jagung,utama,Rata-rata per wilayah,-,2021,PURWAKARTA,La Nina,2.462,-0.005999999999999932
+Jagung,utama,Rata-rata per wilayah,-,2021,KARAWANG,La Nina,2.702,-0.0004999999999997229
+Jagung,utama,Rata-rata per wilayah,-,2021,BANDUNG BARAT,La Nina,-3.891,-0.0030000000000002663
+Jagung,utama,Rata-rata per wilayah,-,2021,PANGANDARAN,La Nina,-13.524,-0.06657142857142821
+Jagung,utama,Rata-rata per wilayah,-,2021,KOTA BANJAR,La Nina,-19.837,0.1515000000000002
+Jagung,utama,Median per wilayah,-,2021,BOGOR,La Nina,18.893,-7.128500000000001
+Jagung,utama,Median per wilayah,-,2021,SUKABUMI,La Nina,-6.628,0.546
+Jagung,utama,Median per wilayah,-,2021,CIANJUR,La Nina,-5.973,3.194
+Jagung,utama,Median per wilayah,-,2021,GARUT,La Nina,8.334,0.7185
+Jagung,utama,Median per wilayah,-,2021,TASIKMALAYA,La Nina,3.094,-0.6045
+Jagung,utama,Median per wilayah,-,2021,CIAMIS,La Nina,2.562,-2.327
+Jagung,utama,Median per wilayah,-,2021,KUNINGAN,La Nina,-0.272,-0.9584999999999999
+Jagung,utama,Median per wilayah,-,2021,CIREBON,La Nina,-0.764,2.173
+Jagung,utama,Median per wilayah,-,2021,MAJALENGKA,La Nina,-6.256,-0.0045000000000000595
+Jagung,utama,Median per wilayah,-,2021,SUMEDANG,La Nina,15.718,-0.8795000000000001
+Jagung,utama,Median per wilayah,-,2021,INDRAMAYU,La Nina,-6.651,3.2600000000000002
+Jagung,utama,Median per wilayah,-,2021,SUBANG,La Nina,-1.191,-4.339
+Jagung,utama,Median per wilayah,-,2021,PURWAKARTA,La Nina,2.462,0.5349999999999999
+Jagung,utama,Median per wilayah,-,2021,KARAWANG,La Nina,2.702,-2.915
+Jagung,utama,Median per wilayah,-,2021,BANDUNG BARAT,La Nina,-3.891,3.9855000000000005
+Jagung,utama,Median per wilayah,-,2021,PANGANDARAN,La Nina,-13.524,-2.739
+Jagung,utama,Median per wilayah,-,2021,KOTA BANJAR,La Nina,-19.837,1.3625
+Jagung,utama,Ridge,ENSO saja,2021,BOGOR,La Nina,18.893,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,SUKABUMI,La Nina,-6.628,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,CIANJUR,La Nina,-5.973,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,GARUT,La Nina,8.334,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,TASIKMALAYA,La Nina,3.094,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,CIAMIS,La Nina,2.562,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,KUNINGAN,La Nina,-0.272,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,CIREBON,La Nina,-0.764,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,MAJALENGKA,La Nina,-6.256,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,SUMEDANG,La Nina,15.718,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,INDRAMAYU,La Nina,-6.651,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,SUBANG,La Nina,-1.191,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,PURWAKARTA,La Nina,2.462,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,KARAWANG,La Nina,2.702,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,BANDUNG BARAT,La Nina,-3.891,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,PANGANDARAN,La Nina,-13.524,0.0936732123268021
+Jagung,utama,Ridge,ENSO saja,2021,KOTA BANJAR,La Nina,-19.837,0.0936732123268021
+Jagung,utama,Ridge,Iklim lokal,2021,BOGOR,La Nina,18.893,2.555100723193856
+Jagung,utama,Ridge,Iklim lokal,2021,SUKABUMI,La Nina,-6.628,3.6617407363673604
+Jagung,utama,Ridge,Iklim lokal,2021,CIANJUR,La Nina,-5.973,2.943461717207922
+Jagung,utama,Ridge,Iklim lokal,2021,GARUT,La Nina,8.334,1.05493573586368
+Jagung,utama,Ridge,Iklim lokal,2021,TASIKMALAYA,La Nina,3.094,0.3272930947211862
+Jagung,utama,Ridge,Iklim lokal,2021,CIAMIS,La Nina,2.562,0.2227461234941948
+Jagung,utama,Ridge,Iklim lokal,2021,KUNINGAN,La Nina,-0.272,-0.7942407157984234
+Jagung,utama,Ridge,Iklim lokal,2021,CIREBON,La Nina,-0.764,-0.844654356049287
+Jagung,utama,Ridge,Iklim lokal,2021,MAJALENGKA,La Nina,-6.256,-0.5267798705816924
+Jagung,utama,Ridge,Iklim lokal,2021,SUMEDANG,La Nina,15.718,0.1805881079476648
+Jagung,utama,Ridge,Iklim lokal,2021,INDRAMAYU,La Nina,-6.651,-0.4389999830136311
+Jagung,utama,Ridge,Iklim lokal,2021,SUBANG,La Nina,-1.191,0.5240641178132571
+Jagung,utama,Ridge,Iklim lokal,2021,PURWAKARTA,La Nina,2.462,1.6207064530955413
+Jagung,utama,Ridge,Iklim lokal,2021,KARAWANG,La Nina,2.702,1.73990047081621
+Jagung,utama,Ridge,Iklim lokal,2021,BANDUNG BARAT,La Nina,-3.891,2.23868021583897
+Jagung,utama,Ridge,Iklim lokal,2021,PANGANDARAN,La Nina,-13.524,-0.4222400549483075
+Jagung,utama,Ridge,Iklim lokal,2021,KOTA BANJAR,La Nina,-19.837,0.16287587748588964
+Jagung,utama,Ridge,Iklim+ENSO,2021,BOGOR,La Nina,18.893,1.6863299681552701
+Jagung,utama,Ridge,Iklim+ENSO,2021,SUKABUMI,La Nina,-6.628,2.2617434719717937
+Jagung,utama,Ridge,Iklim+ENSO,2021,CIANJUR,La Nina,-5.973,1.8698896664456366
+Jagung,utama,Ridge,Iklim+ENSO,2021,GARUT,La Nina,8.334,0.919950364301257
+Jagung,utama,Ridge,Iklim+ENSO,2021,TASIKMALAYA,La Nina,3.094,0.5303046046735158
+Jagung,utama,Ridge,Iklim+ENSO,2021,CIAMIS,La Nina,2.562,0.4843904584746344
+Jagung,utama,Ridge,Iklim+ENSO,2021,KUNINGAN,La Nina,-0.272,-0.16510277387337216
+Jagung,utama,Ridge,Iklim+ENSO,2021,CIREBON,La Nina,-0.764,-0.21551023833511293
+Jagung,utama,Ridge,Iklim+ENSO,2021,MAJALENGKA,La Nina,-6.256,-0.015906141565285227
+Jagung,utama,Ridge,Iklim+ENSO,2021,SUMEDANG,La Nina,15.718,0.39444138558099157
+Jagung,utama,Ridge,Iklim+ENSO,2021,INDRAMAYU,La Nina,-6.651,0.0352676216996294
+Jagung,utama,Ridge,Iklim+ENSO,2021,SUBANG,La Nina,-1.191,0.5839445416432663
+Jagung,utama,Ridge,Iklim+ENSO,2021,PURWAKARTA,La Nina,2.462,1.189902251697392
+Jagung,utama,Ridge,Iklim+ENSO,2021,KARAWANG,La Nina,2.702,1.276517061470922
+Jagung,utama,Ridge,Iklim+ENSO,2021,BANDUNG BARAT,La Nina,-3.891,1.4783082669031815
+Jagung,utama,Ridge,Iklim+ENSO,2021,PANGANDARAN,La Nina,-13.524,0.14505742458743678
+Jagung,utama,Ridge,Iklim+ENSO,2021,KOTA BANJAR,La Nina,-19.837,0.46626958989986217
+Jagung,utama,EBM sederhana,ENSO saja,2021,BOGOR,La Nina,18.893,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,SUKABUMI,La Nina,-6.628,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,CIANJUR,La Nina,-5.973,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,GARUT,La Nina,8.334,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,TASIKMALAYA,La Nina,3.094,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,CIAMIS,La Nina,2.562,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,KUNINGAN,La Nina,-0.272,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,CIREBON,La Nina,-0.764,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,MAJALENGKA,La Nina,-6.256,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,SUMEDANG,La Nina,15.718,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,INDRAMAYU,La Nina,-6.651,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,SUBANG,La Nina,-1.191,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,PURWAKARTA,La Nina,2.462,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,KARAWANG,La Nina,2.702,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,BANDUNG BARAT,La Nina,-3.891,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,PANGANDARAN,La Nina,-13.524,5.522335080883518
+Jagung,utama,EBM sederhana,ENSO saja,2021,KOTA BANJAR,La Nina,-19.837,5.522335080883518
+Jagung,utama,EBM sederhana,Iklim lokal,2021,BOGOR,La Nina,18.893,1.2138098292368242
+Jagung,utama,EBM sederhana,Iklim lokal,2021,SUKABUMI,La Nina,-6.628,2.2288331599908
+Jagung,utama,EBM sederhana,Iklim lokal,2021,CIANJUR,La Nina,-5.973,1.5918816923433368
+Jagung,utama,EBM sederhana,Iklim lokal,2021,GARUT,La Nina,8.334,-0.5056888367327437
+Jagung,utama,EBM sederhana,Iklim lokal,2021,TASIKMALAYA,La Nina,3.094,-0.39338242564500364
+Jagung,utama,EBM sederhana,Iklim lokal,2021,CIAMIS,La Nina,2.562,-1.0591132064442852
+Jagung,utama,EBM sederhana,Iklim lokal,2021,KUNINGAN,La Nina,-0.272,-2.211231726939716
+Jagung,utama,EBM sederhana,Iklim lokal,2021,CIREBON,La Nina,-0.764,-4.0378136050497675
+Jagung,utama,EBM sederhana,Iklim lokal,2021,MAJALENGKA,La Nina,-6.256,-2.211231726939716
+Jagung,utama,EBM sederhana,Iklim lokal,2021,SUMEDANG,La Nina,15.718,-1.6089661414769967
+Jagung,utama,EBM sederhana,Iklim lokal,2021,INDRAMAYU,La Nina,-6.651,-3.1491660517190567
+Jagung,utama,EBM sederhana,Iklim lokal,2021,SUBANG,La Nina,-1.191,-0.9478764016702925
+Jagung,utama,EBM sederhana,Iklim lokal,2021,PURWAKARTA,La Nina,2.462,-0.5763518696829022
+Jagung,utama,EBM sederhana,Iklim lokal,2021,KARAWANG,La Nina,2.702,-1.4166873532915227
+Jagung,utama,EBM sederhana,Iklim lokal,2021,BANDUNG BARAT,La Nina,-3.891,0.388528457102065
+Jagung,utama,EBM sederhana,Iklim lokal,2021,PANGANDARAN,La Nina,-13.524,-1.0591132064442852
+Jagung,utama,EBM sederhana,Iklim lokal,2021,KOTA BANJAR,La Nina,-19.837,-0.65876492485557
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,BOGOR,La Nina,18.893,3.5426283351143173
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,SUKABUMI,La Nina,-6.628,4.985869654930862
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,CIANJUR,La Nina,-5.973,3.8570938566156174
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,GARUT,La Nina,8.334,2.0117082813948555
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,TASIKMALAYA,La Nina,3.094,2.1727592391249835
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,CIAMIS,La Nina,2.562,2.1490860322953225
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,KUNINGAN,La Nina,-0.272,1.2512483940688748
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,CIREBON,La Nina,-0.764,0.02121301840843759
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,MAJALENGKA,La Nina,-6.256,1.2512483940688748
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,SUMEDANG,La Nina,15.718,1.8558756977399047
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,INDRAMAYU,La Nina,-6.651,0.8247910957596717
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,SUBANG,La Nina,-1.191,2.266571861928189
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,PURWAKARTA,La Nina,2.462,2.359590235770206
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,KARAWANG,La Nina,2.702,1.3601253270789964
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,BANDUNG BARAT,La Nina,-3.891,2.9888849303988136
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,PANGANDARAN,La Nina,-13.524,2.1490860322953225
+Jagung,utama,EBM sederhana,Iklim+ENSO,2021,KOTA BANJAR,La Nina,-19.837,2.4815924637547537
+Jagung,utama,Nol,-,2022,SUKABUMI,La Nina,14.727,0.0
+Jagung,utama,Nol,-,2022,CIANJUR,La Nina,9.72,0.0
+Jagung,utama,Nol,-,2022,GARUT,La Nina,1.795,0.0
+Jagung,utama,Nol,-,2022,TASIKMALAYA,La Nina,4.869,0.0
+Jagung,utama,Nol,-,2022,CIAMIS,La Nina,-9.441,0.0
+Jagung,utama,Nol,-,2022,KUNINGAN,La Nina,26.82,0.0
+Jagung,utama,Nol,-,2022,CIREBON,La Nina,4.725,0.0
+Jagung,utama,Nol,-,2022,MAJALENGKA,La Nina,11.701,0.0
+Jagung,utama,Nol,-,2022,SUMEDANG,La Nina,8.402,0.0
+Jagung,utama,Nol,-,2022,INDRAMAYU,La Nina,0.77,0.0
+Jagung,utama,Nol,-,2022,SUBANG,La Nina,31.172,0.0
+Jagung,utama,Nol,-,2022,BANDUNG BARAT,La Nina,12.262,0.0
+Jagung,utama,Nol,-,2022,KOTA BANJAR,La Nina,-8.083,0.0
+Jagung,utama,Rata-rata global,-,2022,SUKABUMI,La Nina,14.727,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,CIANJUR,La Nina,9.72,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,GARUT,La Nina,1.795,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,TASIKMALAYA,La Nina,4.869,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,CIAMIS,La Nina,-9.441,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,KUNINGAN,La Nina,26.82,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,CIREBON,La Nina,4.725,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,MAJALENGKA,La Nina,11.701,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,SUMEDANG,La Nina,8.402,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,INDRAMAYU,La Nina,0.77,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,SUBANG,La Nina,31.172,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,BANDUNG BARAT,La Nina,12.262,0.01883211678832104
+Jagung,utama,Rata-rata global,-,2022,KOTA BANJAR,La Nina,-8.083,0.01883211678832104
+Jagung,utama,Rata-rata per wilayah,-,2022,SUKABUMI,La Nina,14.727,-0.001375000000000015
+Jagung,utama,Rata-rata per wilayah,-,2022,CIANJUR,La Nina,9.72,0.01499999999999968
+Jagung,utama,Rata-rata per wilayah,-,2022,GARUT,La Nina,1.795,0.0015000000000001956
+Jagung,utama,Rata-rata per wilayah,-,2022,TASIKMALAYA,La Nina,4.869,9.020562075079397e-17
+Jagung,utama,Rata-rata per wilayah,-,2022,CIAMIS,La Nina,-9.441,-1.3877787807814457e-16
+Jagung,utama,Rata-rata per wilayah,-,2022,KUNINGAN,La Nina,26.82,-0.014374999999999749
+Jagung,utama,Rata-rata per wilayah,-,2022,CIREBON,La Nina,4.725,0.0013749999999997375
+Jagung,utama,Rata-rata per wilayah,-,2022,MAJALENGKA,La Nina,11.701,0.000500000000000056
+Jagung,utama,Rata-rata per wilayah,-,2022,SUMEDANG,La Nina,8.402,-0.00012499999999998623
+Jagung,utama,Rata-rata per wilayah,-,2022,INDRAMAYU,La Nina,0.77,0.008374999999999577
+Jagung,utama,Rata-rata per wilayah,-,2022,SUBANG,La Nina,31.172,0.07225000000000015
+Jagung,utama,Rata-rata per wilayah,-,2022,BANDUNG BARAT,La Nina,12.262,-0.000500000000000056
+Jagung,utama,Rata-rata per wilayah,-,2022,KOTA BANJAR,La Nina,-8.083,0.27125
+Jagung,utama,Median per wilayah,-,2022,SUKABUMI,La Nina,14.727,0.9695
+Jagung,utama,Median per wilayah,-,2022,CIANJUR,La Nina,9.72,0.08699999999999997
+Jagung,utama,Median per wilayah,-,2022,GARUT,La Nina,1.795,-0.32900000000000007
+Jagung,utama,Median per wilayah,-,2022,TASIKMALAYA,La Nina,4.869,-0.0695
+Jagung,utama,Median per wilayah,-,2022,CIAMIS,La Nina,-9.441,0.357
+Jagung,utama,Median per wilayah,-,2022,KUNINGAN,La Nina,26.82,0.2495
+Jagung,utama,Median per wilayah,-,2022,CIREBON,La Nina,4.725,2.0545
+Jagung,utama,Median per wilayah,-,2022,MAJALENGKA,La Nina,11.701,-1.4044999999999999
+Jagung,utama,Median per wilayah,-,2022,SUMEDANG,La Nina,8.402,-1.601
+Jagung,utama,Median per wilayah,-,2022,INDRAMAYU,La Nina,0.77,0.9434999999999998
+Jagung,utama,Median per wilayah,-,2022,SUBANG,La Nina,31.172,0.48249999999999993
+Jagung,utama,Median per wilayah,-,2022,BANDUNG BARAT,La Nina,12.262,1.654
+Jagung,utama,Median per wilayah,-,2022,KOTA BANJAR,La Nina,-8.083,1.957
+Jagung,utama,Ridge,ENSO saja,2022,SUKABUMI,La Nina,14.727,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,CIANJUR,La Nina,9.72,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,GARUT,La Nina,1.795,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,TASIKMALAYA,La Nina,4.869,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,CIAMIS,La Nina,-9.441,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,KUNINGAN,La Nina,26.82,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,CIREBON,La Nina,4.725,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,MAJALENGKA,La Nina,11.701,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,SUMEDANG,La Nina,8.402,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,INDRAMAYU,La Nina,0.77,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,SUBANG,La Nina,31.172,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,BANDUNG BARAT,La Nina,12.262,0.10647734615028277
+Jagung,utama,Ridge,ENSO saja,2022,KOTA BANJAR,La Nina,-8.083,0.10647734615028277
+Jagung,utama,Ridge,Iklim lokal,2022,SUKABUMI,La Nina,14.727,6.528361190768891
+Jagung,utama,Ridge,Iklim lokal,2022,CIANJUR,La Nina,9.72,6.030428878716355
+Jagung,utama,Ridge,Iklim lokal,2022,GARUT,La Nina,1.795,4.7236976027465705
+Jagung,utama,Ridge,Iklim lokal,2022,TASIKMALAYA,La Nina,4.869,4.555560113106512
+Jagung,utama,Ridge,Iklim lokal,2022,CIAMIS,La Nina,-9.441,5.340142865899552
+Jagung,utama,Ridge,Iklim lokal,2022,KUNINGAN,La Nina,26.82,6.324117150654999
+Jagung,utama,Ridge,Iklim lokal,2022,CIREBON,La Nina,4.725,6.298405254763253
+Jagung,utama,Ridge,Iklim lokal,2022,MAJALENGKA,La Nina,11.701,5.941272524017956
+Jagung,utama,Ridge,Iklim lokal,2022,SUMEDANG,La Nina,8.402,5.219233836261861
+Jagung,utama,Ridge,Iklim lokal,2022,INDRAMAYU,La Nina,0.77,6.615473141565071
+Jagung,utama,Ridge,Iklim lokal,2022,SUBANG,La Nina,31.172,6.2739630153318116
+Jagung,utama,Ridge,Iklim lokal,2022,BANDUNG BARAT,La Nina,12.262,5.299675569989731
+Jagung,utama,Ridge,Iklim lokal,2022,KOTA BANJAR,La Nina,-8.083,5.273359473317998
+Jagung,utama,Ridge,Iklim+ENSO,2022,SUKABUMI,La Nina,14.727,1.7602134051714335
+Jagung,utama,Ridge,Iklim+ENSO,2022,CIANJUR,La Nina,9.72,1.642899924100182
+Jagung,utama,Ridge,Iklim+ENSO,2022,GARUT,La Nina,1.795,1.4492626128092463
+Jagung,utama,Ridge,Iklim+ENSO,2022,TASIKMALAYA,La Nina,4.869,1.3964439092013226
+Jagung,utama,Ridge,Iklim+ENSO,2022,CIAMIS,La Nina,-9.441,1.5993502349267765
+Jagung,utama,Ridge,Iklim+ENSO,2022,KUNINGAN,La Nina,26.82,1.7987274708313734
+Jagung,utama,Ridge,Iklim+ENSO,2022,CIREBON,La Nina,4.725,1.7580915395982126
+Jagung,utama,Ridge,Iklim+ENSO,2022,MAJALENGKA,La Nina,11.701,1.7086584089414296
+Jagung,utama,Ridge,Iklim+ENSO,2022,SUMEDANG,La Nina,8.402,1.538932378141419
+Jagung,utama,Ridge,Iklim+ENSO,2022,INDRAMAYU,La Nina,0.77,1.810939054677064
+Jagung,utama,Ridge,Iklim+ENSO,2022,SUBANG,La Nina,31.172,1.7749266155759318
+Jagung,utama,Ridge,Iklim+ENSO,2022,BANDUNG BARAT,La Nina,12.262,1.4777606709946256
+Jagung,utama,Ridge,Iklim+ENSO,2022,KOTA BANJAR,La Nina,-8.083,1.5980150776660427
+Jagung,utama,EBM sederhana,ENSO saja,2022,SUKABUMI,La Nina,14.727,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,CIANJUR,La Nina,9.72,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,GARUT,La Nina,1.795,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,TASIKMALAYA,La Nina,4.869,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,CIAMIS,La Nina,-9.441,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,KUNINGAN,La Nina,26.82,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,CIREBON,La Nina,4.725,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,MAJALENGKA,La Nina,11.701,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,SUMEDANG,La Nina,8.402,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,INDRAMAYU,La Nina,0.77,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,SUBANG,La Nina,31.172,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,BANDUNG BARAT,La Nina,12.262,-1.9062589931072835
+Jagung,utama,EBM sederhana,ENSO saja,2022,KOTA BANJAR,La Nina,-8.083,-1.9062589931072835
+Jagung,utama,EBM sederhana,Iklim lokal,2022,SUKABUMI,La Nina,14.727,9.049378215662506
+Jagung,utama,EBM sederhana,Iklim lokal,2022,CIANJUR,La Nina,9.72,9.049378215662506
+Jagung,utama,EBM sederhana,Iklim lokal,2022,GARUT,La Nina,1.795,7.5897937752809685
+Jagung,utama,EBM sederhana,Iklim lokal,2022,TASIKMALAYA,La Nina,4.869,7.5897937752809685
+Jagung,utama,EBM sederhana,Iklim lokal,2022,CIAMIS,La Nina,-9.441,6.639137522906877
+Jagung,utama,EBM sederhana,Iklim lokal,2022,KUNINGAN,La Nina,26.82,8.595569179607848
+Jagung,utama,EBM sederhana,Iklim lokal,2022,CIREBON,La Nina,4.725,9.75270432008486
+Jagung,utama,EBM sederhana,Iklim lokal,2022,MAJALENGKA,La Nina,11.701,7.249611356565774
+Jagung,utama,EBM sederhana,Iklim lokal,2022,SUMEDANG,La Nina,8.402,8.07138043290793
+Jagung,utama,EBM sederhana,Iklim lokal,2022,INDRAMAYU,La Nina,0.77,9.049378215662506
+Jagung,utama,EBM sederhana,Iklim lokal,2022,SUBANG,La Nina,31.172,9.75270432008486
+Jagung,utama,EBM sederhana,Iklim lokal,2022,BANDUNG BARAT,La Nina,12.262,6.806430058083704
+Jagung,utama,EBM sederhana,Iklim lokal,2022,KOTA BANJAR,La Nina,-8.083,6.605515402018405
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,SUKABUMI,La Nina,14.727,2.5223451528418113
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,CIANJUR,La Nina,9.72,2.5223451528418113
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,GARUT,La Nina,1.795,1.861779711382238
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,TASIKMALAYA,La Nina,4.869,1.861779711382238
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,CIAMIS,La Nina,-9.441,1.1170754215462566
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,KUNINGAN,La Nina,26.82,1.9429511351343332
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,CIREBON,La Nina,4.725,2.6525201479763623
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,MAJALENGKA,La Nina,11.701,1.4736676612856574
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,SUMEDANG,La Nina,8.402,2.0434400911069948
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,INDRAMAYU,La Nina,0.77,2.5223451528418113
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,SUBANG,La Nina,31.172,2.6525201479763623
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,BANDUNG BARAT,La Nina,12.262,1.954319541617105
+Jagung,utama,EBM sederhana,Iklim+ENSO,2022,KOTA BANJAR,La Nina,-8.083,1.174171935869068
+Jagung,utama,Nol,-,2024,SUKABUMI,Netral,-12.662,0.0
+Jagung,utama,Nol,-,2024,CIANJUR,Netral,9.463,0.0
+Jagung,utama,Nol,-,2024,GARUT,Netral,0.663,0.0
+Jagung,utama,Nol,-,2024,TASIKMALAYA,Netral,-3.098,0.0
+Jagung,utama,Nol,-,2024,CIAMIS,Netral,6.633,0.0
+Jagung,utama,Nol,-,2024,KUNINGAN,Netral,-19.727,0.0
+Jagung,utama,Nol,-,2024,CIREBON,Netral,2.93,0.0
+Jagung,utama,Nol,-,2024,MAJALENGKA,Netral,4.912,0.0
+Jagung,utama,Nol,-,2024,SUMEDANG,Netral,-9.624,0.0
+Jagung,utama,Nol,-,2024,INDRAMAYU,Netral,22.142,0.0
+Jagung,utama,Nol,-,2024,BANDUNG BARAT,Netral,0.949,0.0
+Jagung,utama,Nol,-,2024,PANGANDARAN,Netral,-4.208,0.0
+Jagung,utama,Rata-rata global,-,2024,SUKABUMI,Netral,-12.662,0.01195454545454541
+Jagung,utama,Rata-rata global,-,2024,CIANJUR,Netral,9.463,0.01195454545454541
+Jagung,utama,Rata-rata global,-,2024,GARUT,Netral,0.663,0.01195454545454541
+Jagung,utama,Rata-rata global,-,2024,TASIKMALAYA,Netral,-3.098,0.01195454545454541
+Jagung,utama,Rata-rata global,-,2024,CIAMIS,Netral,6.633,0.01195454545454541
+Jagung,utama,Rata-rata global,-,2024,KUNINGAN,Netral,-19.727,0.01195454545454541
+Jagung,utama,Rata-rata global,-,2024,CIREBON,Netral,2.93,0.01195454545454541
+Jagung,utama,Rata-rata global,-,2024,MAJALENGKA,Netral,4.912,0.01195454545454541
+Jagung,utama,Rata-rata global,-,2024,SUMEDANG,Netral,-9.624,0.01195454545454541
+Jagung,utama,Rata-rata global,-,2024,INDRAMAYU,Netral,22.142,0.01195454545454541
+Jagung,utama,Rata-rata global,-,2024,BANDUNG BARAT,Netral,0.949,0.01195454545454541
+Jagung,utama,Rata-rata global,-,2024,PANGANDARAN,Netral,-4.208,0.01195454545454541
+Jagung,utama,Rata-rata per wilayah,-,2024,SUKABUMI,Netral,-12.662,0.00012500000000015277
+Jagung,utama,Rata-rata per wilayah,-,2024,CIANJUR,Netral,9.463,0.0055000000000002824
+Jagung,utama,Rata-rata per wilayah,-,2024,GARUT,Netral,0.663,0.0010000000000001952
+Jagung,utama,Rata-rata per wilayah,-,2024,TASIKMALAYA,Netral,-3.098,-0.00012500000000004174
+Jagung,utama,Rata-rata per wilayah,-,2024,CIAMIS,Netral,6.633,-0.00037499999999979217
+Jagung,utama,Rata-rata per wilayah,-,2024,KUNINGAN,Netral,-19.727,0.011374999999999913
+Jagung,utama,Rata-rata per wilayah,-,2024,CIREBON,Netral,2.93,-0.00012499999999993072
+Jagung,utama,Rata-rata per wilayah,-,2024,MAJALENGKA,Netral,4.912,0.00024999999999986144
+Jagung,utama,Rata-rata per wilayah,-,2024,SUMEDANG,Netral,-9.624,0.0055000000000002824
+Jagung,utama,Rata-rata per wilayah,-,2024,INDRAMAYU,Netral,22.142,-0.0015000000000000568
+Jagung,utama,Rata-rata per wilayah,-,2024,BANDUNG BARAT,Netral,0.949,-0.002375000000000238
+Jagung,utama,Rata-rata per wilayah,-,2024,PANGANDARAN,Netral,-4.208,-0.04657142857142814
+Jagung,utama,Median per wilayah,-,2024,SUKABUMI,Netral,-12.662,0.6405
+Jagung,utama,Median per wilayah,-,2024,CIANJUR,Netral,9.463,-0.3215000000000001
+Jagung,utama,Median per wilayah,-,2024,GARUT,Netral,0.663,-0.056499999999999995
+Jagung,utama,Median per wilayah,-,2024,TASIKMALAYA,Netral,-3.098,0.2915
+Jagung,utama,Median per wilayah,-,2024,CIAMIS,Netral,6.633,-1.1939999999999997
+Jagung,utama,Median per wilayah,-,2024,KUNINGAN,Netral,-19.727,-0.25
+Jagung,utama,Median per wilayah,-,2024,CIREBON,Netral,2.93,1.8525
+Jagung,utama,Median per wilayah,-,2024,MAJALENGKA,Netral,4.912,-2.044
+Jagung,utama,Median per wilayah,-,2024,SUMEDANG,Netral,-9.624,-0.7265
+Jagung,utama,Median per wilayah,-,2024,INDRAMAYU,Netral,22.142,2.182
+Jagung,utama,Median per wilayah,-,2024,BANDUNG BARAT,Netral,0.949,3.2265
+Jagung,utama,Median per wilayah,-,2024,PANGANDARAN,Netral,-4.208,-1.451
+Jagung,utama,Ridge,ENSO saja,2024,SUKABUMI,Netral,-12.662,0.33022150742998385
+Jagung,utama,Ridge,ENSO saja,2024,CIANJUR,Netral,9.463,0.33022150742998385
+Jagung,utama,Ridge,ENSO saja,2024,GARUT,Netral,0.663,0.33022150742998385
+Jagung,utama,Ridge,ENSO saja,2024,TASIKMALAYA,Netral,-3.098,0.33022150742998385
+Jagung,utama,Ridge,ENSO saja,2024,CIAMIS,Netral,6.633,0.33022150742998385
+Jagung,utama,Ridge,ENSO saja,2024,KUNINGAN,Netral,-19.727,0.33022150742998385
+Jagung,utama,Ridge,ENSO saja,2024,CIREBON,Netral,2.93,0.33022150742998385
+Jagung,utama,Ridge,ENSO saja,2024,MAJALENGKA,Netral,4.912,0.33022150742998385
+Jagung,utama,Ridge,ENSO saja,2024,SUMEDANG,Netral,-9.624,0.33022150742998385
+Jagung,utama,Ridge,ENSO saja,2024,INDRAMAYU,Netral,22.142,0.33022150742998385
+Jagung,utama,Ridge,ENSO saja,2024,BANDUNG BARAT,Netral,0.949,0.33022150742998385
+Jagung,utama,Ridge,ENSO saja,2024,PANGANDARAN,Netral,-4.208,0.33022150742998385
+Jagung,utama,Ridge,Iklim lokal,2024,SUKABUMI,Netral,-12.662,-0.23134632381755196
+Jagung,utama,Ridge,Iklim lokal,2024,CIANJUR,Netral,9.463,1.0154750993845392
+Jagung,utama,Ridge,Iklim lokal,2024,GARUT,Netral,0.663,2.2460845749598395
+Jagung,utama,Ridge,Iklim lokal,2024,TASIKMALAYA,Netral,-3.098,1.407661173822523
+Jagung,utama,Ridge,Iklim lokal,2024,CIAMIS,Netral,6.633,1.0831831745705816
+Jagung,utama,Ridge,Iklim lokal,2024,KUNINGAN,Netral,-19.727,2.000342600390765
+Jagung,utama,Ridge,Iklim lokal,2024,CIREBON,Netral,2.93,2.1625494806283196
+Jagung,utama,Ridge,Iklim lokal,2024,MAJALENGKA,Netral,4.912,2.2463402274874538
+Jagung,utama,Ridge,Iklim lokal,2024,SUMEDANG,Netral,-9.624,2.297793853134734
+Jagung,utama,Ridge,Iklim lokal,2024,INDRAMAYU,Netral,22.142,1.6462088310004432
+Jagung,utama,Ridge,Iklim lokal,2024,BANDUNG BARAT,Netral,0.949,1.0549724338561464
+Jagung,utama,Ridge,Iklim lokal,2024,PANGANDARAN,Netral,-4.208,0.13169091842629602
+Jagung,utama,Ridge,Iklim+ENSO,2024,SUKABUMI,Netral,-12.662,0.1250222342862713
+Jagung,utama,Ridge,Iklim+ENSO,2024,CIANJUR,Netral,9.463,0.41222491782793486
+Jagung,utama,Ridge,Iklim+ENSO,2024,GARUT,Netral,0.663,0.7083244884911747
+Jagung,utama,Ridge,Iklim+ENSO,2024,TASIKMALAYA,Netral,-3.098,0.47421884156740934
+Jagung,utama,Ridge,Iklim+ENSO,2024,CIAMIS,Netral,6.633,0.34508965284500426
+Jagung,utama,Ridge,Iklim+ENSO,2024,KUNINGAN,Netral,-19.727,0.5464936202379589
+Jagung,utama,Ridge,Iklim+ENSO,2024,CIREBON,Netral,2.93,0.5890703565582722
+Jagung,utama,Ridge,Iklim+ENSO,2024,MAJALENGKA,Netral,4.912,0.638866228735751
+Jagung,utama,Ridge,Iklim+ENSO,2024,SUMEDANG,Netral,-9.624,0.6897974843075172
+Jagung,utama,Ridge,Iklim+ENSO,2024,INDRAMAYU,Netral,22.142,0.47877069394199295
+Jagung,utama,Ridge,Iklim+ENSO,2024,BANDUNG BARAT,Netral,0.949,0.4268028906532187
+Jagung,utama,Ridge,Iklim+ENSO,2024,PANGANDARAN,Netral,-4.208,0.16103543457679517
+Jagung,utama,EBM sederhana,ENSO saja,2024,SUKABUMI,Netral,-12.662,8.100742984129083
+Jagung,utama,EBM sederhana,ENSO saja,2024,CIANJUR,Netral,9.463,8.100742984129083
+Jagung,utama,EBM sederhana,ENSO saja,2024,GARUT,Netral,0.663,8.100742984129083
+Jagung,utama,EBM sederhana,ENSO saja,2024,TASIKMALAYA,Netral,-3.098,8.100742984129083
+Jagung,utama,EBM sederhana,ENSO saja,2024,CIAMIS,Netral,6.633,8.100742984129083
+Jagung,utama,EBM sederhana,ENSO saja,2024,KUNINGAN,Netral,-19.727,8.100742984129083
+Jagung,utama,EBM sederhana,ENSO saja,2024,CIREBON,Netral,2.93,8.100742984129083
+Jagung,utama,EBM sederhana,ENSO saja,2024,MAJALENGKA,Netral,4.912,8.100742984129083
+Jagung,utama,EBM sederhana,ENSO saja,2024,SUMEDANG,Netral,-9.624,8.100742984129083
+Jagung,utama,EBM sederhana,ENSO saja,2024,INDRAMAYU,Netral,22.142,8.100742984129083
+Jagung,utama,EBM sederhana,ENSO saja,2024,BANDUNG BARAT,Netral,0.949,8.100742984129083
+Jagung,utama,EBM sederhana,ENSO saja,2024,PANGANDARAN,Netral,-4.208,8.100742984129083
+Jagung,utama,EBM sederhana,Iklim lokal,2024,SUKABUMI,Netral,-12.662,-0.25802881928221677
+Jagung,utama,EBM sederhana,Iklim lokal,2024,CIANJUR,Netral,9.463,2.7082607512301156
+Jagung,utama,EBM sederhana,Iklim lokal,2024,GARUT,Netral,0.663,2.751349144103479
+Jagung,utama,EBM sederhana,Iklim lokal,2024,TASIKMALAYA,Netral,-3.098,2.249794963000408
+Jagung,utama,EBM sederhana,Iklim lokal,2024,CIAMIS,Netral,6.633,1.0550094481509928
+Jagung,utama,EBM sederhana,Iklim lokal,2024,KUNINGAN,Netral,-19.727,1.0550094481509928
+Jagung,utama,EBM sederhana,Iklim lokal,2024,CIREBON,Netral,2.93,1.988357062637406
+Jagung,utama,EBM sederhana,Iklim lokal,2024,MAJALENGKA,Netral,4.912,3.2174059945863736
+Jagung,utama,EBM sederhana,Iklim lokal,2024,SUMEDANG,Netral,-9.624,3.0455621603226004
+Jagung,utama,EBM sederhana,Iklim lokal,2024,INDRAMAYU,Netral,22.142,2.274577362351737
+Jagung,utama,EBM sederhana,Iklim lokal,2024,BANDUNG BARAT,Netral,0.949,3.7559848311670865
+Jagung,utama,EBM sederhana,Iklim lokal,2024,PANGANDARAN,Netral,-4.208,0.9206619084574942
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,SUKABUMI,Netral,-12.662,1.0144875333306265
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,CIANJUR,Netral,9.463,4.331103861186368
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,GARUT,Netral,0.663,5.058877410008911
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,TASIKMALAYA,Netral,-3.098,3.766781644964957
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,CIAMIS,Netral,6.633,2.54437861389584
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,KUNINGAN,Netral,-19.727,2.54437861389584
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,CIREBON,Netral,2.93,3.60460599274448
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,MAJALENGKA,Netral,4.912,5.244773798518955
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,SUMEDANG,Netral,-9.624,5.251476600521991
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,INDRAMAYU,Netral,22.142,4.10377581770791
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,BANDUNG BARAT,Netral,0.949,5.897203867001473
+Jagung,utama,EBM sederhana,Iklim+ENSO,2024,PANGANDARAN,Netral,-4.208,2.080880429669681

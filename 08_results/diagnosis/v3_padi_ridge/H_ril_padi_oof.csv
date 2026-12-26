@@ -1,0 +1,2458 @@
+Komoditas,Skenario,Model,FiturSet,Tahun,W,Fase,y,pred
+Padi,utama,Nol,-,2015,BOGOR,El Nino,1.571,0.0
+Padi,utama,Nol,-,2015,SUKABUMI,El Nino,3.646,0.0
+Padi,utama,Nol,-,2015,CIANJUR,El Nino,4.116,0.0
+Padi,utama,Nol,-,2015,BANDUNG,El Nino,2.054,0.0
+Padi,utama,Nol,-,2015,GARUT,El Nino,-1.564,0.0
+Padi,utama,Nol,-,2015,TASIKMALAYA,El Nino,5.131,0.0
+Padi,utama,Nol,-,2015,CIAMIS,El Nino,-1.583,0.0
+Padi,utama,Nol,-,2015,KUNINGAN,El Nino,-7.924,0.0
+Padi,utama,Nol,-,2015,CIREBON,El Nino,-0.093,0.0
+Padi,utama,Nol,-,2015,MAJALENGKA,El Nino,-9.15,0.0
+Padi,utama,Nol,-,2015,SUMEDANG,El Nino,-2.282,0.0
+Padi,utama,Nol,-,2015,INDRAMAYU,El Nino,9.177,0.0
+Padi,utama,Nol,-,2015,SUBANG,El Nino,-3.104,0.0
+Padi,utama,Nol,-,2015,PURWAKARTA,El Nino,2.874,0.0
+Padi,utama,Nol,-,2015,KARAWANG,El Nino,5.41,0.0
+Padi,utama,Nol,-,2015,BEKASI,El Nino,2.731,0.0
+Padi,utama,Nol,-,2015,BANDUNG BARAT,El Nino,-5.163,0.0
+Padi,utama,Nol,-,2015,PANGANDARAN,El Nino,-9.727,0.0
+Padi,utama,Nol,-,2015,KOTA BOGOR,El Nino,5.611,0.0
+Padi,utama,Nol,-,2015,KOTA SUKABUMI,El Nino,3.167,0.0
+Padi,utama,Nol,-,2015,KOTA BANDUNG,El Nino,10.551,0.0
+Padi,utama,Nol,-,2015,KOTA CIREBON,El Nino,4.254,0.0
+Padi,utama,Nol,-,2015,KOTA BEKASI,El Nino,-4.232,0.0
+Padi,utama,Nol,-,2015,KOTA DEPOK,El Nino,2.953,0.0
+Padi,utama,Nol,-,2015,KOTA CIMAHI,El Nino,18.344,0.0
+Padi,utama,Nol,-,2015,KOTA TASIKMALAYA,El Nino,3.278,0.0
+Padi,utama,Nol,-,2015,KOTA BANJAR,El Nino,2.399,0.0
+Padi,utama,Rata-rata global,-,2015,BOGOR,El Nino,1.571,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,SUKABUMI,El Nino,3.646,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,CIANJUR,El Nino,4.116,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,BANDUNG,El Nino,2.054,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,GARUT,El Nino,-1.564,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,TASIKMALAYA,El Nino,5.131,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,CIAMIS,El Nino,-1.583,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,KUNINGAN,El Nino,-7.924,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,CIREBON,El Nino,-0.093,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,MAJALENGKA,El Nino,-9.15,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,SUMEDANG,El Nino,-2.282,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,INDRAMAYU,El Nino,9.177,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,SUBANG,El Nino,-3.104,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,PURWAKARTA,El Nino,2.874,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,KARAWANG,El Nino,5.41,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,BEKASI,El Nino,2.731,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,BANDUNG BARAT,El Nino,-5.163,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,PANGANDARAN,El Nino,-9.727,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,KOTA BOGOR,El Nino,5.611,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,KOTA SUKABUMI,El Nino,3.167,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,KOTA BANDUNG,El Nino,10.551,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,KOTA CIREBON,El Nino,4.254,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,KOTA BEKASI,El Nino,-4.232,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,KOTA DEPOK,El Nino,2.953,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,KOTA CIMAHI,El Nino,18.344,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,KOTA TASIKMALAYA,El Nino,3.278,0.39406790123456786
+Padi,utama,Rata-rata global,-,2015,KOTA BANJAR,El Nino,2.399,0.39406790123456786
+Padi,utama,Rata-rata per wilayah,-,2015,BOGOR,El Nino,1.571,0.319833333333333
+Padi,utama,Rata-rata per wilayah,-,2015,SUKABUMI,El Nino,3.646,0.1998333333333333
+Padi,utama,Rata-rata per wilayah,-,2015,CIANJUR,El Nino,4.116,0.24083333333333334
+Padi,utama,Rata-rata per wilayah,-,2015,BANDUNG,El Nino,2.054,0.46749999999999997
+Padi,utama,Rata-rata per wilayah,-,2015,GARUT,El Nino,-1.564,0.39683333333333354
+Padi,utama,Rata-rata per wilayah,-,2015,TASIKMALAYA,El Nino,5.131,0.1973333333333335
+Padi,utama,Rata-rata per wilayah,-,2015,CIAMIS,El Nino,-1.583,0.19633333333333325
+Padi,utama,Rata-rata per wilayah,-,2015,KUNINGAN,El Nino,-7.924,0.10499999999999991
+Padi,utama,Rata-rata per wilayah,-,2015,CIREBON,El Nino,-0.093,0.36766666666666636
+Padi,utama,Rata-rata per wilayah,-,2015,MAJALENGKA,El Nino,-9.15,0.291166666666667
+Padi,utama,Rata-rata per wilayah,-,2015,SUMEDANG,El Nino,-2.282,0.2061666666666665
+Padi,utama,Rata-rata per wilayah,-,2015,INDRAMAYU,El Nino,9.177,0.7026666666666666
+Padi,utama,Rata-rata per wilayah,-,2015,SUBANG,El Nino,-3.104,0.48233333333333356
+Padi,utama,Rata-rata per wilayah,-,2015,PURWAKARTA,El Nino,2.874,0.30283333333333334
+Padi,utama,Rata-rata per wilayah,-,2015,KARAWANG,El Nino,5.41,0.4255000000000002
+Padi,utama,Rata-rata per wilayah,-,2015,BEKASI,El Nino,2.731,0.7873333333333333
+Padi,utama,Rata-rata per wilayah,-,2015,BANDUNG BARAT,El Nino,-5.163,0.22299999999999967
+Padi,utama,Rata-rata per wilayah,-,2015,PANGANDARAN,El Nino,-9.727,0.45966666666666667
+Padi,utama,Rata-rata per wilayah,-,2015,KOTA BOGOR,El Nino,5.611,0.5278333333333333
+Padi,utama,Rata-rata per wilayah,-,2015,KOTA SUKABUMI,El Nino,3.167,0.5093333333333332
+Padi,utama,Rata-rata per wilayah,-,2015,KOTA BANDUNG,El Nino,10.551,0.4323333333333337
+Padi,utama,Rata-rata per wilayah,-,2015,KOTA CIREBON,El Nino,4.254,0.9586666666666668
+Padi,utama,Rata-rata per wilayah,-,2015,KOTA BEKASI,El Nino,-4.232,0.5003333333333332
+Padi,utama,Rata-rata per wilayah,-,2015,KOTA DEPOK,El Nino,2.953,0.20650000000000004
+Padi,utama,Rata-rata per wilayah,-,2015,KOTA CIMAHI,El Nino,18.344,0.45399999999999957
+Padi,utama,Rata-rata per wilayah,-,2015,KOTA TASIKMALAYA,El Nino,3.278,0.4503333333333332
+Padi,utama,Rata-rata per wilayah,-,2015,KOTA BANJAR,El Nino,2.399,0.2286666666666668
+Padi,utama,Median per wilayah,-,2015,BOGOR,El Nino,1.571,1.7890000000000001
+Padi,utama,Median per wilayah,-,2015,SUKABUMI,El Nino,3.646,1.1524999999999999
+Padi,utama,Median per wilayah,-,2015,CIANJUR,El Nino,4.116,-1.409
+Padi,utama,Median per wilayah,-,2015,BANDUNG,El Nino,2.054,-1.7265
+Padi,utama,Median per wilayah,-,2015,GARUT,El Nino,-1.564,1.509
+Padi,utama,Median per wilayah,-,2015,TASIKMALAYA,El Nino,5.131,-1.7405
+Padi,utama,Median per wilayah,-,2015,CIAMIS,El Nino,-1.583,-0.6744999999999999
+Padi,utama,Median per wilayah,-,2015,KUNINGAN,El Nino,-7.924,-0.1335
+Padi,utama,Median per wilayah,-,2015,CIREBON,El Nino,-0.093,-2.2640000000000002
+Padi,utama,Median per wilayah,-,2015,MAJALENGKA,El Nino,-9.15,-2.0275
+Padi,utama,Median per wilayah,-,2015,SUMEDANG,El Nino,-2.282,-0.1885
+Padi,utama,Median per wilayah,-,2015,INDRAMAYU,El Nino,9.177,-1.7685000000000002
+Padi,utama,Median per wilayah,-,2015,SUBANG,El Nino,-3.104,-1.651
+Padi,utama,Median per wilayah,-,2015,PURWAKARTA,El Nino,2.874,-2.2615
+Padi,utama,Median per wilayah,-,2015,KARAWANG,El Nino,5.41,-3.208
+Padi,utama,Median per wilayah,-,2015,BEKASI,El Nino,2.731,-4.769
+Padi,utama,Median per wilayah,-,2015,BANDUNG BARAT,El Nino,-5.163,0.723
+Padi,utama,Median per wilayah,-,2015,PANGANDARAN,El Nino,-9.727,-1.96
+Padi,utama,Median per wilayah,-,2015,KOTA BOGOR,El Nino,5.611,2.9545000000000003
+Padi,utama,Median per wilayah,-,2015,KOTA SUKABUMI,El Nino,3.167,-3.1825
+Padi,utama,Median per wilayah,-,2015,KOTA BANDUNG,El Nino,10.551,-1.963
+Padi,utama,Median per wilayah,-,2015,KOTA CIREBON,El Nino,4.254,1.5374999999999999
+Padi,utama,Median per wilayah,-,2015,KOTA BEKASI,El Nino,-4.232,-2.6574999999999998
+Padi,utama,Median per wilayah,-,2015,KOTA DEPOK,El Nino,2.953,-0.008000000000000007
+Padi,utama,Median per wilayah,-,2015,KOTA CIMAHI,El Nino,18.344,-2.589
+Padi,utama,Median per wilayah,-,2015,KOTA TASIKMALAYA,El Nino,3.278,2.7175
+Padi,utama,Median per wilayah,-,2015,KOTA BANJAR,El Nino,2.399,0.386
+Padi,utama,Ridge,ENSO saja,2015,BOGOR,El Nino,1.571,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,SUKABUMI,El Nino,3.646,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,CIANJUR,El Nino,4.116,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,BANDUNG,El Nino,2.054,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,GARUT,El Nino,-1.564,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,TASIKMALAYA,El Nino,5.131,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,CIAMIS,El Nino,-1.583,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,KUNINGAN,El Nino,-7.924,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,CIREBON,El Nino,-0.093,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,MAJALENGKA,El Nino,-9.15,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,SUMEDANG,El Nino,-2.282,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,INDRAMAYU,El Nino,9.177,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,SUBANG,El Nino,-3.104,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,PURWAKARTA,El Nino,2.874,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,KARAWANG,El Nino,5.41,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,BEKASI,El Nino,2.731,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,BANDUNG BARAT,El Nino,-5.163,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,PANGANDARAN,El Nino,-9.727,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,KOTA BOGOR,El Nino,5.611,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,KOTA SUKABUMI,El Nino,3.167,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,KOTA BANDUNG,El Nino,10.551,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,KOTA CIREBON,El Nino,4.254,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,KOTA BEKASI,El Nino,-4.232,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,KOTA DEPOK,El Nino,2.953,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,KOTA CIMAHI,El Nino,18.344,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,KOTA TASIKMALAYA,El Nino,3.278,3.023536257450756
+Padi,utama,Ridge,ENSO saja,2015,KOTA BANJAR,El Nino,2.399,3.023536257450756
+Padi,utama,Ridge,Iklim lokal,2015,BOGOR,El Nino,1.571,1.5516850287111075
+Padi,utama,Ridge,Iklim lokal,2015,SUKABUMI,El Nino,3.646,1.3430715156272264
+Padi,utama,Ridge,Iklim lokal,2015,CIANJUR,El Nino,4.116,1.3311528109223865
+Padi,utama,Ridge,Iklim lokal,2015,BANDUNG,El Nino,2.054,1.23305727430938
+Padi,utama,Ridge,Iklim lokal,2015,GARUT,El Nino,-1.564,1.183965787212061
+Padi,utama,Ridge,Iklim lokal,2015,TASIKMALAYA,El Nino,5.131,1.478717022585318
+Padi,utama,Ridge,Iklim lokal,2015,CIAMIS,El Nino,-1.583,1.5687881928664182
+Padi,utama,Ridge,Iklim lokal,2015,KUNINGAN,El Nino,-7.924,1.4357054202254074
+Padi,utama,Ridge,Iklim lokal,2015,CIREBON,El Nino,-0.093,1.4037477731469374
+Padi,utama,Ridge,Iklim lokal,2015,MAJALENGKA,El Nino,-9.15,1.4232319035967167
+Padi,utama,Ridge,Iklim lokal,2015,SUMEDANG,El Nino,-2.282,1.3140205246037235
+Padi,utama,Ridge,Iklim lokal,2015,INDRAMAYU,El Nino,9.177,1.3965892553644168
+Padi,utama,Ridge,Iklim lokal,2015,SUBANG,El Nino,-3.104,1.396804374541241
+Padi,utama,Ridge,Iklim lokal,2015,PURWAKARTA,El Nino,2.874,1.3998917262384387
+Padi,utama,Ridge,Iklim lokal,2015,KARAWANG,El Nino,5.41,1.438147023274099
+Padi,utama,Ridge,Iklim lokal,2015,BEKASI,El Nino,2.731,1.5376053538803385
+Padi,utama,Ridge,Iklim lokal,2015,BANDUNG BARAT,El Nino,-5.163,1.568151688295623
+Padi,utama,Ridge,Iklim lokal,2015,PANGANDARAN,El Nino,-9.727,1.3649925875894864
+Padi,utama,Ridge,Iklim lokal,2015,KOTA BOGOR,El Nino,5.611,1.6188776952608004
+Padi,utama,Ridge,Iklim lokal,2015,KOTA SUKABUMI,El Nino,3.167,1.3782218566494804
+Padi,utama,Ridge,Iklim lokal,2015,KOTA BANDUNG,El Nino,10.551,1.2263082690436529
+Padi,utama,Ridge,Iklim lokal,2015,KOTA CIREBON,El Nino,4.254,1.3501290486104551
+Padi,utama,Ridge,Iklim lokal,2015,KOTA BEKASI,El Nino,-4.232,1.4902432434615194
+Padi,utama,Ridge,Iklim lokal,2015,KOTA DEPOK,El Nino,2.953,1.448145871377654
+Padi,utama,Ridge,Iklim lokal,2015,KOTA CIMAHI,El Nino,18.344,1.6162020688914873
+Padi,utama,Ridge,Iklim lokal,2015,KOTA TASIKMALAYA,El Nino,3.278,1.5396127983999055
+Padi,utama,Ridge,Iklim lokal,2015,KOTA BANJAR,El Nino,2.399,1.6075619592752437
+Padi,utama,Ridge,Iklim+ENSO,2015,BOGOR,El Nino,1.571,3.7537879766666853
+Padi,utama,Ridge,Iklim+ENSO,2015,SUKABUMI,El Nino,3.646,3.5652392688707057
+Padi,utama,Ridge,Iklim+ENSO,2015,CIANJUR,El Nino,4.116,3.545686779408211
+Padi,utama,Ridge,Iklim+ENSO,2015,BANDUNG,El Nino,2.054,3.4455198217558123
+Padi,utama,Ridge,Iklim+ENSO,2015,GARUT,El Nino,-1.564,3.4009549467918174
+Padi,utama,Ridge,Iklim+ENSO,2015,TASIKMALAYA,El Nino,5.131,3.679314590108142
+Padi,utama,Ridge,Iklim+ENSO,2015,CIAMIS,El Nino,-1.583,3.769747921931412
+Padi,utama,Ridge,Iklim+ENSO,2015,KUNINGAN,El Nino,-7.924,3.657811752385468
+Padi,utama,Ridge,Iklim+ENSO,2015,CIREBON,El Nino,-0.093,3.63705235704857
+Padi,utama,Ridge,Iklim+ENSO,2015,MAJALENGKA,El Nino,-9.15,3.647332761392646
+Padi,utama,Ridge,Iklim+ENSO,2015,SUMEDANG,El Nino,-2.282,3.536660089471551
+Padi,utama,Ridge,Iklim+ENSO,2015,INDRAMAYU,El Nino,9.177,3.627215041255452
+Padi,utama,Ridge,Iklim+ENSO,2015,SUBANG,El Nino,-3.104,3.616544803924939
+Padi,utama,Ridge,Iklim+ENSO,2015,PURWAKARTA,El Nino,2.874,3.6127514384803865
+Padi,utama,Ridge,Iklim+ENSO,2015,KARAWANG,El Nino,5.41,3.65025267629937
+Padi,utama,Ridge,Iklim+ENSO,2015,BEKASI,El Nino,2.731,3.742556882833478
+Padi,utama,Ridge,Iklim+ENSO,2015,BANDUNG BARAT,El Nino,-5.163,3.7675424872676557
+Padi,utama,Ridge,Iklim+ENSO,2015,PANGANDARAN,El Nino,-9.727,3.5793173318136144
+Padi,utama,Ridge,Iklim+ENSO,2015,KOTA BOGOR,El Nino,5.611,3.8152003953710287
+Padi,utama,Ridge,Iklim+ENSO,2015,KOTA SUKABUMI,El Nino,3.167,3.5928858277651323
+Padi,utama,Ridge,Iklim+ENSO,2015,KOTA BANDUNG,El Nino,10.551,3.4416276569536484
+Padi,utama,Ridge,Iklim+ENSO,2015,KOTA CIREBON,El Nino,4.254,3.5849712718502045
+Padi,utama,Ridge,Iklim+ENSO,2015,KOTA BEKASI,El Nino,-4.232,3.6980667689745617
+Padi,utama,Ridge,Iklim+ENSO,2015,KOTA DEPOK,El Nino,2.953,3.657863040506579
+Padi,utama,Ridge,Iklim+ENSO,2015,KOTA CIMAHI,El Nino,18.344,3.814108123232361
+Padi,utama,Ridge,Iklim+ENSO,2015,KOTA TASIKMALAYA,El Nino,3.278,3.73482599850003
+Padi,utama,Ridge,Iklim+ENSO,2015,KOTA BANJAR,El Nino,2.399,3.811190577904145
+Padi,utama,Panel FE,ENSO saja,2015,BOGOR,El Nino,1.571,23.93329843725592
+Padi,utama,Panel FE,ENSO saja,2015,SUKABUMI,El Nino,3.646,23.813298437255924
+Padi,utama,Panel FE,ENSO saja,2015,CIANJUR,El Nino,4.116,23.854298437255924
+Padi,utama,Panel FE,ENSO saja,2015,BANDUNG,El Nino,2.054,24.08096510392259
+Padi,utama,Panel FE,ENSO saja,2015,GARUT,El Nino,-1.564,24.010298437255923
+Padi,utama,Panel FE,ENSO saja,2015,TASIKMALAYA,El Nino,5.131,23.810798437255922
+Padi,utama,Panel FE,ENSO saja,2015,CIAMIS,El Nino,-1.583,23.80979843725592
+Padi,utama,Panel FE,ENSO saja,2015,KUNINGAN,El Nino,-7.924,23.71846510392259
+Padi,utama,Panel FE,ENSO saja,2015,CIREBON,El Nino,-0.093,23.981131770589254
+Padi,utama,Panel FE,ENSO saja,2015,MAJALENGKA,El Nino,-9.15,23.904631770589255
+Padi,utama,Panel FE,ENSO saja,2015,SUMEDANG,El Nino,-2.282,23.819631770589258
+Padi,utama,Panel FE,ENSO saja,2015,INDRAMAYU,El Nino,9.177,24.316131770589255
+Padi,utama,Panel FE,ENSO saja,2015,SUBANG,El Nino,-3.104,24.095798437255922
+Padi,utama,Panel FE,ENSO saja,2015,PURWAKARTA,El Nino,2.874,23.91629843725592
+Padi,utama,Panel FE,ENSO saja,2015,KARAWANG,El Nino,5.41,24.03896510392259
+Padi,utama,Panel FE,ENSO saja,2015,BEKASI,El Nino,2.731,24.400798437255922
+Padi,utama,Panel FE,ENSO saja,2015,BANDUNG BARAT,El Nino,-5.163,23.83646510392259
+Padi,utama,Panel FE,ENSO saja,2015,PANGANDARAN,El Nino,-9.727,24.073131770589256
+Padi,utama,Panel FE,ENSO saja,2015,KOTA BOGOR,El Nino,5.611,24.141298437255923
+Padi,utama,Panel FE,ENSO saja,2015,KOTA SUKABUMI,El Nino,3.167,24.122798437255923
+Padi,utama,Panel FE,ENSO saja,2015,KOTA BANDUNG,El Nino,10.551,24.04579843725592
+Padi,utama,Panel FE,ENSO saja,2015,KOTA CIREBON,El Nino,4.254,24.572131770589255
+Padi,utama,Panel FE,ENSO saja,2015,KOTA BEKASI,El Nino,-4.232,24.113798437255923
+Padi,utama,Panel FE,ENSO saja,2015,KOTA DEPOK,El Nino,2.953,23.819965103922588
+Padi,utama,Panel FE,ENSO saja,2015,KOTA CIMAHI,El Nino,18.344,24.06746510392259
+Padi,utama,Panel FE,ENSO saja,2015,KOTA TASIKMALAYA,El Nino,3.278,24.063798437255922
+Padi,utama,Panel FE,ENSO saja,2015,KOTA BANJAR,El Nino,2.399,23.842131770589255
+Padi,utama,Panel FE,Iklim lokal,2015,BOGOR,El Nino,1.571,-1.6861778203313822
+Padi,utama,Panel FE,Iklim lokal,2015,SUKABUMI,El Nino,3.646,0.4524557287494302
+Padi,utama,Panel FE,Iklim lokal,2015,CIANJUR,El Nino,4.116,-3.0964986013249467
+Padi,utama,Panel FE,Iklim lokal,2015,BANDUNG,El Nino,2.054,-1.7577742382372403
+Padi,utama,Panel FE,Iklim lokal,2015,GARUT,El Nino,-1.564,2.904116994609492
+Padi,utama,Panel FE,Iklim lokal,2015,TASIKMALAYA,El Nino,5.131,9.060833919717638
+Padi,utama,Panel FE,Iklim lokal,2015,CIAMIS,El Nino,-1.583,11.353272480515137
+Padi,utama,Panel FE,Iklim lokal,2015,KUNINGAN,El Nino,-7.924,8.289120287333887
+Padi,utama,Panel FE,Iklim lokal,2015,CIREBON,El Nino,-0.093,14.203622278321296
+Padi,utama,Panel FE,Iklim lokal,2015,MAJALENGKA,El Nino,-9.15,11.17824802218052
+Padi,utama,Panel FE,Iklim lokal,2015,SUMEDANG,El Nino,-2.282,6.184495235746798
+Padi,utama,Panel FE,Iklim lokal,2015,INDRAMAYU,El Nino,9.177,13.79951445911901
+Padi,utama,Panel FE,Iklim lokal,2015,SUBANG,El Nino,-3.104,5.948063917343224
+Padi,utama,Panel FE,Iklim lokal,2015,PURWAKARTA,El Nino,2.874,-1.1098156302098212
+Padi,utama,Panel FE,Iklim lokal,2015,KARAWANG,El Nino,5.41,3.398616717801274
+Padi,utama,Panel FE,Iklim lokal,2015,BEKASI,El Nino,2.731,3.9559022298332
+Padi,utama,Panel FE,Iklim lokal,2015,BANDUNG BARAT,El Nino,-5.163,-0.7927174461508335
+Padi,utama,Panel FE,Iklim lokal,2015,PANGANDARAN,El Nino,-9.727,12.317639426238804
+Padi,utama,Panel FE,Iklim lokal,2015,KOTA BOGOR,El Nino,5.611,-2.1857881680355375
+Padi,utama,Panel FE,Iklim lokal,2015,KOTA SUKABUMI,El Nino,3.167,-2.4021524281722106
+Padi,utama,Panel FE,Iklim lokal,2015,KOTA BANDUNG,El Nino,10.551,0.3351514477622515
+Padi,utama,Panel FE,Iklim lokal,2015,KOTA CIREBON,El Nino,4.254,13.346679615245396
+Padi,utama,Panel FE,Iklim lokal,2015,KOTA BEKASI,El Nino,-4.232,1.016936456293477
+Padi,utama,Panel FE,Iklim lokal,2015,KOTA DEPOK,El Nino,2.953,-0.9613713906892404
+Padi,utama,Panel FE,Iklim lokal,2015,KOTA CIMAHI,El Nino,18.344,0.7472335087744193
+Padi,utama,Panel FE,Iklim lokal,2015,KOTA TASIKMALAYA,El Nino,3.278,9.432762185711297
+Padi,utama,Panel FE,Iklim lokal,2015,KOTA BANJAR,El Nino,2.399,14.425856332703022
+Padi,utama,Panel FE,Iklim+ENSO,2015,BOGOR,El Nino,1.571,-0.46218135560382384
+Padi,utama,Panel FE,Iklim+ENSO,2015,SUKABUMI,El Nino,3.646,1.563933606484555
+Padi,utama,Panel FE,Iklim+ENSO,2015,CIANJUR,El Nino,4.116,-1.2874637624577447
+Padi,utama,Panel FE,Iklim+ENSO,2015,BANDUNG,El Nino,2.054,0.5814727483111792
+Padi,utama,Panel FE,Iklim+ENSO,2015,GARUT,El Nino,-1.564,5.648662904883205
+Padi,utama,Panel FE,Iklim+ENSO,2015,TASIKMALAYA,El Nino,5.131,11.866573424269438
+Padi,utama,Panel FE,Iklim+ENSO,2015,CIAMIS,El Nino,-1.583,13.699533569486677
+Padi,utama,Panel FE,Iklim+ENSO,2015,KUNINGAN,El Nino,-7.924,9.938698289557077
+Padi,utama,Panel FE,Iklim+ENSO,2015,CIREBON,El Nino,-0.093,14.940552062125
+Padi,utama,Panel FE,Iklim+ENSO,2015,MAJALENGKA,El Nino,-9.15,12.607207984853071
+Padi,utama,Panel FE,Iklim+ENSO,2015,SUMEDANG,El Nino,-2.282,7.697002766199217
+Padi,utama,Panel FE,Iklim+ENSO,2015,INDRAMAYU,El Nino,9.177,14.326499793259362
+Padi,utama,Panel FE,Iklim+ENSO,2015,SUBANG,El Nino,-3.104,7.284148577388155
+Padi,utama,Panel FE,Iklim+ENSO,2015,PURWAKARTA,El Nino,2.874,0.5807050547618474
+Padi,utama,Panel FE,Iklim+ENSO,2015,KARAWANG,El Nino,5.41,4.493978680485602
+Padi,utama,Panel FE,Iklim+ENSO,2015,BEKASI,El Nino,2.731,4.919503474212134
+Padi,utama,Panel FE,Iklim+ENSO,2015,BANDUNG BARAT,El Nino,-5.163,1.2086391338169904
+Padi,utama,Panel FE,Iklim+ENSO,2015,PANGANDARAN,El Nino,-9.727,14.51988430676763
+Padi,utama,Panel FE,Iklim+ENSO,2015,KOTA BOGOR,El Nino,5.611,-0.7439970463990452
+Padi,utama,Panel FE,Iklim+ENSO,2015,KOTA SUKABUMI,El Nino,3.167,-1.0588063858543797
+Padi,utama,Panel FE,Iklim+ENSO,2015,KOTA BANDUNG,El Nino,10.551,2.097926784103213
+Padi,utama,Panel FE,Iklim+ENSO,2015,KOTA CIREBON,El Nino,4.254,14.213775488273576
+Padi,utama,Panel FE,Iklim+ENSO,2015,KOTA BEKASI,El Nino,-4.232,2.086522899658724
+Padi,utama,Panel FE,Iklim+ENSO,2015,KOTA DEPOK,El Nino,2.953,0.14356825288640482
+Padi,utama,Panel FE,Iklim+ENSO,2015,KOTA CIMAHI,El Nino,18.344,2.735160471066752
+Padi,utama,Panel FE,Iklim+ENSO,2015,KOTA TASIKMALAYA,El Nino,3.278,12.104981005778939
+Padi,utama,Panel FE,Iklim+ENSO,2015,KOTA BANJAR,El Nino,2.399,16.676912591311734
+Padi,utama,Bayes FE,ENSO saja,2015,BOGOR,El Nino,1.571,23.194785604771
+Padi,utama,Bayes FE,ENSO saja,2015,SUKABUMI,El Nino,3.646,23.074785604771
+Padi,utama,Bayes FE,ENSO saja,2015,CIANJUR,El Nino,4.116,23.115785604771002
+Padi,utama,Bayes FE,ENSO saja,2015,BANDUNG,El Nino,2.054,23.34245227143767
+Padi,utama,Bayes FE,ENSO saja,2015,GARUT,El Nino,-1.564,23.271785604771
+Padi,utama,Bayes FE,ENSO saja,2015,TASIKMALAYA,El Nino,5.131,23.072285604771
+Padi,utama,Bayes FE,ENSO saja,2015,CIAMIS,El Nino,-1.583,23.071285604771
+Padi,utama,Bayes FE,ENSO saja,2015,KUNINGAN,El Nino,-7.924,22.979952271437668
+Padi,utama,Bayes FE,ENSO saja,2015,CIREBON,El Nino,-0.093,23.242618938104332
+Padi,utama,Bayes FE,ENSO saja,2015,MAJALENGKA,El Nino,-9.15,23.166118938104333
+Padi,utama,Bayes FE,ENSO saja,2015,SUMEDANG,El Nino,-2.282,23.081118938104336
+Padi,utama,Bayes FE,ENSO saja,2015,INDRAMAYU,El Nino,9.177,23.577618938104333
+Padi,utama,Bayes FE,ENSO saja,2015,SUBANG,El Nino,-3.104,23.357285604771
+Padi,utama,Bayes FE,ENSO saja,2015,PURWAKARTA,El Nino,2.874,23.177785604771
+Padi,utama,Bayes FE,ENSO saja,2015,KARAWANG,El Nino,5.41,23.300452271437667
+Padi,utama,Bayes FE,ENSO saja,2015,BEKASI,El Nino,2.731,23.662285604771
+Padi,utama,Bayes FE,ENSO saja,2015,BANDUNG BARAT,El Nino,-5.163,23.097952271437666
+Padi,utama,Bayes FE,ENSO saja,2015,PANGANDARAN,El Nino,-9.727,23.334618938104335
+Padi,utama,Bayes FE,ENSO saja,2015,KOTA BOGOR,El Nino,5.611,23.402785604771
+Padi,utama,Bayes FE,ENSO saja,2015,KOTA SUKABUMI,El Nino,3.167,23.384285604771
+Padi,utama,Bayes FE,ENSO saja,2015,KOTA BANDUNG,El Nino,10.551,23.307285604771
+Padi,utama,Bayes FE,ENSO saja,2015,KOTA CIREBON,El Nino,4.254,23.833618938104333
+Padi,utama,Bayes FE,ENSO saja,2015,KOTA BEKASI,El Nino,-4.232,23.375285604771
+Padi,utama,Bayes FE,ENSO saja,2015,KOTA DEPOK,El Nino,2.953,23.081452271437666
+Padi,utama,Bayes FE,ENSO saja,2015,KOTA CIMAHI,El Nino,18.344,23.328952271437668
+Padi,utama,Bayes FE,ENSO saja,2015,KOTA TASIKMALAYA,El Nino,3.278,23.325285604771
+Padi,utama,Bayes FE,ENSO saja,2015,KOTA BANJAR,El Nino,2.399,23.103618938104333
+Padi,utama,Bayes FE,Iklim lokal,2015,BOGOR,El Nino,1.571,-1.6208411301359744
+Padi,utama,Bayes FE,Iklim lokal,2015,SUKABUMI,El Nino,3.646,0.6933848392043083
+Padi,utama,Bayes FE,Iklim lokal,2015,CIANJUR,El Nino,4.116,-2.9018539976761857
+Padi,utama,Bayes FE,Iklim lokal,2015,BANDUNG,El Nino,2.054,-2.260868565243626
+Padi,utama,Bayes FE,Iklim lokal,2015,GARUT,El Nino,-1.564,2.280471008292132
+Padi,utama,Bayes FE,Iklim lokal,2015,TASIKMALAYA,El Nino,5.131,8.384145548578658
+Padi,utama,Bayes FE,Iklim lokal,2015,CIAMIS,El Nino,-1.583,10.700749833532086
+Padi,utama,Bayes FE,Iklim lokal,2015,KUNINGAN,El Nino,-7.924,8.001472214799978
+Padi,utama,Bayes FE,Iklim lokal,2015,CIREBON,El Nino,-0.093,13.91513166900213
+Padi,utama,Bayes FE,Iklim lokal,2015,MAJALENGKA,El Nino,-9.15,10.833058828115258
+Padi,utama,Bayes FE,Iklim lokal,2015,SUMEDANG,El Nino,-2.282,5.7461723698004965
+Padi,utama,Bayes FE,Iklim lokal,2015,INDRAMAYU,El Nino,9.177,13.555534107550955
+Padi,utama,Bayes FE,Iklim lokal,2015,SUBANG,El Nino,-3.104,5.716093334392959
+Padi,utama,Bayes FE,Iklim lokal,2015,PURWAKARTA,El Nino,2.874,-1.1316199494373458
+Padi,utama,Bayes FE,Iklim lokal,2015,KARAWANG,El Nino,5.41,2.9324504872181905
+Padi,utama,Bayes FE,Iklim lokal,2015,BEKASI,El Nino,2.731,3.4621980233272556
+Padi,utama,Bayes FE,Iklim lokal,2015,BANDUNG BARAT,El Nino,-5.163,-0.6793489324755788
+Padi,utama,Bayes FE,Iklim lokal,2015,PANGANDARAN,El Nino,-9.727,12.553118699457613
+Padi,utama,Bayes FE,Iklim lokal,2015,KOTA BOGOR,El Nino,5.611,-2.1008747068944937
+Padi,utama,Bayes FE,Iklim lokal,2015,KOTA SUKABUMI,El Nino,3.167,-2.574140090738935
+Padi,utama,Bayes FE,Iklim lokal,2015,KOTA BANDUNG,El Nino,10.551,-0.1755252299686776
+Padi,utama,Bayes FE,Iklim lokal,2015,KOTA CIREBON,El Nino,4.254,12.92827179499471
+Padi,utama,Bayes FE,Iklim lokal,2015,KOTA BEKASI,El Nino,-4.232,0.729217926278359
+Padi,utama,Bayes FE,Iklim lokal,2015,KOTA DEPOK,El Nino,2.953,-1.082372706941603
+Padi,utama,Bayes FE,Iklim lokal,2015,KOTA CIMAHI,El Nino,18.344,0.8058831338584258
+Padi,utama,Bayes FE,Iklim lokal,2015,KOTA TASIKMALAYA,El Nino,3.278,8.738167545609056
+Padi,utama,Bayes FE,Iklim lokal,2015,KOTA BANJAR,El Nino,2.399,13.829342153669003
+Padi,utama,Bayes FE,Iklim+ENSO,2015,BOGOR,El Nino,1.571,0.9470481925337635
+Padi,utama,Bayes FE,Iklim+ENSO,2015,SUKABUMI,El Nino,3.646,3.2009975512397135
+Padi,utama,Bayes FE,Iklim+ENSO,2015,CIANJUR,El Nino,4.116,0.24485791241426258
+Padi,utama,Bayes FE,Iklim+ENSO,2015,BANDUNG,El Nino,2.054,1.1497360317948058
+Padi,utama,Bayes FE,Iklim+ENSO,2015,GARUT,El Nino,-1.564,5.940111690508193
+Padi,utama,Bayes FE,Iklim+ENSO,2015,TASIKMALAYA,El Nino,5.131,11.947354407568248
+Padi,utama,Bayes FE,Iklim+ENSO,2015,CIAMIS,El Nino,-1.583,13.828903095143463
+Padi,utama,Bayes FE,Iklim+ENSO,2015,KUNINGAN,El Nino,-7.924,10.71908210934118
+Padi,utama,Bayes FE,Iklim+ENSO,2015,CIREBON,El Nino,-0.093,15.77712404350787
+Padi,utama,Bayes FE,Iklim+ENSO,2015,MAJALENGKA,El Nino,-9.15,13.307348466761365
+Padi,utama,Bayes FE,Iklim+ENSO,2015,SUMEDANG,El Nino,-2.282,8.350039951545577
+Padi,utama,Bayes FE,Iklim+ENSO,2015,INDRAMAYU,El Nino,9.177,15.25617980060629
+Padi,utama,Bayes FE,Iklim+ENSO,2015,SUBANG,El Nino,-3.104,8.22322674036896
+Padi,utama,Bayes FE,Iklim+ENSO,2015,PURWAKARTA,El Nino,2.874,1.8340318083551008
+Padi,utama,Bayes FE,Iklim+ENSO,2015,KARAWANG,El Nino,5.41,5.196208909259374
+Padi,utama,Bayes FE,Iklim+ENSO,2015,BEKASI,El Nino,2.731,5.58563894298718
+Padi,utama,Bayes FE,Iklim+ENSO,2015,BANDUNG BARAT,El Nino,-5.163,2.55729465751389
+Padi,utama,Bayes FE,Iklim+ENSO,2015,PANGANDARAN,El Nino,-9.727,15.780253754521139
+Padi,utama,Bayes FE,Iklim+ENSO,2015,KOTA BOGOR,El Nino,5.611,0.663879195563274
+Padi,utama,Bayes FE,Iklim+ENSO,2015,KOTA SUKABUMI,El Nino,3.167,0.08197711157231957
+Padi,utama,Bayes FE,Iklim+ENSO,2015,KOTA BANDUNG,El Nino,10.551,2.713420619636515
+Padi,utama,Bayes FE,Iklim+ENSO,2015,KOTA CIREBON,El Nino,4.254,14.89914461245154
+Padi,utama,Bayes FE,Iklim+ENSO,2015,KOTA BEKASI,El Nino,-4.232,3.044971576533959
+Padi,utama,Bayes FE,Iklim+ENSO,2015,KOTA DEPOK,El Nino,2.953,1.3362452581349273
+Padi,utama,Bayes FE,Iklim+ENSO,2015,KOTA CIMAHI,El Nino,18.344,3.995422799016768
+Padi,utama,Bayes FE,Iklim+ENSO,2015,KOTA TASIKMALAYA,El Nino,3.278,12.168534951283771
+Padi,utama,Bayes FE,Iklim+ENSO,2015,KOTA BANJAR,El Nino,2.399,16.843664645398714
+Padi,utama,Nol,-,2016,BOGOR,Netral,2.886,0.0
+Padi,utama,Nol,-,2016,SUKABUMI,Netral,0.44,0.0
+Padi,utama,Nol,-,2016,CIANJUR,Netral,-2.409,0.0
+Padi,utama,Nol,-,2016,BANDUNG,Netral,-3.951,0.0
+Padi,utama,Nol,-,2016,GARUT,Netral,1.478,0.0
+Padi,utama,Nol,-,2016,TASIKMALAYA,Netral,-7.664,0.0
+Padi,utama,Nol,-,2016,CIAMIS,Netral,4.354,0.0
+Padi,utama,Nol,-,2016,KUNINGAN,Netral,-4.97,0.0
+Padi,utama,Nol,-,2016,CIREBON,Netral,4.613,0.0
+Padi,utama,Nol,-,2016,MAJALENGKA,Netral,-0.04,0.0
+Padi,utama,Nol,-,2016,SUMEDANG,Netral,2.094,0.0
+Padi,utama,Nol,-,2016,INDRAMAYU,Netral,6.663,0.0
+Padi,utama,Nol,-,2016,SUBANG,Netral,-2.349,0.0
+Padi,utama,Nol,-,2016,PURWAKARTA,Netral,-4.389,0.0
+Padi,utama,Nol,-,2016,KARAWANG,Netral,-1.862,0.0
+Padi,utama,Nol,-,2016,BEKASI,Netral,1.146,0.0
+Padi,utama,Nol,-,2016,BANDUNG BARAT,Netral,5.25,0.0
+Padi,utama,Nol,-,2016,PANGANDARAN,Netral,2.573,0.0
+Padi,utama,Nol,-,2016,KOTA BOGOR,Netral,9.517,0.0
+Padi,utama,Nol,-,2016,KOTA SUKABUMI,Netral,-0.797,0.0
+Padi,utama,Nol,-,2016,KOTA BANDUNG,Netral,-11.759,0.0
+Padi,utama,Nol,-,2016,KOTA CIREBON,Netral,22.854,0.0
+Padi,utama,Nol,-,2016,KOTA BEKASI,Netral,-2.003,0.0
+Padi,utama,Nol,-,2016,KOTA DEPOK,Netral,2.045,0.0
+Padi,utama,Nol,-,2016,KOTA CIMAHI,Netral,-11.317,0.0
+Padi,utama,Nol,-,2016,KOTA TASIKMALAYA,Netral,5.026,0.0
+Padi,utama,Nol,-,2016,KOTA BANJAR,Netral,2.191,0.0
+Padi,utama,Rata-rata global,-,2016,BOGOR,Netral,2.886,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,SUKABUMI,Netral,0.44,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,CIANJUR,Netral,-2.409,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,BANDUNG,Netral,-3.951,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,GARUT,Netral,1.478,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,TASIKMALAYA,Netral,-7.664,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,CIAMIS,Netral,4.354,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,KUNINGAN,Netral,-4.97,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,CIREBON,Netral,4.613,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,MAJALENGKA,Netral,-0.04,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,SUMEDANG,Netral,2.094,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,INDRAMAYU,Netral,6.663,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,SUBANG,Netral,-2.349,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,PURWAKARTA,Netral,-4.389,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,KARAWANG,Netral,-1.862,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,BEKASI,Netral,1.146,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,BANDUNG BARAT,Netral,5.25,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,PANGANDARAN,Netral,2.573,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,KOTA BOGOR,Netral,9.517,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,KOTA SUKABUMI,Netral,-0.797,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,KOTA BANDUNG,Netral,-11.759,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,KOTA CIREBON,Netral,22.854,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,KOTA BEKASI,Netral,-2.003,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,KOTA DEPOK,Netral,2.045,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,KOTA CIMAHI,Netral,-11.317,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,KOTA TASIKMALAYA,Netral,5.026,0.38750617283950617
+Padi,utama,Rata-rata global,-,2016,KOTA BANJAR,Netral,2.191,0.38750617283950617
+Padi,utama,Rata-rata per wilayah,-,2016,BOGOR,Netral,2.886,0.31666666666666665
+Padi,utama,Rata-rata per wilayah,-,2016,SUKABUMI,Netral,0.44,0.20600000000000004
+Padi,utama,Rata-rata per wilayah,-,2016,CIANJUR,Netral,-2.409,0.2443333333333331
+Padi,utama,Rata-rata per wilayah,-,2016,BANDUNG,Netral,-3.951,0.45649999999999985
+Padi,utama,Rata-rata per wilayah,-,2016,GARUT,Netral,1.478,0.39816666666666684
+Padi,utama,Rata-rata per wilayah,-,2016,TASIKMALAYA,Netral,-7.664,0.1683333333333333
+Padi,utama,Rata-rata per wilayah,-,2016,CIAMIS,Netral,4.354,0.1875
+Padi,utama,Rata-rata per wilayah,-,2016,KUNINGAN,Netral,-4.97,0.12583333333333316
+Padi,utama,Rata-rata per wilayah,-,2016,CIREBON,Netral,4.613,0.3568333333333335
+Padi,utama,Rata-rata per wilayah,-,2016,MAJALENGKA,Netral,-0.04,0.3446666666666667
+Padi,utama,Rata-rata per wilayah,-,2016,SUMEDANG,Netral,2.094,0.20800000000000007
+Padi,utama,Rata-rata per wilayah,-,2016,INDRAMAYU,Netral,6.663,0.7169999999999993
+Padi,utama,Rata-rata per wilayah,-,2016,SUBANG,Netral,-2.349,0.4849999999999999
+Padi,utama,Rata-rata per wilayah,-,2016,PURWAKARTA,Netral,-4.389,0.2916666666666665
+Padi,utama,Rata-rata per wilayah,-,2016,KARAWANG,Netral,-1.862,0.4346666666666669
+Padi,utama,Rata-rata per wilayah,-,2016,BEKASI,Netral,1.146,0.7889999999999998
+Padi,utama,Rata-rata per wilayah,-,2016,BANDUNG BARAT,Netral,5.25,0.22499999999999987
+Padi,utama,Rata-rata per wilayah,-,2016,PANGANDARAN,Netral,2.573,0.5198333333333331
+Padi,utama,Rata-rata per wilayah,-,2016,KOTA BOGOR,Netral,9.517,0.49333333333333335
+Padi,utama,Rata-rata per wilayah,-,2016,KOTA SUKABUMI,Netral,-0.797,0.5118333333333336
+Padi,utama,Rata-rata per wilayah,-,2016,KOTA BANDUNG,Netral,-11.759,0.38050000000000006
+Padi,utama,Rata-rata per wilayah,-,2016,KOTA CIREBON,Netral,22.854,0.7075000000000001
+Padi,utama,Rata-rata per wilayah,-,2016,KOTA BEKASI,Netral,-2.003,0.5091666666666665
+Padi,utama,Rata-rata per wilayah,-,2016,KOTA DEPOK,Netral,2.045,0.20849999999999977
+Padi,utama,Rata-rata per wilayah,-,2016,KOTA CIMAHI,Netral,-11.317,0.5061666666666665
+Padi,utama,Rata-rata per wilayah,-,2016,KOTA TASIKMALAYA,Netral,5.026,0.44166666666666643
+Padi,utama,Rata-rata per wilayah,-,2016,KOTA BANJAR,Netral,2.191,0.229
+Padi,utama,Median per wilayah,-,2016,BOGOR,Netral,2.886,1.629
+Padi,utama,Median per wilayah,-,2016,SUKABUMI,Netral,0.44,1.4405000000000001
+Padi,utama,Median per wilayah,-,2016,CIANJUR,Netral,-2.409,-1.4060000000000001
+Padi,utama,Median per wilayah,-,2016,BANDUNG,Netral,-3.951,-1.033
+Padi,utama,Median per wilayah,-,2016,GARUT,Netral,1.478,0.6135
+Padi,utama,Median per wilayah,-,2016,TASIKMALAYA,Netral,-7.664,0.6925
+Padi,utama,Median per wilayah,-,2016,CIAMIS,Netral,4.354,-0.6395000000000001
+Padi,utama,Median per wilayah,-,2016,KUNINGAN,Netral,-4.97,0.5855
+Padi,utama,Median per wilayah,-,2016,CIREBON,Netral,4.613,-2.321
+Padi,utama,Median per wilayah,-,2016,MAJALENGKA,Netral,-0.04,-3.2085
+Padi,utama,Median per wilayah,-,2016,SUMEDANG,Netral,2.094,-0.9225
+Padi,utama,Median per wilayah,-,2016,INDRAMAYU,Netral,6.663,-1.4305
+Padi,utama,Median per wilayah,-,2016,SUBANG,Netral,-2.349,-1.881
+Padi,utama,Median per wilayah,-,2016,PURWAKARTA,Netral,-4.389,-1.9689999999999999
+Padi,utama,Median per wilayah,-,2016,KARAWANG,Netral,-1.862,-2.8165
+Padi,utama,Median per wilayah,-,2016,BEKASI,Netral,1.146,-4.593500000000001
+Padi,utama,Median per wilayah,-,2016,BANDUNG BARAT,Netral,5.25,-1.4405000000000001
+Padi,utama,Median per wilayah,-,2016,PANGANDARAN,Netral,2.573,-3.5309999999999997
+Padi,utama,Median per wilayah,-,2016,KOTA BOGOR,Netral,9.517,3.3365
+Padi,utama,Median per wilayah,-,2016,KOTA SUKABUMI,Netral,-0.797,-2.9585
+Padi,utama,Median per wilayah,-,2016,KOTA BANDUNG,Netral,-11.759,1.321
+Padi,utama,Median per wilayah,-,2016,KOTA CIREBON,Netral,22.854,2.2075
+Padi,utama,Median per wilayah,-,2016,KOTA BEKASI,Netral,-2.003,-3.279
+Padi,utama,Median per wilayah,-,2016,KOTA DEPOK,Netral,2.045,0.254
+Padi,utama,Median per wilayah,-,2016,KOTA CIMAHI,Netral,-11.317,0.41300000000000003
+Padi,utama,Median per wilayah,-,2016,KOTA TASIKMALAYA,Netral,5.026,2.319
+Padi,utama,Median per wilayah,-,2016,KOTA BANJAR,Netral,2.191,0.4655
+Padi,utama,Ridge,ENSO saja,2016,BOGOR,Netral,2.886,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,SUKABUMI,Netral,0.44,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,CIANJUR,Netral,-2.409,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,BANDUNG,Netral,-3.951,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,GARUT,Netral,1.478,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,TASIKMALAYA,Netral,-7.664,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,CIAMIS,Netral,4.354,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,KUNINGAN,Netral,-4.97,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,CIREBON,Netral,4.613,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,MAJALENGKA,Netral,-0.04,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,SUMEDANG,Netral,2.094,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,INDRAMAYU,Netral,6.663,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,SUBANG,Netral,-2.349,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,PURWAKARTA,Netral,-4.389,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,KARAWANG,Netral,-1.862,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,BEKASI,Netral,1.146,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,BANDUNG BARAT,Netral,5.25,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,PANGANDARAN,Netral,2.573,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,KOTA BOGOR,Netral,9.517,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,KOTA SUKABUMI,Netral,-0.797,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,KOTA BANDUNG,Netral,-11.759,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,KOTA CIREBON,Netral,22.854,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,KOTA BEKASI,Netral,-2.003,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,KOTA DEPOK,Netral,2.045,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,KOTA CIMAHI,Netral,-11.317,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,KOTA TASIKMALAYA,Netral,5.026,3.283319984165888
+Padi,utama,Ridge,ENSO saja,2016,KOTA BANJAR,Netral,2.191,3.283319984165888
+Padi,utama,Ridge,Iklim lokal,2016,BOGOR,Netral,2.886,-0.9691058564219672
+Padi,utama,Ridge,Iklim lokal,2016,SUKABUMI,Netral,0.44,-1.169530850438278
+Padi,utama,Ridge,Iklim lokal,2016,CIANJUR,Netral,-2.409,-1.2399494864822802
+Padi,utama,Ridge,Iklim lokal,2016,BANDUNG,Netral,-3.951,-1.2531270104239687
+Padi,utama,Ridge,Iklim lokal,2016,GARUT,Netral,1.478,-1.471182966727225
+Padi,utama,Ridge,Iklim lokal,2016,TASIKMALAYA,Netral,-7.664,-1.1588225059978936
+Padi,utama,Ridge,Iklim lokal,2016,CIAMIS,Netral,4.354,-0.9603576626503936
+Padi,utama,Ridge,Iklim lokal,2016,KUNINGAN,Netral,-4.97,-0.9767216713974398
+Padi,utama,Ridge,Iklim lokal,2016,CIREBON,Netral,4.613,-1.1273945224079969
+Padi,utama,Ridge,Iklim lokal,2016,MAJALENGKA,Netral,-0.04,-1.2447525280360436
+Padi,utama,Ridge,Iklim lokal,2016,SUMEDANG,Netral,2.094,-1.1769974425807717
+Padi,utama,Ridge,Iklim lokal,2016,INDRAMAYU,Netral,6.663,-1.2222092436837018
+Padi,utama,Ridge,Iklim lokal,2016,SUBANG,Netral,-2.349,-1.2968058466196122
+Padi,utama,Ridge,Iklim lokal,2016,PURWAKARTA,Netral,-4.389,-1.1941926400573746
+Padi,utama,Ridge,Iklim lokal,2016,KARAWANG,Netral,-1.862,-1.283656666234293
+Padi,utama,Ridge,Iklim lokal,2016,BEKASI,Netral,1.146,-1.252928691422458
+Padi,utama,Ridge,Iklim lokal,2016,BANDUNG BARAT,Netral,5.25,-1.0217767368201864
+Padi,utama,Ridge,Iklim lokal,2016,PANGANDARAN,Netral,2.573,-1.0193128678140182
+Padi,utama,Ridge,Iklim lokal,2016,KOTA BOGOR,Netral,9.517,-0.8277257442776318
+Padi,utama,Ridge,Iklim lokal,2016,KOTA SUKABUMI,Netral,-0.797,-1.0354959918268813
+Padi,utama,Ridge,Iklim lokal,2016,KOTA BANDUNG,Netral,-11.759,-1.1696575973801464
+Padi,utama,Ridge,Iklim lokal,2016,KOTA CIREBON,Netral,22.854,-1.0407347913061227
+Padi,utama,Ridge,Iklim lokal,2016,KOTA BEKASI,Netral,-2.003,-1.2474045796021065
+Padi,utama,Ridge,Iklim lokal,2016,KOTA DEPOK,Netral,2.045,-1.09323120922328
+Padi,utama,Ridge,Iklim lokal,2016,KOTA CIMAHI,Netral,-11.317,-0.9476856273436047
+Padi,utama,Ridge,Iklim lokal,2016,KOTA TASIKMALAYA,Netral,5.026,-0.9566161656033365
+Padi,utama,Ridge,Iklim lokal,2016,KOTA BANJAR,Netral,2.191,-0.9184313021107475
+Padi,utama,Ridge,Iklim+ENSO,2016,BOGOR,Netral,2.886,1.7412087116573627
+Padi,utama,Ridge,Iklim+ENSO,2016,SUKABUMI,Netral,0.44,1.5329949572513966
+Padi,utama,Ridge,Iklim+ENSO,2016,CIANJUR,Netral,-2.409,1.4648179417086122
+Padi,utama,Ridge,Iklim+ENSO,2016,BANDUNG,Netral,-3.951,1.452993882527218
+Padi,utama,Ridge,Iklim+ENSO,2016,GARUT,Netral,1.478,1.2233898827893348
+Padi,utama,Ridge,Iklim+ENSO,2016,TASIKMALAYA,Netral,-7.664,1.498677473335502
+Padi,utama,Ridge,Iklim+ENSO,2016,CIAMIS,Netral,4.354,1.704689845346987
+Padi,utama,Ridge,Iklim+ENSO,2016,KUNINGAN,Netral,-4.97,1.728328384719541
+Padi,utama,Ridge,Iklim+ENSO,2016,CIREBON,Netral,4.613,1.5884251904778028
+Padi,utama,Ridge,Iklim+ENSO,2016,MAJALENGKA,Netral,-0.04,1.470255201276372
+Padi,utama,Ridge,Iklim+ENSO,2016,SUMEDANG,Netral,2.094,1.5328223761422315
+Padi,utama,Ridge,Iklim+ENSO,2016,INDRAMAYU,Netral,6.663,1.5128903141196368
+Padi,utama,Ridge,Iklim+ENSO,2016,SUBANG,Netral,-2.349,1.4276077202805038
+Padi,utama,Ridge,Iklim+ENSO,2016,PURWAKARTA,Netral,-4.389,1.5272252370658663
+Padi,utama,Ridge,Iklim+ENSO,2016,KARAWANG,Netral,-1.862,1.4422799763058032
+Padi,utama,Ridge,Iklim+ENSO,2016,BEKASI,Netral,1.146,1.4758524948708913
+Padi,utama,Ridge,Iklim+ENSO,2016,BANDUNG BARAT,Netral,5.25,1.6793385491688804
+Padi,utama,Ridge,Iklim+ENSO,2016,PANGANDARAN,Netral,2.573,1.646029526431457
+Padi,utama,Ridge,Iklim+ENSO,2016,KOTA BOGOR,Netral,9.517,1.8652408414083859
+Padi,utama,Ridge,Iklim+ENSO,2016,KOTA SUKABUMI,Netral,-0.797,1.655368331645815
+Padi,utama,Ridge,Iklim+ENSO,2016,KOTA BANDUNG,Netral,-11.759,1.5360535660627546
+Padi,utama,Ridge,Iklim+ENSO,2016,KOTA CIREBON,Netral,22.854,1.6608817594725482
+Padi,utama,Ridge,Iklim+ENSO,2016,KOTA BEKASI,Netral,-2.003,1.4861260971209422
+Padi,utama,Ridge,Iklim+ENSO,2016,KOTA DEPOK,Netral,2.045,1.6291371555329355
+Padi,utama,Ridge,Iklim+ENSO,2016,KOTA CIMAHI,Netral,-11.317,1.7591937471085284
+Padi,utama,Ridge,Iklim+ENSO,2016,KOTA TASIKMALAYA,Netral,5.026,1.6809002309442536
+Padi,utama,Ridge,Iklim+ENSO,2016,KOTA BANJAR,Netral,2.191,1.7479035745400362
+Padi,utama,Panel FE,ENSO saja,2016,BOGOR,Netral,2.886,20.425375500148565
+Padi,utama,Panel FE,ENSO saja,2016,SUKABUMI,Netral,0.44,20.314708833481898
+Padi,utama,Panel FE,ENSO saja,2016,CIANJUR,Netral,-2.409,20.353042166815232
+Padi,utama,Panel FE,ENSO saja,2016,BANDUNG,Netral,-3.951,20.565208833481897
+Padi,utama,Panel FE,ENSO saja,2016,GARUT,Netral,1.478,20.506875500148567
+Padi,utama,Panel FE,ENSO saja,2016,TASIKMALAYA,Netral,-7.664,20.27704216681523
+Padi,utama,Panel FE,ENSO saja,2016,CIAMIS,Netral,4.354,20.2962088334819
+Padi,utama,Panel FE,ENSO saja,2016,KUNINGAN,Netral,-4.97,20.23454216681523
+Padi,utama,Panel FE,ENSO saja,2016,CIREBON,Netral,4.613,20.465542166815233
+Padi,utama,Panel FE,ENSO saja,2016,MAJALENGKA,Netral,-0.04,20.453375500148564
+Padi,utama,Panel FE,ENSO saja,2016,SUMEDANG,Netral,2.094,20.316708833481897
+Padi,utama,Panel FE,ENSO saja,2016,INDRAMAYU,Netral,6.663,20.825708833481897
+Padi,utama,Panel FE,ENSO saja,2016,SUBANG,Netral,-2.349,20.593708833481898
+Padi,utama,Panel FE,ENSO saja,2016,PURWAKARTA,Netral,-4.389,20.400375500148566
+Padi,utama,Panel FE,ENSO saja,2016,KARAWANG,Netral,-1.862,20.543375500148567
+Padi,utama,Panel FE,ENSO saja,2016,BEKASI,Netral,1.146,20.8977088334819
+Padi,utama,Panel FE,ENSO saja,2016,BANDUNG BARAT,Netral,5.25,20.3337088334819
+Padi,utama,Panel FE,ENSO saja,2016,PANGANDARAN,Netral,2.573,20.628542166815233
+Padi,utama,Panel FE,ENSO saja,2016,KOTA BOGOR,Netral,9.517,20.60204216681523
+Padi,utama,Panel FE,ENSO saja,2016,KOTA SUKABUMI,Netral,-0.797,20.620542166815234
+Padi,utama,Panel FE,ENSO saja,2016,KOTA BANDUNG,Netral,-11.759,20.4892088334819
+Padi,utama,Panel FE,ENSO saja,2016,KOTA CIREBON,Netral,22.854,20.816208833481898
+Padi,utama,Panel FE,ENSO saja,2016,KOTA BEKASI,Netral,-2.003,20.617875500148564
+Padi,utama,Panel FE,ENSO saja,2016,KOTA DEPOK,Netral,2.045,20.3172088334819
+Padi,utama,Panel FE,ENSO saja,2016,KOTA CIMAHI,Netral,-11.317,20.614875500148564
+Padi,utama,Panel FE,ENSO saja,2016,KOTA TASIKMALAYA,Netral,5.026,20.550375500148565
+Padi,utama,Panel FE,ENSO saja,2016,KOTA BANJAR,Netral,2.191,20.337708833481898
+Padi,utama,Panel FE,Iklim lokal,2016,BOGOR,Netral,2.886,-8.561228318376447
+Padi,utama,Panel FE,Iklim lokal,2016,SUKABUMI,Netral,0.44,-13.644604494340246
+Padi,utama,Panel FE,Iklim lokal,2016,CIANJUR,Netral,-2.409,-13.376907769509806
+Padi,utama,Panel FE,Iklim lokal,2016,BANDUNG,Netral,-3.951,-6.98127537181338
+Padi,utama,Panel FE,Iklim lokal,2016,GARUT,Netral,1.478,-7.415867886147121
+Padi,utama,Panel FE,Iklim lokal,2016,TASIKMALAYA,Netral,-7.664,-2.9683862652425996
+Padi,utama,Panel FE,Iklim lokal,2016,CIAMIS,Netral,4.354,2.0142411581828394
+Padi,utama,Panel FE,Iklim lokal,2016,KUNINGAN,Netral,-4.97,0.16325944314758148
+Padi,utama,Panel FE,Iklim lokal,2016,CIREBON,Netral,4.613,-0.7706179687737957
+Padi,utama,Panel FE,Iklim lokal,2016,MAJALENGKA,Netral,-0.04,-2.21387549463787
+Padi,utama,Panel FE,Iklim lokal,2016,SUMEDANG,Netral,2.094,-3.027807424745779
+Padi,utama,Panel FE,Iklim lokal,2016,INDRAMAYU,Netral,6.663,0.7534113619760318
+Padi,utama,Panel FE,Iklim lokal,2016,SUBANG,Netral,-2.349,-5.08380181558244
+Padi,utama,Panel FE,Iklim lokal,2016,PURWAKARTA,Netral,-4.389,-8.759144362295503
+Padi,utama,Panel FE,Iklim lokal,2016,KARAWANG,Netral,-1.862,-5.734125996923895
+Padi,utama,Panel FE,Iklim lokal,2016,BEKASI,Netral,1.146,-5.820088484633176
+Padi,utama,Panel FE,Iklim lokal,2016,BANDUNG BARAT,Netral,5.25,-10.739888317352472
+Padi,utama,Panel FE,Iklim lokal,2016,PANGANDARAN,Netral,2.573,3.0526885402972543
+Padi,utama,Panel FE,Iklim lokal,2016,KOTA BOGOR,Netral,9.517,-9.355441968386108
+Padi,utama,Panel FE,Iklim lokal,2016,KOTA SUKABUMI,Netral,-0.797,-12.03974658008036
+Padi,utama,Panel FE,Iklim lokal,2016,KOTA BANDUNG,Netral,-11.759,-5.859404306639979
+Padi,utama,Panel FE,Iklim lokal,2016,KOTA CIREBON,Netral,22.854,-2.00745207449124
+Padi,utama,Panel FE,Iklim lokal,2016,KOTA BEKASI,Netral,-2.003,-7.442823571391549
+Padi,utama,Panel FE,Iklim lokal,2016,KOTA DEPOK,Netral,2.045,-7.683308144788211
+Padi,utama,Panel FE,Iklim lokal,2016,KOTA CIMAHI,Netral,-11.317,-8.7718531720355
+Padi,utama,Panel FE,Iklim lokal,2016,KOTA TASIKMALAYA,Netral,5.026,0.48781015720226506
+Padi,utama,Panel FE,Iklim lokal,2016,KOTA BANJAR,Netral,2.191,3.7083861287151842
+Padi,utama,Panel FE,Iklim+ENSO,2016,BOGOR,Netral,2.886,66.1961150736162
+Padi,utama,Panel FE,Iklim+ENSO,2016,SUKABUMI,Netral,0.44,61.32230978058129
+Padi,utama,Panel FE,Iklim+ENSO,2016,CIANJUR,Netral,-2.409,62.42383592971043
+Padi,utama,Panel FE,Iklim+ENSO,2016,BANDUNG,Netral,-3.951,68.26745525432821
+Padi,utama,Panel FE,Iklim+ENSO,2016,GARUT,Netral,1.478,66.22450624732997
+Padi,utama,Panel FE,Iklim+ENSO,2016,TASIKMALAYA,Netral,-7.664,68.84548477852749
+Padi,utama,Panel FE,Iklim+ENSO,2016,CIAMIS,Netral,4.354,72.0709878650383
+Padi,utama,Panel FE,Iklim+ENSO,2016,KUNINGAN,Netral,-4.97,69.62908612232275
+Padi,utama,Panel FE,Iklim+ENSO,2016,CIREBON,Netral,4.613,66.90580907369144
+Padi,utama,Panel FE,Iklim+ENSO,2016,MAJALENGKA,Netral,-0.04,68.44688208932244
+Padi,utama,Panel FE,Iklim+ENSO,2016,SUMEDANG,Netral,2.094,68.87413238608735
+Padi,utama,Panel FE,Iklim+ENSO,2016,INDRAMAYU,Netral,6.663,69.5068023542843
+Padi,utama,Panel FE,Iklim+ENSO,2016,SUBANG,Netral,-2.349,67.31164830466857
+Padi,utama,Panel FE,Iklim+ENSO,2016,PURWAKARTA,Netral,-4.389,67.13297461471389
+Padi,utama,Panel FE,Iklim+ENSO,2016,KARAWANG,Netral,-1.862,67.3218282269036
+Padi,utama,Panel FE,Iklim+ENSO,2016,BEKASI,Netral,1.146,68.39171913779498
+Padi,utama,Panel FE,Iklim+ENSO,2016,BANDUNG BARAT,Netral,5.25,65.88751585886854
+Padi,utama,Panel FE,Iklim+ENSO,2016,PANGANDARAN,Netral,2.573,72.37624087475984
+Padi,utama,Panel FE,Iklim+ENSO,2016,KOTA BOGOR,Netral,9.517,65.62183584429229
+Padi,utama,Panel FE,Iklim+ENSO,2016,KOTA SUKABUMI,Netral,-0.797,62.164391489108745
+Padi,utama,Panel FE,Iklim+ENSO,2016,KOTA BANDUNG,Netral,-11.759,68.59857137995411
+Padi,utama,Panel FE,Iklim+ENSO,2016,KOTA CIREBON,Netral,22.854,66.66378296653444
+Padi,utama,Panel FE,Iklim+ENSO,2016,KOTA BEKASI,Netral,-2.003,67.55962141567717
+Padi,utama,Panel FE,Iklim+ENSO,2016,KOTA DEPOK,Netral,2.045,65.55793678072537
+Padi,utama,Panel FE,Iklim+ENSO,2016,KOTA CIMAHI,Netral,-11.317,67.4294499265151
+Padi,utama,Panel FE,Iklim+ENSO,2016,KOTA TASIKMALAYA,Netral,5.026,71.68369680057894
+Padi,utama,Panel FE,Iklim+ENSO,2016,KOTA BANJAR,Netral,2.191,73.20216771094236
+Padi,utama,Bayes FE,ENSO saja,2016,BOGOR,Netral,2.886,19.28614423507289
+Padi,utama,Bayes FE,ENSO saja,2016,SUKABUMI,Netral,0.44,19.175477568406222
+Padi,utama,Bayes FE,ENSO saja,2016,CIANJUR,Netral,-2.409,19.213810901739556
+Padi,utama,Bayes FE,ENSO saja,2016,BANDUNG,Netral,-3.951,19.42597756840622
+Padi,utama,Bayes FE,ENSO saja,2016,GARUT,Netral,1.478,19.36764423507289
+Padi,utama,Bayes FE,ENSO saja,2016,TASIKMALAYA,Netral,-7.664,19.137810901739556
+Padi,utama,Bayes FE,ENSO saja,2016,CIAMIS,Netral,4.354,19.156977568406223
+Padi,utama,Bayes FE,ENSO saja,2016,KUNINGAN,Netral,-4.97,19.095310901739555
+Padi,utama,Bayes FE,ENSO saja,2016,CIREBON,Netral,4.613,19.326310901739557
+Padi,utama,Bayes FE,ENSO saja,2016,MAJALENGKA,Netral,-0.04,19.314144235072888
+Padi,utama,Bayes FE,ENSO saja,2016,SUMEDANG,Netral,2.094,19.17747756840622
+Padi,utama,Bayes FE,ENSO saja,2016,INDRAMAYU,Netral,6.663,19.68647756840622
+Padi,utama,Bayes FE,ENSO saja,2016,SUBANG,Netral,-2.349,19.454477568406222
+Padi,utama,Bayes FE,ENSO saja,2016,PURWAKARTA,Netral,-4.389,19.26114423507289
+Padi,utama,Bayes FE,ENSO saja,2016,KARAWANG,Netral,-1.862,19.40414423507289
+Padi,utama,Bayes FE,ENSO saja,2016,BEKASI,Netral,1.146,19.758477568406224
+Padi,utama,Bayes FE,ENSO saja,2016,BANDUNG BARAT,Netral,5.25,19.194477568406224
+Padi,utama,Bayes FE,ENSO saja,2016,PANGANDARAN,Netral,2.573,19.489310901739557
+Padi,utama,Bayes FE,ENSO saja,2016,KOTA BOGOR,Netral,9.517,19.462810901739555
+Padi,utama,Bayes FE,ENSO saja,2016,KOTA SUKABUMI,Netral,-0.797,19.481310901739555
+Padi,utama,Bayes FE,ENSO saja,2016,KOTA BANDUNG,Netral,-11.759,19.349977568406224
+Padi,utama,Bayes FE,ENSO saja,2016,KOTA CIREBON,Netral,22.854,19.676977568406222
+Padi,utama,Bayes FE,ENSO saja,2016,KOTA BEKASI,Netral,-2.003,19.47864423507289
+Padi,utama,Bayes FE,ENSO saja,2016,KOTA DEPOK,Netral,2.045,19.177977568406224
+Padi,utama,Bayes FE,ENSO saja,2016,KOTA CIMAHI,Netral,-11.317,19.475644235072888
+Padi,utama,Bayes FE,ENSO saja,2016,KOTA TASIKMALAYA,Netral,5.026,19.41114423507289
+Padi,utama,Bayes FE,ENSO saja,2016,KOTA BANJAR,Netral,2.191,19.198477568406222
+Padi,utama,Bayes FE,Iklim lokal,2016,BOGOR,Netral,2.886,-7.812239117744355
+Padi,utama,Bayes FE,Iklim lokal,2016,SUKABUMI,Netral,0.44,-12.484633169955305
+Padi,utama,Bayes FE,Iklim lokal,2016,CIANJUR,Netral,-2.409,-12.36599712277129
+Padi,utama,Bayes FE,Iklim lokal,2016,BANDUNG,Netral,-3.951,-6.693953846632118
+Padi,utama,Bayes FE,Iklim lokal,2016,GARUT,Netral,1.478,-7.487174662028808
+Padi,utama,Bayes FE,Iklim lokal,2016,TASIKMALAYA,Netral,-7.664,-3.9436748779135704
+Padi,utama,Bayes FE,Iklim lokal,2016,CIAMIS,Netral,4.354,0.5878374450407318
+Padi,utama,Bayes FE,Iklim lokal,2016,KUNINGAN,Netral,-4.97,-0.35649421901274125
+Padi,utama,Bayes FE,Iklim lokal,2016,CIREBON,Netral,4.613,-0.9879081681765622
+Padi,utama,Bayes FE,Iklim lokal,2016,MAJALENGKA,Netral,-0.04,-2.5622457064946076
+Padi,utama,Bayes FE,Iklim lokal,2016,SUMEDANG,Netral,2.094,-3.2068440567265704
+Padi,utama,Bayes FE,Iklim lokal,2016,INDRAMAYU,Netral,6.663,0.4287559989053099
+Padi,utama,Bayes FE,Iklim lokal,2016,SUBANG,Netral,-2.349,-4.958522323517865
+Padi,utama,Bayes FE,Iklim lokal,2016,PURWAKARTA,Netral,-4.389,-8.21173444439606
+Padi,utama,Bayes FE,Iklim lokal,2016,KARAWANG,Netral,-1.862,-5.566162172011788
+Padi,utama,Bayes FE,Iklim lokal,2016,BEKASI,Netral,1.146,-5.592033382488506
+Padi,utama,Bayes FE,Iklim lokal,2016,BANDUNG BARAT,Netral,5.25,-9.60117862587637
+Padi,utama,Bayes FE,Iklim lokal,2016,PANGANDARAN,Netral,2.573,2.1904526241077797
+Padi,utama,Bayes FE,Iklim lokal,2016,KOTA BOGOR,Netral,9.517,-8.199507239033606
+Padi,utama,Bayes FE,Iklim lokal,2016,KOTA SUKABUMI,Netral,-0.797,-11.301057778138446
+Padi,utama,Bayes FE,Iklim lokal,2016,KOTA BANDUNG,Netral,-11.759,-5.331358993813954
+Padi,utama,Bayes FE,Iklim lokal,2016,KOTA CIREBON,Netral,22.854,-1.7461904267145392
+Padi,utama,Bayes FE,Iklim lokal,2016,KOTA BEKASI,Netral,-2.003,-7.003521897572017
+Padi,utama,Bayes FE,Iklim lokal,2016,KOTA DEPOK,Netral,2.045,-7.098204378252956
+Padi,utama,Bayes FE,Iklim lokal,2016,KOTA CIMAHI,Netral,-11.317,-7.676961736191742
+Padi,utama,Bayes FE,Iklim lokal,2016,KOTA TASIKMALAYA,Netral,5.026,-1.206667200038094
+Padi,utama,Bayes FE,Iklim lokal,2016,KOTA BANJAR,Netral,2.191,1.9171349282894825
+Padi,utama,Bayes FE,Iklim+ENSO,2016,BOGOR,Netral,2.886,59.0975884470904
+Padi,utama,Bayes FE,Iklim+ENSO,2016,SUKABUMI,Netral,0.44,54.26762600893902
+Padi,utama,Bayes FE,Iklim+ENSO,2016,CIANJUR,Netral,-2.409,55.24968390478114
+Padi,utama,Bayes FE,Iklim+ENSO,2016,BANDUNG,Netral,-3.951,61.02002690298917
+Padi,utama,Bayes FE,Iklim+ENSO,2016,GARUT,Netral,1.478,59.045992267761434
+Padi,utama,Bayes FE,Iklim+ENSO,2016,TASIKMALAYA,Netral,-7.664,61.67730650747376
+Padi,utama,Bayes FE,Iklim+ENSO,2016,CIAMIS,Netral,4.354,65.00829882314606
+Padi,utama,Bayes FE,Iklim+ENSO,2016,KUNINGAN,Netral,-4.97,62.81592086145663
+Padi,utama,Bayes FE,Iklim+ENSO,2016,CIREBON,Netral,4.613,60.32607395059213
+Padi,utama,Bayes FE,Iklim+ENSO,2016,MAJALENGKA,Netral,-0.04,61.53009459595136
+Padi,utama,Bayes FE,Iklim+ENSO,2016,SUMEDANG,Netral,2.094,61.87311643375467
+Padi,utama,Bayes FE,Iklim+ENSO,2016,INDRAMAYU,Netral,6.663,62.79760035308799
+Padi,utama,Bayes FE,Iklim+ENSO,2016,SUBANG,Netral,-2.349,60.31032105752651
+Padi,utama,Bayes FE,Iklim+ENSO,2016,PURWAKARTA,Netral,-4.389,59.86633736547493
+Padi,utama,Bayes FE,Iklim+ENSO,2016,KARAWANG,Netral,-1.862,60.26141391470623
+Padi,utama,Bayes FE,Iklim+ENSO,2016,BEKASI,Netral,1.146,61.22956422496046
+Padi,utama,Bayes FE,Iklim+ENSO,2016,BANDUNG BARAT,Netral,5.25,58.68225973901493
+Padi,utama,Bayes FE,Iklim+ENSO,2016,PANGANDARAN,Netral,2.573,65.52754344798669
+Padi,utama,Bayes FE,Iklim+ENSO,2016,KOTA BOGOR,Netral,9.517,58.59581994013156
+Padi,utama,Bayes FE,Iklim+ENSO,2016,KOTA SUKABUMI,Netral,-0.797,55.09388683525771
+Padi,utama,Bayes FE,Iklim+ENSO,2016,KOTA BANDUNG,Netral,-11.759,61.49421243708548
+Padi,utama,Bayes FE,Iklim+ENSO,2016,KOTA CIREBON,Netral,22.854,60.09277077506783
+Padi,utama,Bayes FE,Iklim+ENSO,2016,KOTA BEKASI,Netral,-2.003,60.35979813919004
+Padi,utama,Bayes FE,Iklim+ENSO,2016,KOTA DEPOK,Netral,2.045,58.57280609824815
+Padi,utama,Bayes FE,Iklim+ENSO,2016,KOTA CIMAHI,Netral,-11.317,60.26824684003423
+Padi,utama,Bayes FE,Iklim+ENSO,2016,KOTA TASIKMALAYA,Netral,5.026,64.43536371971105
+Padi,utama,Bayes FE,Iklim+ENSO,2016,KOTA BANJAR,Netral,2.191,66.12176796182185
+Padi,utama,Nol,-,2017,BOGOR,Netral,0.996,0.0
+Padi,utama,Nol,-,2017,SUKABUMI,Netral,1.389,0.0
+Padi,utama,Nol,-,2017,CIANJUR,Netral,-3.663,0.0
+Padi,utama,Nol,-,2017,BANDUNG,Netral,-1.786,0.0
+Padi,utama,Nol,-,2017,GARUT,Netral,7.322,0.0
+Padi,utama,Nol,-,2017,TASIKMALAYA,Netral,5.005,0.0
+Padi,utama,Nol,-,2017,CIAMIS,Netral,-2.774,0.0
+Padi,utama,Nol,-,2017,KUNINGAN,Netral,1.511,0.0
+Padi,utama,Nol,-,2017,CIREBON,Netral,-7.777,0.0
+Padi,utama,Nol,-,2017,MAJALENGKA,Netral,1.759,0.0
+Padi,utama,Nol,-,2017,SUMEDANG,Netral,0.437,0.0
+Padi,utama,Nol,-,2017,INDRAMAYU,Netral,-17.982,0.0
+Padi,utama,Nol,-,2017,SUBANG,Netral,3.288,0.0
+Padi,utama,Nol,-,2017,PURWAKARTA,Netral,-5.722,0.0
+Padi,utama,Nol,-,2017,KARAWANG,Netral,-8.515,0.0
+Padi,utama,Nol,-,2017,BEKASI,Netral,-12.606,0.0
+Padi,utama,Nol,-,2017,BANDUNG BARAT,Netral,2.267,0.0
+Padi,utama,Nol,-,2017,PANGANDARAN,Netral,-4.582,0.0
+Padi,utama,Nol,-,2017,KOTA BOGOR,Netral,-0.912,0.0
+Padi,utama,Nol,-,2017,KOTA SUKABUMI,Netral,-10.145,0.0
+Padi,utama,Nol,-,2017,KOTA BANDUNG,Netral,-5.643,0.0
+Padi,utama,Nol,-,2017,KOTA CIREBON,Netral,-26.365,0.0
+Padi,utama,Nol,-,2017,KOTA BEKASI,Netral,-1.99,0.0
+Padi,utama,Nol,-,2017,KOTA DEPOK,Netral,-6.187,0.0
+Padi,utama,Nol,-,2017,KOTA CIMAHI,Netral,-0.824,0.0
+Padi,utama,Nol,-,2017,KOTA TASIKMALAYA,Netral,0.053,0.0
+Padi,utama,Nol,-,2017,KOTA BANJAR,Netral,-1.067,0.0
+Padi,utama,Rata-rata global,-,2017,BOGOR,Netral,0.996,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,SUKABUMI,Netral,1.389,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,CIANJUR,Netral,-3.663,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,BANDUNG,Netral,-1.786,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,GARUT,Netral,7.322,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,TASIKMALAYA,Netral,5.005,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,CIAMIS,Netral,-2.774,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,KUNINGAN,Netral,1.511,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,CIREBON,Netral,-7.777,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,MAJALENGKA,Netral,1.759,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,SUMEDANG,Netral,0.437,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,INDRAMAYU,Netral,-17.982,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,SUBANG,Netral,3.288,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,PURWAKARTA,Netral,-5.722,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,KARAWANG,Netral,-8.515,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,BEKASI,Netral,-12.606,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,BANDUNG BARAT,Netral,2.267,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,PANGANDARAN,Netral,-4.582,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,KOTA BOGOR,Netral,-0.912,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,KOTA SUKABUMI,Netral,-10.145,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,KOTA BANDUNG,Netral,-5.643,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,KOTA CIREBON,Netral,-26.365,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,KOTA BEKASI,Netral,-1.99,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,KOTA DEPOK,Netral,-6.187,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,KOTA CIMAHI,Netral,-0.824,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,KOTA TASIKMALAYA,Netral,0.053,0.3614135802469136
+Padi,utama,Rata-rata global,-,2017,KOTA BANJAR,Netral,-1.067,0.3614135802469136
+Padi,utama,Rata-rata per wilayah,-,2017,BOGOR,Netral,0.996,0.32050000000000006
+Padi,utama,Rata-rata per wilayah,-,2017,SUKABUMI,Netral,1.389,0.2051666666666668
+Padi,utama,Rata-rata per wilayah,-,2017,CIANJUR,Netral,-3.663,0.23800000000000002
+Padi,utama,Rata-rata per wilayah,-,2017,BANDUNG,Netral,-1.786,0.46566666666666695
+Padi,utama,Rata-rata per wilayah,-,2017,GARUT,Netral,7.322,0.36766666666666664
+Padi,utama,Rata-rata per wilayah,-,2017,TASIKMALAYA,Netral,5.005,0.19450000000000026
+Padi,utama,Rata-rata per wilayah,-,2017,CIAMIS,Netral,-2.774,0.19233333333333333
+Padi,utama,Rata-rata per wilayah,-,2017,KUNINGAN,Netral,1.511,0.14183333333333317
+Padi,utama,Rata-rata per wilayah,-,2017,CIREBON,Netral,-7.777,0.3201666666666663
+Padi,utama,Rata-rata per wilayah,-,2017,MAJALENGKA,Netral,1.759,0.34300000000000036
+Padi,utama,Rata-rata per wilayah,-,2017,SUMEDANG,Netral,0.437,0.2100000000000001
+Padi,utama,Rata-rata per wilayah,-,2017,INDRAMAYU,Netral,-17.982,0.46700000000000025
+Padi,utama,Rata-rata per wilayah,-,2017,SUBANG,Netral,3.288,0.4846666666666663
+Padi,utama,Rata-rata per wilayah,-,2017,PURWAKARTA,Netral,-5.722,0.2806666666666666
+Padi,utama,Rata-rata per wilayah,-,2017,KARAWANG,Netral,-8.515,0.38000000000000034
+Padi,utama,Rata-rata per wilayah,-,2017,BEKASI,Netral,-12.606,0.656333333333333
+Padi,utama,Rata-rata per wilayah,-,2017,BANDUNG BARAT,Netral,2.267,0.23750000000000007
+Padi,utama,Rata-rata per wilayah,-,2017,PANGANDARAN,Netral,-4.582,0.5039999999999999
+Padi,utama,Rata-rata per wilayah,-,2017,KOTA BOGOR,Netral,-0.912,0.5401666666666664
+Padi,utama,Rata-rata per wilayah,-,2017,KOTA SUKABUMI,Netral,-10.145,0.430333333333333
+Padi,utama,Rata-rata per wilayah,-,2017,KOTA BANDUNG,Netral,-5.643,0.4566666666666666
+Padi,utama,Rata-rata per wilayah,-,2017,KOTA CIREBON,Netral,-26.365,0.3439999999999999
+Padi,utama,Rata-rata per wilayah,-,2017,KOTA BEKASI,Netral,-1.99,0.5086666666666669
+Padi,utama,Rata-rata per wilayah,-,2017,KOTA DEPOK,Netral,-6.187,0.18116666666666661
+Padi,utama,Rata-rata per wilayah,-,2017,KOTA CIMAHI,Netral,-0.824,0.6029999999999999
+Padi,utama,Rata-rata per wilayah,-,2017,KOTA TASIKMALAYA,Netral,0.053,0.45500000000000007
+Padi,utama,Rata-rata per wilayah,-,2017,KOTA BANJAR,Netral,-1.067,0.2301666666666667
+Padi,utama,Median per wilayah,-,2017,BOGOR,Netral,0.996,1.825
+Padi,utama,Median per wilayah,-,2017,SUKABUMI,Netral,1.389,1.151
+Padi,utama,Median per wilayah,-,2017,CIANJUR,Netral,-3.663,-1.0585
+Padi,utama,Median per wilayah,-,2017,BANDUNG,Netral,-1.786,-1.7814999999999999
+Padi,utama,Median per wilayah,-,2017,GARUT,Netral,7.322,1.2545
+Padi,utama,Median per wilayah,-,2017,TASIKMALAYA,Netral,5.005,-1.1555
+Padi,utama,Median per wilayah,-,2017,CIAMIS,Netral,-2.774,-0.351
+Padi,utama,Median per wilayah,-,2017,KUNINGAN,Netral,1.511,-0.7050000000000001
+Padi,utama,Median per wilayah,-,2017,CIREBON,Netral,-7.777,-1.6535
+Padi,utama,Median per wilayah,-,2017,MAJALENGKA,Netral,1.759,-3.0845000000000002
+Padi,utama,Median per wilayah,-,2017,SUMEDANG,Netral,0.437,-1.0535
+Padi,utama,Median per wilayah,-,2017,INDRAMAYU,Netral,-17.982,1.069
+Padi,utama,Median per wilayah,-,2017,SUBANG,Netral,3.288,-1.335
+Padi,utama,Median per wilayah,-,2017,PURWAKARTA,Netral,-5.722,-2.266
+Padi,utama,Median per wilayah,-,2017,KARAWANG,Netral,-8.515,-2.2355
+Padi,utama,Median per wilayah,-,2017,BEKASI,Netral,-12.606,-1.9140000000000001
+Padi,utama,Median per wilayah,-,2017,BANDUNG BARAT,Netral,2.267,-1.6315000000000002
+Padi,utama,Median per wilayah,-,2017,PANGANDARAN,Netral,-4.582,-2.453
+Padi,utama,Median per wilayah,-,2017,KOTA BOGOR,Netral,-0.912,5.044
+Padi,utama,Median per wilayah,-,2017,KOTA SUKABUMI,Netral,-10.145,-2.5545
+Padi,utama,Median per wilayah,-,2017,KOTA BANDUNG,Netral,-5.643,1.2510000000000001
+Padi,utama,Median per wilayah,-,2017,KOTA CIREBON,Netral,-26.365,-0.373
+Padi,utama,Median per wilayah,-,2017,KOTA BEKASI,Netral,-1.99,-3.3205
+Padi,utama,Median per wilayah,-,2017,KOTA DEPOK,Netral,-6.187,0.35
+Padi,utama,Median per wilayah,-,2017,KOTA CIMAHI,Netral,-0.824,-3.134
+Padi,utama,Median per wilayah,-,2017,KOTA TASIKMALAYA,Netral,0.053,2.9825
+Padi,utama,Median per wilayah,-,2017,KOTA BANJAR,Netral,-1.067,1.3835000000000002
+Padi,utama,Ridge,ENSO saja,2017,BOGOR,Netral,0.996,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,SUKABUMI,Netral,1.389,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,CIANJUR,Netral,-3.663,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,BANDUNG,Netral,-1.786,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,GARUT,Netral,7.322,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,TASIKMALAYA,Netral,5.005,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,CIAMIS,Netral,-2.774,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,KUNINGAN,Netral,1.511,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,CIREBON,Netral,-7.777,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,MAJALENGKA,Netral,1.759,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,SUMEDANG,Netral,0.437,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,INDRAMAYU,Netral,-17.982,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,SUBANG,Netral,3.288,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,PURWAKARTA,Netral,-5.722,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,KARAWANG,Netral,-8.515,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,BEKASI,Netral,-12.606,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,BANDUNG BARAT,Netral,2.267,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,PANGANDARAN,Netral,-4.582,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,KOTA BOGOR,Netral,-0.912,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,KOTA SUKABUMI,Netral,-10.145,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,KOTA BANDUNG,Netral,-5.643,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,KOTA CIREBON,Netral,-26.365,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,KOTA BEKASI,Netral,-1.99,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,KOTA DEPOK,Netral,-6.187,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,KOTA CIMAHI,Netral,-0.824,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,KOTA TASIKMALAYA,Netral,0.053,0.06742009930196002
+Padi,utama,Ridge,ENSO saja,2017,KOTA BANJAR,Netral,-1.067,0.06742009930196002
+Padi,utama,Ridge,Iklim lokal,2017,BOGOR,Netral,0.996,0.0032891357548467393
+Padi,utama,Ridge,Iklim lokal,2017,SUKABUMI,Netral,1.389,0.05733284297997576
+Padi,utama,Ridge,Iklim lokal,2017,CIANJUR,Netral,-3.663,0.08844898252131467
+Padi,utama,Ridge,Iklim lokal,2017,BANDUNG,Netral,-1.786,-0.036005635718476314
+Padi,utama,Ridge,Iklim lokal,2017,GARUT,Netral,7.322,-0.1509796503260487
+Padi,utama,Ridge,Iklim lokal,2017,TASIKMALAYA,Netral,5.005,-0.4607309155490212
+Padi,utama,Ridge,Iklim lokal,2017,CIAMIS,Netral,-2.774,-0.6206635264449532
+Padi,utama,Ridge,Iklim lokal,2017,KUNINGAN,Netral,1.511,-0.08837678156484546
+Padi,utama,Ridge,Iklim lokal,2017,CIREBON,Netral,-7.777,0.007420554075252717
+Padi,utama,Ridge,Iklim lokal,2017,MAJALENGKA,Netral,1.759,-0.007519055379403283
+Padi,utama,Ridge,Iklim lokal,2017,SUMEDANG,Netral,0.437,0.09142872141719727
+Padi,utama,Ridge,Iklim lokal,2017,INDRAMAYU,Netral,-17.982,0.06836463466500409
+Padi,utama,Ridge,Iklim lokal,2017,SUBANG,Netral,3.288,0.13038523542975888
+Padi,utama,Ridge,Iklim lokal,2017,PURWAKARTA,Netral,-5.722,0.20101437957865353
+Padi,utama,Ridge,Iklim lokal,2017,KARAWANG,Netral,-8.515,-0.01634013341606494
+Padi,utama,Ridge,Iklim lokal,2017,BEKASI,Netral,-12.606,-0.02265741417971895
+Padi,utama,Ridge,Iklim lokal,2017,BANDUNG BARAT,Netral,2.267,0.11534411165278186
+Padi,utama,Ridge,Iklim lokal,2017,PANGANDARAN,Netral,-4.582,-0.8728838983508094
+Padi,utama,Ridge,Iklim lokal,2017,KOTA BOGOR,Netral,-0.912,-0.03362356665403193
+Padi,utama,Ridge,Iklim lokal,2017,KOTA SUKABUMI,Netral,-10.145,0.27913586917464334
+Padi,utama,Ridge,Iklim lokal,2017,KOTA BANDUNG,Netral,-5.643,-0.04580780128802636
+Padi,utama,Ridge,Iklim lokal,2017,KOTA CIREBON,Netral,-26.365,0.08218768042811236
+Padi,utama,Ridge,Iklim lokal,2017,KOTA BEKASI,Netral,-1.99,-0.01620615894907579
+Padi,utama,Ridge,Iklim lokal,2017,KOTA DEPOK,Netral,-6.187,-0.08075064085852729
+Padi,utama,Ridge,Iklim lokal,2017,KOTA CIMAHI,Netral,-0.824,0.11571868043605324
+Padi,utama,Ridge,Iklim lokal,2017,KOTA TASIKMALAYA,Netral,0.053,-0.523495695208996
+Padi,utama,Ridge,Iklim lokal,2017,KOTA BANJAR,Netral,-1.067,-0.7525093868628492
+Padi,utama,Ridge,Iklim+ENSO,2017,BOGOR,Netral,0.996,-0.27407601675776094
+Padi,utama,Ridge,Iklim+ENSO,2017,SUKABUMI,Netral,1.389,-0.2170710094443148
+Padi,utama,Ridge,Iklim+ENSO,2017,CIANJUR,Netral,-3.663,-0.1877073869739836
+Padi,utama,Ridge,Iklim+ENSO,2017,BANDUNG,Netral,-1.786,-0.31239924326407964
+Padi,utama,Ridge,Iklim+ENSO,2017,GARUT,Netral,7.322,-0.4251627396349764
+Padi,utama,Ridge,Iklim+ENSO,2017,TASIKMALAYA,Netral,5.005,-0.7356677615017191
+Padi,utama,Ridge,Iklim+ENSO,2017,CIAMIS,Netral,-2.774,-0.8951354899519968
+Padi,utama,Ridge,Iklim+ENSO,2017,KUNINGAN,Netral,1.511,-0.3657303446868614
+Padi,utama,Ridge,Iklim+ENSO,2017,CIREBON,Netral,-7.777,-0.27092524571983434
+Padi,utama,Ridge,Iklim+ENSO,2017,MAJALENGKA,Netral,1.759,-0.2872257980958295
+Padi,utama,Ridge,Iklim+ENSO,2017,SUMEDANG,Netral,0.437,-0.18759678834608895
+Padi,utama,Ridge,Iklim+ENSO,2017,INDRAMAYU,Netral,-17.982,-0.21311245362916897
+Padi,utama,Ridge,Iklim+ENSO,2017,SUBANG,Netral,3.288,-0.15437174925251684
+Padi,utama,Ridge,Iklim+ENSO,2017,PURWAKARTA,Netral,-5.722,-0.0828274751187344
+Padi,utama,Ridge,Iklim+ENSO,2017,KARAWANG,Netral,-8.515,-0.29955341946719405
+Padi,utama,Ridge,Iklim+ENSO,2017,BEKASI,Netral,-12.606,-0.30427301663243767
+Padi,utama,Ridge,Iklim+ENSO,2017,BANDUNG BARAT,Netral,2.267,-0.16319542521921582
+Padi,utama,Ridge,Iklim+ENSO,2017,PANGANDARAN,Netral,-4.582,-1.1511241845434879
+Padi,utama,Ridge,Iklim+ENSO,2017,KOTA BOGOR,Netral,-0.912,-0.30961112833797544
+Padi,utama,Ridge,Iklim+ENSO,2017,KOTA SUKABUMI,Netral,-10.145,-0.00015015181451744075
+Padi,utama,Ridge,Iklim+ENSO,2017,KOTA BANDUNG,Netral,-5.643,-0.3247622528144345
+Padi,utama,Ridge,Iklim+ENSO,2017,KOTA CIREBON,Netral,-26.365,-0.1969763934296639
+Padi,utama,Ridge,Iklim+ENSO,2017,KOTA BEKASI,Netral,-1.99,-0.2971840264505783
+Padi,utama,Ridge,Iklim+ENSO,2017,KOTA DEPOK,Netral,-6.187,-0.35769751830491325
+Padi,utama,Ridge,Iklim+ENSO,2017,KOTA CIMAHI,Netral,-0.824,-0.16114776570560674
+Padi,utama,Ridge,Iklim+ENSO,2017,KOTA TASIKMALAYA,Netral,0.053,-0.7979445172278832
+Padi,utama,Ridge,Iklim+ENSO,2017,KOTA BANJAR,Netral,-1.067,-1.0274992260711275
+Padi,utama,Panel FE,ENSO saja,2017,BOGOR,Netral,0.996,-2.53839839081691
+Padi,utama,Panel FE,ENSO saja,2017,SUKABUMI,Netral,1.389,-2.653731724150243
+Padi,utama,Panel FE,ENSO saja,2017,CIANJUR,Netral,-3.663,-2.62089839081691
+Padi,utama,Panel FE,ENSO saja,2017,BANDUNG,Netral,-1.786,-2.393231724150243
+Padi,utama,Panel FE,ENSO saja,2017,GARUT,Netral,7.322,-2.4912317241502433
+Padi,utama,Panel FE,ENSO saja,2017,TASIKMALAYA,Netral,5.005,-2.6643983908169098
+Padi,utama,Panel FE,ENSO saja,2017,CIAMIS,Netral,-2.774,-2.6665650574835764
+Padi,utama,Panel FE,ENSO saja,2017,KUNINGAN,Netral,1.511,-2.717065057483577
+Padi,utama,Panel FE,ENSO saja,2017,CIREBON,Netral,-7.777,-2.5387317241502436
+Padi,utama,Panel FE,ENSO saja,2017,MAJALENGKA,Netral,1.759,-2.5158983908169095
+Padi,utama,Panel FE,ENSO saja,2017,SUMEDANG,Netral,0.437,-2.64889839081691
+Padi,utama,Panel FE,ENSO saja,2017,INDRAMAYU,Netral,-17.982,-2.39189839081691
+Padi,utama,Panel FE,ENSO saja,2017,SUBANG,Netral,3.288,-2.3742317241502437
+Padi,utama,Panel FE,ENSO saja,2017,PURWAKARTA,Netral,-5.722,-2.5782317241502435
+Padi,utama,Panel FE,ENSO saja,2017,KARAWANG,Netral,-8.515,-2.4788983908169095
+Padi,utama,Panel FE,ENSO saja,2017,BEKASI,Netral,-12.606,-2.202565057483577
+Padi,utama,Panel FE,ENSO saja,2017,BANDUNG BARAT,Netral,2.267,-2.6213983908169096
+Padi,utama,Panel FE,ENSO saja,2017,PANGANDARAN,Netral,-4.582,-2.35489839081691
+Padi,utama,Panel FE,ENSO saja,2017,KOTA BOGOR,Netral,-0.912,-2.3187317241502434
+Padi,utama,Panel FE,ENSO saja,2017,KOTA SUKABUMI,Netral,-10.145,-2.428565057483577
+Padi,utama,Panel FE,ENSO saja,2017,KOTA BANDUNG,Netral,-5.643,-2.4022317241502433
+Padi,utama,Panel FE,ENSO saja,2017,KOTA CIREBON,Netral,-26.365,-2.51489839081691
+Padi,utama,Panel FE,ENSO saja,2017,KOTA BEKASI,Netral,-1.99,-2.350231724150243
+Padi,utama,Panel FE,ENSO saja,2017,KOTA DEPOK,Netral,-6.187,-2.6777317241502434
+Padi,utama,Panel FE,ENSO saja,2017,KOTA CIMAHI,Netral,-0.824,-2.25589839081691
+Padi,utama,Panel FE,ENSO saja,2017,KOTA TASIKMALAYA,Netral,0.053,-2.40389839081691
+Padi,utama,Panel FE,ENSO saja,2017,KOTA BANJAR,Netral,-1.067,-2.628731724150243
+Padi,utama,Panel FE,Iklim lokal,2017,BOGOR,Netral,0.996,-9.779697164107489
+Padi,utama,Panel FE,Iklim lokal,2017,SUKABUMI,Netral,1.389,-5.801702718038051
+Padi,utama,Panel FE,Iklim lokal,2017,CIANJUR,Netral,-3.663,-4.690255848705465
+Padi,utama,Panel FE,Iklim lokal,2017,BANDUNG,Netral,-1.786,-4.794132715031103
+Padi,utama,Panel FE,Iklim lokal,2017,GARUT,Netral,7.322,-4.176739014852462
+Padi,utama,Panel FE,Iklim lokal,2017,TASIKMALAYA,Netral,5.005,-8.640569294023182
+Padi,utama,Panel FE,Iklim lokal,2017,CIAMIS,Netral,-2.774,-13.543745926484597
+Padi,utama,Panel FE,Iklim lokal,2017,KUNINGAN,Netral,1.511,-11.811270996356786
+Padi,utama,Panel FE,Iklim lokal,2017,CIREBON,Netral,-7.777,-12.431013811799948
+Padi,utama,Panel FE,Iklim lokal,2017,MAJALENGKA,Netral,1.759,-8.948005973952524
+Padi,utama,Panel FE,Iklim lokal,2017,SUMEDANG,Netral,0.437,-5.781934016410575
+Padi,utama,Panel FE,Iklim lokal,2017,INDRAMAYU,Netral,-17.982,-7.35703682965282
+Padi,utama,Panel FE,Iklim lokal,2017,SUBANG,Netral,3.288,-5.0837573727376855
+Padi,utama,Panel FE,Iklim lokal,2017,PURWAKARTA,Netral,-5.722,-4.858804914071263
+Padi,utama,Panel FE,Iklim lokal,2017,KARAWANG,Netral,-8.515,-9.4902370681864
+Padi,utama,Panel FE,Iklim lokal,2017,BEKASI,Netral,-12.606,-9.80075618890352
+Padi,utama,Panel FE,Iklim lokal,2017,BANDUNG BARAT,Netral,2.267,-4.895474789967644
+Padi,utama,Panel FE,Iklim lokal,2017,PANGANDARAN,Netral,-4.582,-15.211134955021873
+Padi,utama,Panel FE,Iklim lokal,2017,KOTA BOGOR,Netral,-0.912,-8.981132372550217
+Padi,utama,Panel FE,Iklim lokal,2017,KOTA SUKABUMI,Netral,-10.145,-4.6664819710626535
+Padi,utama,Panel FE,Iklim lokal,2017,KOTA BANDUNG,Netral,-5.643,-5.938684361148227
+Padi,utama,Panel FE,Iklim lokal,2017,KOTA CIREBON,Netral,-26.365,-11.194027523327659
+Padi,utama,Panel FE,Iklim lokal,2017,KOTA BEKASI,Netral,-1.99,-10.630810728270918
+Padi,utama,Panel FE,Iklim lokal,2017,KOTA DEPOK,Netral,-6.187,-12.012027942742172
+Padi,utama,Panel FE,Iklim lokal,2017,KOTA CIMAHI,Netral,-0.824,-4.976553857153698
+Padi,utama,Panel FE,Iklim lokal,2017,KOTA TASIKMALAYA,Netral,0.053,-8.955843553853526
+Padi,utama,Panel FE,Iklim lokal,2017,KOTA BANJAR,Netral,-1.067,-16.798501060835772
+Padi,utama,Panel FE,Iklim+ENSO,2017,BOGOR,Netral,0.996,-7.289595266556803
+Padi,utama,Panel FE,Iklim+ENSO,2017,SUKABUMI,Netral,1.389,-3.9234923878037886
+Padi,utama,Panel FE,Iklim+ENSO,2017,CIANJUR,Netral,-3.663,-2.907436884742513
+Padi,utama,Panel FE,Iklim+ENSO,2017,BANDUNG,Netral,-1.786,-2.4592063836000624
+Padi,utama,Panel FE,Iklim+ENSO,2017,GARUT,Netral,7.322,-1.533403464918961
+Padi,utama,Panel FE,Iklim+ENSO,2017,TASIKMALAYA,Netral,5.005,-7.286372398186487
+Padi,utama,Panel FE,Iklim+ENSO,2017,CIAMIS,Netral,-2.774,-11.768334348601815
+Padi,utama,Panel FE,Iklim+ENSO,2017,KUNINGAN,Netral,1.511,-7.226101762809732
+Padi,utama,Panel FE,Iklim+ENSO,2017,CIREBON,Netral,-7.777,-6.429502802792984
+Padi,utama,Panel FE,Iklim+ENSO,2017,MAJALENGKA,Netral,1.759,-4.442225819506457
+Padi,utama,Panel FE,Iklim+ENSO,2017,SUMEDANG,Netral,0.437,-2.025548666444414
+Padi,utama,Panel FE,Iklim+ENSO,2017,INDRAMAYU,Netral,-17.982,-3.309345179313382
+Padi,utama,Panel FE,Iklim+ENSO,2017,SUBANG,Netral,3.288,-2.6514162751560177
+Padi,utama,Panel FE,Iklim+ENSO,2017,PURWAKARTA,Netral,-5.722,-3.2324892334787902
+Padi,utama,Panel FE,Iklim+ENSO,2017,KARAWANG,Netral,-8.515,-6.67464459955842
+Padi,utama,Panel FE,Iklim+ENSO,2017,BEKASI,Netral,-12.606,-6.808263032040788
+Padi,utama,Panel FE,Iklim+ENSO,2017,BANDUNG BARAT,Netral,2.267,-3.2052413407853124
+Padi,utama,Panel FE,Iklim+ENSO,2017,PANGANDARAN,Netral,-4.582,-13.061976913063711
+Padi,utama,Panel FE,Iklim+ENSO,2017,KOTA BOGOR,Netral,-0.912,-6.787301462958236
+Padi,utama,Panel FE,Iklim+ENSO,2017,KOTA SUKABUMI,Netral,-10.145,-3.3033423858248647
+Padi,utama,Panel FE,Iklim+ENSO,2017,KOTA BANDUNG,Netral,-5.643,-3.056824552106993
+Padi,utama,Panel FE,Iklim+ENSO,2017,KOTA CIREBON,Netral,-26.365,-5.167834960927792
+Padi,utama,Panel FE,Iklim+ENSO,2017,KOTA BEKASI,Netral,-1.99,-7.3706214480843135
+Padi,utama,Panel FE,Iklim+ENSO,2017,KOTA DEPOK,Netral,-6.187,-8.652878258420861
+Padi,utama,Panel FE,Iklim+ENSO,2017,KOTA CIMAHI,Netral,-0.824,-2.685403898090038
+Padi,utama,Panel FE,Iklim+ENSO,2017,KOTA TASIKMALAYA,Netral,0.053,-8.278946241011328
+Padi,utama,Panel FE,Iklim+ENSO,2017,KOTA BANJAR,Netral,-1.067,-15.163187988926962
+Padi,utama,Bayes FE,ENSO saja,2017,BOGOR,Netral,0.996,-1.931348665822994
+Padi,utama,Bayes FE,ENSO saja,2017,SUKABUMI,Netral,1.389,-2.046681999156327
+Padi,utama,Bayes FE,ENSO saja,2017,CIANJUR,Netral,-3.663,-2.013848665822994
+Padi,utama,Bayes FE,ENSO saja,2017,BANDUNG,Netral,-1.786,-1.786181999156327
+Padi,utama,Bayes FE,ENSO saja,2017,GARUT,Netral,7.322,-1.8841819991563273
+Padi,utama,Bayes FE,ENSO saja,2017,TASIKMALAYA,Netral,5.005,-2.057348665822994
+Padi,utama,Bayes FE,ENSO saja,2017,CIAMIS,Netral,-2.774,-2.0595153324896605
+Padi,utama,Bayes FE,ENSO saja,2017,KUNINGAN,Netral,1.511,-2.110015332489661
+Padi,utama,Bayes FE,ENSO saja,2017,CIREBON,Netral,-7.777,-1.9316819991563277
+Padi,utama,Bayes FE,ENSO saja,2017,MAJALENGKA,Netral,1.759,-1.9088486658229935
+Padi,utama,Bayes FE,ENSO saja,2017,SUMEDANG,Netral,0.437,-2.041848665822994
+Padi,utama,Bayes FE,ENSO saja,2017,INDRAMAYU,Netral,-17.982,-1.7848486658229936
+Padi,utama,Bayes FE,ENSO saja,2017,SUBANG,Netral,3.288,-1.7671819991563276
+Padi,utama,Bayes FE,ENSO saja,2017,PURWAKARTA,Netral,-5.722,-1.9711819991563273
+Padi,utama,Bayes FE,ENSO saja,2017,KARAWANG,Netral,-8.515,-1.8718486658229936
+Padi,utama,Bayes FE,ENSO saja,2017,BEKASI,Netral,-12.606,-1.595515332489661
+Padi,utama,Bayes FE,ENSO saja,2017,BANDUNG BARAT,Netral,2.267,-2.0143486658229937
+Padi,utama,Bayes FE,ENSO saja,2017,PANGANDARAN,Netral,-4.582,-1.747848665822994
+Padi,utama,Bayes FE,ENSO saja,2017,KOTA BOGOR,Netral,-0.912,-1.7116819991563275
+Padi,utama,Bayes FE,ENSO saja,2017,KOTA SUKABUMI,Netral,-10.145,-1.821515332489661
+Padi,utama,Bayes FE,ENSO saja,2017,KOTA BANDUNG,Netral,-5.643,-1.7951819991563274
+Padi,utama,Bayes FE,ENSO saja,2017,KOTA CIREBON,Netral,-26.365,-1.907848665822994
+Padi,utama,Bayes FE,ENSO saja,2017,KOTA BEKASI,Netral,-1.99,-1.7431819991563269
+Padi,utama,Bayes FE,ENSO saja,2017,KOTA DEPOK,Netral,-6.187,-2.0706819991563274
+Padi,utama,Bayes FE,ENSO saja,2017,KOTA CIMAHI,Netral,-0.824,-1.6488486658229942
+Padi,utama,Bayes FE,ENSO saja,2017,KOTA TASIKMALAYA,Netral,0.053,-1.7968486658229939
+Padi,utama,Bayes FE,ENSO saja,2017,KOTA BANJAR,Netral,-1.067,-2.021681999156327
+Padi,utama,Bayes FE,Iklim lokal,2017,BOGOR,Netral,0.996,-9.698210016723054
+Padi,utama,Bayes FE,Iklim lokal,2017,SUKABUMI,Netral,1.389,-5.967647851416546
+Padi,utama,Bayes FE,Iklim lokal,2017,CIANJUR,Netral,-3.663,-4.912961520716972
+Padi,utama,Bayes FE,Iklim lokal,2017,BANDUNG,Netral,-1.786,-4.497346070422398
+Padi,utama,Bayes FE,Iklim lokal,2017,GARUT,Netral,7.322,-3.745807875426223
+Padi,utama,Bayes FE,Iklim lokal,2017,TASIKMALAYA,Netral,5.005,-7.72590061770229
+Padi,utama,Bayes FE,Iklim lokal,2017,CIAMIS,Netral,-2.774,-12.235863970284845
+Padi,utama,Bayes FE,Iklim lokal,2017,KUNINGAN,Netral,1.511,-11.073824489668981
+Padi,utama,Bayes FE,Iklim lokal,2017,CIREBON,Netral,-7.777,-11.637961168617293
+Padi,utama,Bayes FE,Iklim lokal,2017,MAJALENGKA,Netral,1.759,-8.465507589955504
+Padi,utama,Bayes FE,Iklim lokal,2017,SUMEDANG,Netral,0.437,-5.464959274794151
+Padi,utama,Bayes FE,Iklim lokal,2017,INDRAMAYU,Netral,-17.982,-7.120013929759748
+Padi,utama,Bayes FE,Iklim lokal,2017,SUBANG,Netral,3.288,-5.159527191055338
+Padi,utama,Bayes FE,Iklim lokal,2017,PURWAKARTA,Netral,-5.722,-4.947334246580942
+Padi,utama,Bayes FE,Iklim lokal,2017,KARAWANG,Netral,-8.515,-9.186422097320555
+Padi,utama,Bayes FE,Iklim lokal,2017,BEKASI,Netral,-12.606,-9.432319757212365
+Padi,utama,Bayes FE,Iklim lokal,2017,BANDUNG BARAT,Netral,2.267,-5.1938186670911906
+Padi,utama,Bayes FE,Iklim lokal,2017,PANGANDARAN,Netral,-4.582,-14.352702608298632
+Padi,utama,Bayes FE,Iklim lokal,2017,KOTA BOGOR,Netral,-0.912,-9.181009853502156
+Padi,utama,Bayes FE,Iklim lokal,2017,KOTA SUKABUMI,Netral,-10.145,-4.47677390251388
+Padi,utama,Bayes FE,Iklim lokal,2017,KOTA BANDUNG,Netral,-5.643,-5.8709523570560895
+Padi,utama,Bayes FE,Iklim lokal,2017,KOTA CIREBON,Netral,-26.365,-10.424918643101416
+Padi,utama,Bayes FE,Iklim lokal,2017,KOTA BEKASI,Netral,-1.99,-10.440794158006538
+Padi,utama,Bayes FE,Iklim lokal,2017,KOTA DEPOK,Netral,-6.187,-11.853469537163665
+Padi,utama,Bayes FE,Iklim lokal,2017,KOTA CIMAHI,Netral,-0.824,-5.351517494177129
+Padi,utama,Bayes FE,Iklim lokal,2017,KOTA TASIKMALAYA,Netral,0.053,-7.740671702000062
+Padi,utama,Bayes FE,Iklim lokal,2017,KOTA BANJAR,Netral,-1.067,-15.170761005340822
+Padi,utama,Bayes FE,Iklim+ENSO,2017,BOGOR,Netral,0.996,-7.701707220562208
+Padi,utama,Bayes FE,Iklim+ENSO,2017,SUKABUMI,Netral,1.389,-4.549859073627458
+Padi,utama,Bayes FE,Iklim+ENSO,2017,CIANJUR,Netral,-3.663,-3.591396160834026
+Padi,utama,Bayes FE,Iklim+ENSO,2017,BANDUNG,Netral,-1.786,-2.5403905276174696
+Padi,utama,Bayes FE,Iklim+ENSO,2017,GARUT,Netral,7.322,-1.4612832604448078
+Padi,utama,Bayes FE,Iklim+ENSO,2017,TASIKMALAYA,Netral,5.005,-6.458594835450311
+Padi,utama,Bayes FE,Iklim+ENSO,2017,CIAMIS,Netral,-2.774,-10.514883221030923
+Padi,utama,Bayes FE,Iklim+ENSO,2017,KUNINGAN,Netral,1.511,-7.053616317665948
+Padi,utama,Bayes FE,Iklim+ENSO,2017,CIREBON,Netral,-7.777,-6.378212266558029
+Padi,utama,Bayes FE,Iklim+ENSO,2017,MAJALENGKA,Netral,1.759,-4.578778335524034
+Padi,utama,Bayes FE,Iklim+ENSO,2017,SUMEDANG,Netral,0.437,-2.2652922705713134
+Padi,utama,Bayes FE,Iklim+ENSO,2017,INDRAMAYU,Netral,-17.982,-3.705310349655576
+Padi,utama,Bayes FE,Iklim+ENSO,2017,SUBANG,Netral,3.288,-3.251133859560069
+Padi,utama,Bayes FE,Iklim+ENSO,2017,PURWAKARTA,Netral,-5.722,-3.753922614685689
+Padi,utama,Bayes FE,Iklim+ENSO,2017,KARAWANG,Netral,-8.515,-6.859015781297998
+Padi,utama,Bayes FE,Iklim+ENSO,2017,BEKASI,Netral,-12.606,-6.931950998735733
+Padi,utama,Bayes FE,Iklim+ENSO,2017,BANDUNG BARAT,Netral,2.267,-3.9710233507738466
+Padi,utama,Bayes FE,Iklim+ENSO,2017,PANGANDARAN,Netral,-4.582,-12.444732693253178
+Padi,utama,Bayes FE,Iklim+ENSO,2017,KOTA BOGOR,Netral,-0.912,-7.499247845877566
+Padi,utama,Bayes FE,Iklim+ENSO,2017,KOTA SUKABUMI,Netral,-10.145,-3.4427385978669727
+Padi,utama,Bayes FE,Iklim+ENSO,2017,KOTA BANDUNG,Netral,-5.643,-3.508717465503994
+Padi,utama,Bayes FE,Iklim+ENSO,2017,KOTA CIREBON,Netral,-26.365,-5.147477156631741
+Padi,utama,Bayes FE,Iklim+ENSO,2017,KOTA BEKASI,Netral,-1.99,-7.754731620072057
+Padi,utama,Bayes FE,Iklim+ENSO,2017,KOTA DEPOK,Netral,-6.187,-9.08279136528311
+Padi,utama,Bayes FE,Iklim+ENSO,2017,KOTA CIMAHI,Netral,-0.824,-3.614564284576594
+Padi,utama,Bayes FE,Iklim+ENSO,2017,KOTA TASIKMALAYA,Netral,0.053,-6.984921283978142
+Padi,utama,Bayes FE,Iklim+ENSO,2017,KOTA BANJAR,Netral,-1.067,-13.508861482126607
+Padi,utama,Nol,-,2018,BOGOR,Netral,-8.815,0.0
+Padi,utama,Nol,-,2018,SUKABUMI,Netral,-10.297,0.0
+Padi,utama,Nol,-,2018,CIANJUR,Netral,-4.926,0.0
+Padi,utama,Nol,-,2018,BANDUNG,Netral,-6.134,0.0
+Padi,utama,Nol,-,2018,GARUT,Netral,-11.399,0.0
+Padi,utama,Nol,-,2018,TASIKMALAYA,Netral,-9.755,0.0
+Padi,utama,Nol,-,2018,CIAMIS,Netral,-4.232,0.0
+Padi,utama,Nol,-,2018,KUNINGAN,Netral,2.161,0.0
+Padi,utama,Nol,-,2018,CIREBON,Netral,-9.907,0.0
+Padi,utama,Nol,-,2018,MAJALENGKA,Netral,-3.662,0.0
+Padi,utama,Nol,-,2018,SUMEDANG,Netral,-8.821,0.0
+Padi,utama,Nol,-,2018,INDRAMAYU,Netral,-5.925,0.0
+Padi,utama,Nol,-,2018,SUBANG,Netral,-9.351,0.0
+Padi,utama,Nol,-,2018,PURWAKARTA,Netral,-2.708,0.0
+Padi,utama,Nol,-,2018,KARAWANG,Netral,-8.787,0.0
+Padi,utama,Nol,-,2018,BEKASI,Netral,-8.621,0.0
+Padi,utama,Nol,-,2018,BANDUNG BARAT,Netral,-9.521,0.0
+Padi,utama,Nol,-,2018,PANGANDARAN,Netral,-0.824,0.0
+Padi,utama,Nol,-,2018,KOTA BOGOR,Netral,-12.884,0.0
+Padi,utama,Nol,-,2018,KOTA SUKABUMI,Netral,-8.37,0.0
+Padi,utama,Nol,-,2018,KOTA BANDUNG,Netral,3.284,0.0
+Padi,utama,Nol,-,2018,KOTA CIREBON,Netral,0.215,0.0
+Padi,utama,Nol,-,2018,KOTA BEKASI,Netral,-7.727,0.0
+Padi,utama,Nol,-,2018,KOTA DEPOK,Netral,-10.9,0.0
+Padi,utama,Nol,-,2018,KOTA CIMAHI,Netral,-11.924,0.0
+Padi,utama,Nol,-,2018,KOTA TASIKMALAYA,Netral,-6.959,0.0
+Padi,utama,Nol,-,2018,KOTA BANJAR,Netral,-8.804,0.0
+Padi,utama,Rata-rata global,-,2018,BOGOR,Netral,-8.815,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,SUKABUMI,Netral,-10.297,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,CIANJUR,Netral,-4.926,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,BANDUNG,Netral,-6.134,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,GARUT,Netral,-11.399,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,TASIKMALAYA,Netral,-9.755,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,CIAMIS,Netral,-4.232,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,KUNINGAN,Netral,2.161,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,CIREBON,Netral,-9.907,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,MAJALENGKA,Netral,-3.662,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,SUMEDANG,Netral,-8.821,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,INDRAMAYU,Netral,-5.925,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,SUBANG,Netral,-9.351,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,PURWAKARTA,Netral,-2.708,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,KARAWANG,Netral,-8.787,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,BEKASI,Netral,-8.621,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,BANDUNG BARAT,Netral,-9.521,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,PANGANDARAN,Netral,-0.824,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,KOTA BOGOR,Netral,-12.884,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,KOTA SUKABUMI,Netral,-8.37,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,KOTA BANDUNG,Netral,3.284,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,KOTA CIREBON,Netral,0.215,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,KOTA BEKASI,Netral,-7.727,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,KOTA DEPOK,Netral,-10.9,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,KOTA CIMAHI,Netral,-11.924,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,KOTA TASIKMALAYA,Netral,-6.959,0.35996296296296304
+Padi,utama,Rata-rata global,-,2018,KOTA BANJAR,Netral,-8.804,0.35996296296296304
+Padi,utama,Rata-rata per wilayah,-,2018,BOGOR,Netral,-8.815,0.2583333333333333
+Padi,utama,Rata-rata per wilayah,-,2018,SUKABUMI,Netral,-10.297,0.12250000000000018
+Padi,utama,Rata-rata per wilayah,-,2018,CIANJUR,Netral,-4.926,0.22916666666666652
+Padi,utama,Rata-rata per wilayah,-,2018,BANDUNG,Netral,-6.134,0.4370000000000001
+Padi,utama,Rata-rata per wilayah,-,2018,GARUT,Netral,-11.399,0.2930000000000001
+Padi,utama,Rata-rata per wilayah,-,2018,TASIKMALAYA,Netral,-9.755,0.13449999999999998
+Padi,utama,Rata-rata per wilayah,-,2018,CIAMIS,Netral,-4.232,0.183833333333333
+Padi,utama,Rata-rata per wilayah,-,2018,KUNINGAN,Netral,2.161,0.14016666666666655
+Padi,utama,Rata-rata per wilayah,-,2018,CIREBON,Netral,-9.907,0.2878333333333332
+Padi,utama,Rata-rata per wilayah,-,2018,MAJALENGKA,Netral,-3.662,0.3328333333333336
+Padi,utama,Rata-rata per wilayah,-,2018,SUMEDANG,Netral,-8.821,0.14866666666666659
+Padi,utama,Rata-rata per wilayah,-,2018,INDRAMAYU,Netral,-5.925,0.7043333333333335
+Padi,utama,Rata-rata per wilayah,-,2018,SUBANG,Netral,-9.351,0.41716666666666663
+Padi,utama,Rata-rata per wilayah,-,2018,PURWAKARTA,Netral,-2.708,0.29983333333333345
+Padi,utama,Rata-rata per wilayah,-,2018,KARAWANG,Netral,-8.787,0.3741666666666669
+Padi,utama,Rata-rata per wilayah,-,2018,BEKASI,Netral,-8.621,0.722833333333333
+Padi,utama,Rata-rata per wilayah,-,2018,BANDUNG BARAT,Netral,-9.521,0.16833333333333322
+Padi,utama,Rata-rata per wilayah,-,2018,PANGANDARAN,Netral,-0.824,0.5210000000000002
+Padi,utama,Rata-rata per wilayah,-,2018,KOTA BOGOR,Netral,-12.884,0.40299999999999986
+Padi,utama,Rata-rata per wilayah,-,2018,KOTA SUKABUMI,Netral,-8.37,0.4541666666666668
+Padi,utama,Rata-rata per wilayah,-,2018,KOTA BANDUNG,Netral,3.284,0.47799999999999976
+Padi,utama,Rata-rata per wilayah,-,2018,KOTA CIREBON,Netral,0.215,0.9606666666666661
+Padi,utama,Rata-rata per wilayah,-,2018,KOTA BEKASI,Netral,-7.727,0.4628333333333335
+Padi,utama,Rata-rata per wilayah,-,2018,KOTA DEPOK,Netral,-10.9,0.11616666666666668
+Padi,utama,Rata-rata per wilayah,-,2018,KOTA CIMAHI,Netral,-11.924,0.484
+Padi,utama,Rata-rata per wilayah,-,2018,KOTA TASIKMALAYA,Netral,-6.959,0.41466666666666613
+Padi,utama,Rata-rata per wilayah,-,2018,KOTA BANJAR,Netral,-8.804,0.16999999999999993
+Padi,utama,Median per wilayah,-,2018,BOGOR,Netral,-8.815,0.030000000000000027
+Padi,utama,Median per wilayah,-,2018,SUKABUMI,Netral,-10.297,-0.04149999999999998
+Padi,utama,Median per wilayah,-,2018,CIANJUR,Netral,-4.926,-1.334
+Padi,utama,Median per wilayah,-,2018,BANDUNG,Netral,-6.134,-1.6045
+Padi,utama,Median per wilayah,-,2018,GARUT,Netral,-11.399,0.03249999999999997
+Padi,utama,Median per wilayah,-,2018,TASIKMALAYA,Netral,-9.755,0.05449999999999999
+Padi,utama,Median per wilayah,-,2018,CIAMIS,Netral,-4.232,-0.6100000000000001
+Padi,utama,Median per wilayah,-,2018,KUNINGAN,Netral,2.161,-0.9335
+Padi,utama,Median per wilayah,-,2018,CIREBON,Netral,-9.907,-2.1254999999999997
+Padi,utama,Median per wilayah,-,2018,MAJALENGKA,Netral,-3.662,-2.122
+Padi,utama,Median per wilayah,-,2018,SUMEDANG,Netral,-8.821,-1.279
+Padi,utama,Median per wilayah,-,2018,INDRAMAYU,Netral,-5.925,2.656
+Padi,utama,Median per wilayah,-,2018,SUBANG,Netral,-9.351,-2.7475
+Padi,utama,Median per wilayah,-,2018,PURWAKARTA,Netral,-2.708,-2.6985
+Padi,utama,Median per wilayah,-,2018,KARAWANG,Netral,-8.787,-2.5309999999999997
+Padi,utama,Median per wilayah,-,2018,BEKASI,Netral,-8.621,-1.744
+Padi,utama,Median per wilayah,-,2018,BANDUNG BARAT,Netral,-9.521,-0.4365
+Padi,utama,Median per wilayah,-,2018,PANGANDARAN,Netral,-0.824,-3.7455
+Padi,utama,Median per wilayah,-,2018,KOTA BOGOR,Netral,-12.884,2.967
+Padi,utama,Median per wilayah,-,2018,KOTA SUKABUMI,Netral,-8.37,-2.6185
+Padi,utama,Median per wilayah,-,2018,KOTA BANDUNG,Netral,3.284,-1.653
+Padi,utama,Median per wilayah,-,2018,KOTA CIREBON,Netral,0.215,2.9524999999999997
+Padi,utama,Median per wilayah,-,2018,KOTA BEKASI,Netral,-7.727,-3.4635
+Padi,utama,Median per wilayah,-,2018,KOTA DEPOK,Netral,-10.9,-0.226
+Padi,utama,Median per wilayah,-,2018,KOTA CIMAHI,Netral,-11.924,-0.5974999999999999
+Padi,utama,Median per wilayah,-,2018,KOTA TASIKMALAYA,Netral,-6.959,1.7189999999999999
+Padi,utama,Median per wilayah,-,2018,KOTA BANJAR,Netral,-8.804,0.043000000000000003
+Padi,utama,Ridge,ENSO saja,2018,BOGOR,Netral,-8.815,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,SUKABUMI,Netral,-10.297,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,CIANJUR,Netral,-4.926,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,BANDUNG,Netral,-6.134,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,GARUT,Netral,-11.399,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,TASIKMALAYA,Netral,-9.755,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,CIAMIS,Netral,-4.232,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,KUNINGAN,Netral,2.161,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,CIREBON,Netral,-9.907,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,MAJALENGKA,Netral,-3.662,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,SUMEDANG,Netral,-8.821,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,INDRAMAYU,Netral,-5.925,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,SUBANG,Netral,-9.351,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,PURWAKARTA,Netral,-2.708,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,KARAWANG,Netral,-8.787,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,BEKASI,Netral,-8.621,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,BANDUNG BARAT,Netral,-9.521,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,PANGANDARAN,Netral,-0.824,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,KOTA BOGOR,Netral,-12.884,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,KOTA SUKABUMI,Netral,-8.37,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,KOTA BANDUNG,Netral,3.284,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,KOTA CIREBON,Netral,0.215,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,KOTA BEKASI,Netral,-7.727,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,KOTA DEPOK,Netral,-10.9,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,KOTA CIMAHI,Netral,-11.924,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,KOTA TASIKMALAYA,Netral,-6.959,0.3807454091643668
+Padi,utama,Ridge,ENSO saja,2018,KOTA BANJAR,Netral,-8.804,0.3807454091643668
+Padi,utama,Ridge,Iklim lokal,2018,BOGOR,Netral,-8.815,1.388008933478734
+Padi,utama,Ridge,Iklim lokal,2018,SUKABUMI,Netral,-10.297,1.338788183402083
+Padi,utama,Ridge,Iklim lokal,2018,CIANJUR,Netral,-4.926,1.3531433611758055
+Padi,utama,Ridge,Iklim lokal,2018,BANDUNG,Netral,-6.134,0.7694912681733841
+Padi,utama,Ridge,Iklim lokal,2018,GARUT,Netral,-11.399,0.7311111403788114
+Padi,utama,Ridge,Iklim lokal,2018,TASIKMALAYA,Netral,-9.755,0.6550910445842371
+Padi,utama,Ridge,Iklim lokal,2018,CIAMIS,Netral,-4.232,0.6679316652675114
+Padi,utama,Ridge,Iklim lokal,2018,KUNINGAN,Netral,2.161,0.9377842446390622
+Padi,utama,Ridge,Iklim lokal,2018,CIREBON,Netral,-9.907,0.8973223088731255
+Padi,utama,Ridge,Iklim lokal,2018,MAJALENGKA,Netral,-3.662,0.7385002286025868
+Padi,utama,Ridge,Iklim lokal,2018,SUMEDANG,Netral,-8.821,0.7242343297311027
+Padi,utama,Ridge,Iklim lokal,2018,INDRAMAYU,Netral,-5.925,0.7720088328480631
+Padi,utama,Ridge,Iklim lokal,2018,SUBANG,Netral,-9.351,0.8610294256493649
+Padi,utama,Ridge,Iklim lokal,2018,PURWAKARTA,Netral,-2.708,1.1451629117533109
+Padi,utama,Ridge,Iklim lokal,2018,KARAWANG,Netral,-8.787,0.9882921013225289
+Padi,utama,Ridge,Iklim lokal,2018,BEKASI,Netral,-8.621,1.101024617175419
+Padi,utama,Ridge,Iklim lokal,2018,BANDUNG BARAT,Netral,-9.521,1.1417590017949755
+Padi,utama,Ridge,Iklim lokal,2018,PANGANDARAN,Netral,-0.824,0.6647022078586324
+Padi,utama,Ridge,Iklim lokal,2018,KOTA BOGOR,Netral,-12.884,1.3796750890626486
+Padi,utama,Ridge,Iklim lokal,2018,KOTA SUKABUMI,Netral,-8.37,1.407222597570618
+Padi,utama,Ridge,Iklim lokal,2018,KOTA BANDUNG,Netral,3.284,0.825841114555822
+Padi,utama,Ridge,Iklim lokal,2018,KOTA CIREBON,Netral,0.215,0.8764550120894922
+Padi,utama,Ridge,Iklim lokal,2018,KOTA BEKASI,Netral,-7.727,1.2417505825567352
+Padi,utama,Ridge,Iklim lokal,2018,KOTA DEPOK,Netral,-10.9,1.360213426824939
+Padi,utama,Ridge,Iklim lokal,2018,KOTA CIMAHI,Netral,-11.924,1.1198289412559408
+Padi,utama,Ridge,Iklim lokal,2018,KOTA TASIKMALAYA,Netral,-6.959,0.5708442633857505
+Padi,utama,Ridge,Iklim lokal,2018,KOTA BANJAR,Netral,-8.804,0.782516410365588
+Padi,utama,Ridge,Iklim+ENSO,2018,BOGOR,Netral,-8.815,1.3408470756436126
+Padi,utama,Ridge,Iklim+ENSO,2018,SUKABUMI,Netral,-10.297,1.2992080459488033
+Padi,utama,Ridge,Iklim+ENSO,2018,CIANJUR,Netral,-4.926,1.3124951098690758
+Padi,utama,Ridge,Iklim+ENSO,2018,BANDUNG,Netral,-6.134,0.7210924013906501
+Padi,utama,Ridge,Iklim+ENSO,2018,GARUT,Netral,-11.399,0.6801302499618145
+Padi,utama,Ridge,Iklim+ENSO,2018,TASIKMALAYA,Netral,-9.755,0.6043953509476796
+Padi,utama,Ridge,Iklim+ENSO,2018,CIAMIS,Netral,-4.232,0.6098562418051807
+Padi,utama,Ridge,Iklim+ENSO,2018,KUNINGAN,Netral,2.161,0.874517282478056
+Padi,utama,Ridge,Iklim+ENSO,2018,CIREBON,Netral,-9.907,0.8350642665303031
+Padi,utama,Ridge,Iklim+ENSO,2018,MAJALENGKA,Netral,-3.662,0.6729076949318208
+Padi,utama,Ridge,Iklim+ENSO,2018,SUMEDANG,Netral,-8.821,0.6625676826217701
+Padi,utama,Ridge,Iklim+ENSO,2018,INDRAMAYU,Netral,-5.925,0.7135075612998051
+Padi,utama,Ridge,Iklim+ENSO,2018,SUBANG,Netral,-9.351,0.8080744038853078
+Padi,utama,Ridge,Iklim+ENSO,2018,PURWAKARTA,Netral,-2.708,1.0952646410050055
+Padi,utama,Ridge,Iklim+ENSO,2018,KARAWANG,Netral,-8.787,0.9384734511815309
+Padi,utama,Ridge,Iklim+ENSO,2018,BEKASI,Netral,-8.621,1.0536720592353381
+Padi,utama,Ridge,Iklim+ENSO,2018,BANDUNG BARAT,Netral,-9.521,1.0923244070144287
+Padi,utama,Ridge,Iklim+ENSO,2018,PANGANDARAN,Netral,-0.824,0.614517344714868
+Padi,utama,Ridge,Iklim+ENSO,2018,KOTA BOGOR,Netral,-12.884,1.334694694085799
+Padi,utama,Ridge,Iklim+ENSO,2018,KOTA SUKABUMI,Netral,-8.37,1.3622963480727244
+Padi,utama,Ridge,Iklim+ENSO,2018,KOTA BANDUNG,Netral,3.284,0.7722650941008031
+Padi,utama,Ridge,Iklim+ENSO,2018,KOTA CIREBON,Netral,0.215,0.8141879492173565
+Padi,utama,Ridge,Iklim+ENSO,2018,KOTA BEKASI,Netral,-7.727,1.1956296962846185
+Padi,utama,Ridge,Iklim+ENSO,2018,KOTA DEPOK,Netral,-10.9,1.3146554602435456
+Padi,utama,Ridge,Iklim+ENSO,2018,KOTA CIMAHI,Netral,-11.924,1.0672319796407987
+Padi,utama,Ridge,Iklim+ENSO,2018,KOTA TASIKMALAYA,Netral,-6.959,0.5199634572368454
+Padi,utama,Ridge,Iklim+ENSO,2018,KOTA BANJAR,Netral,-8.804,0.7236384793137198
+Padi,utama,Panel FE,ENSO saja,2018,BOGOR,Netral,-8.815,0.24307996847793953
+Padi,utama,Panel FE,ENSO saja,2018,SUKABUMI,Netral,-10.297,0.10724663514460639
+Padi,utama,Panel FE,ENSO saja,2018,CIANJUR,Netral,-4.926,0.21391330181127274
+Padi,utama,Panel FE,ENSO saja,2018,BANDUNG,Netral,-6.134,0.4217466351446063
+Padi,utama,Panel FE,ENSO saja,2018,GARUT,Netral,-11.399,0.2777466351446063
+Padi,utama,Panel FE,ENSO saja,2018,TASIKMALAYA,Netral,-9.755,0.1192466351446062
+Padi,utama,Panel FE,ENSO saja,2018,CIAMIS,Netral,-4.232,0.1685799684779392
+Padi,utama,Panel FE,ENSO saja,2018,KUNINGAN,Netral,2.161,0.12491330181127278
+Padi,utama,Panel FE,ENSO saja,2018,CIREBON,Netral,-9.907,0.2725799684779394
+Padi,utama,Panel FE,ENSO saja,2018,MAJALENGKA,Netral,-3.662,0.3175799684779398
+Padi,utama,Panel FE,ENSO saja,2018,SUMEDANG,Netral,-8.821,0.1334133018112728
+Padi,utama,Panel FE,ENSO saja,2018,INDRAMAYU,Netral,-5.925,0.6890799684779397
+Padi,utama,Panel FE,ENSO saja,2018,SUBANG,Netral,-9.351,0.4019133018112728
+Padi,utama,Panel FE,ENSO saja,2018,PURWAKARTA,Netral,-2.708,0.28457996847793965
+Padi,utama,Panel FE,ENSO saja,2018,KARAWANG,Netral,-8.787,0.3589133018112731
+Padi,utama,Panel FE,ENSO saja,2018,BEKASI,Netral,-8.621,0.7075799684779392
+Padi,utama,Panel FE,ENSO saja,2018,BANDUNG BARAT,Netral,-9.521,0.15307996847793945
+Padi,utama,Panel FE,ENSO saja,2018,PANGANDARAN,Netral,-0.824,0.5057466351446065
+Padi,utama,Panel FE,ENSO saja,2018,KOTA BOGOR,Netral,-12.884,0.38774663514460606
+Padi,utama,Panel FE,ENSO saja,2018,KOTA SUKABUMI,Netral,-8.37,0.43891330181127297
+Padi,utama,Panel FE,ENSO saja,2018,KOTA BANDUNG,Netral,3.284,0.46274663514460596
+Padi,utama,Panel FE,ENSO saja,2018,KOTA CIREBON,Netral,0.215,0.9454133018112724
+Padi,utama,Panel FE,ENSO saja,2018,KOTA BEKASI,Netral,-7.727,0.4475799684779397
+Padi,utama,Panel FE,ENSO saja,2018,KOTA DEPOK,Netral,-10.9,0.10091330181127289
+Padi,utama,Panel FE,ENSO saja,2018,KOTA CIMAHI,Netral,-11.924,0.4687466351446062
+Padi,utama,Panel FE,ENSO saja,2018,KOTA TASIKMALAYA,Netral,-6.959,0.3994133018112723
+Padi,utama,Panel FE,ENSO saja,2018,KOTA BANJAR,Netral,-8.804,0.15474663514460615
+Padi,utama,Panel FE,Iklim lokal,2018,BOGOR,Netral,-8.815,6.023259694809331
+Padi,utama,Panel FE,Iklim lokal,2018,SUKABUMI,Netral,-10.297,7.6844110024707
+Padi,utama,Panel FE,Iklim lokal,2018,CIANJUR,Netral,-4.926,7.0431186696829915
+Padi,utama,Panel FE,Iklim lokal,2018,BANDUNG,Netral,-6.134,-1.8135196067653971
+Padi,utama,Panel FE,Iklim lokal,2018,GARUT,Netral,-11.399,0.1342892617490125
+Padi,utama,Panel FE,Iklim lokal,2018,TASIKMALAYA,Netral,-9.755,1.1168593357324612
+Padi,utama,Panel FE,Iklim lokal,2018,CIAMIS,Netral,-4.232,-2.0401314248839992
+Padi,utama,Panel FE,Iklim lokal,2018,KUNINGAN,Netral,2.161,-4.158216810248788
+Padi,utama,Panel FE,Iklim lokal,2018,CIREBON,Netral,-9.907,-3.9477225448534625
+Padi,utama,Panel FE,Iklim lokal,2018,MAJALENGKA,Netral,-3.662,-6.98183708098696
+Padi,utama,Panel FE,Iklim lokal,2018,SUMEDANG,Netral,-8.821,-7.166192653335608
+Padi,utama,Panel FE,Iklim lokal,2018,INDRAMAYU,Netral,-5.925,-5.206762651682129
+Padi,utama,Panel FE,Iklim lokal,2018,SUBANG,Netral,-9.351,-3.0825148475657116
+Padi,utama,Panel FE,Iklim lokal,2018,PURWAKARTA,Netral,-2.708,0.05566448412532893
+Padi,utama,Panel FE,Iklim lokal,2018,KARAWANG,Netral,-8.787,0.2784052783994792
+Padi,utama,Panel FE,Iklim lokal,2018,BEKASI,Netral,-8.621,2.9706341726057355
+Padi,utama,Panel FE,Iklim lokal,2018,BANDUNG BARAT,Netral,-9.521,-0.49095481645876293
+Padi,utama,Panel FE,Iklim lokal,2018,PANGANDARAN,Netral,-0.824,5.837599704249647
+Padi,utama,Panel FE,Iklim lokal,2018,KOTA BOGOR,Netral,-12.884,7.2214191175265965
+Padi,utama,Panel FE,Iklim lokal,2018,KOTA SUKABUMI,Netral,-8.37,4.398755778335917
+Padi,utama,Panel FE,Iklim lokal,2018,KOTA BANDUNG,Netral,3.284,-2.4265410592365213
+Padi,utama,Panel FE,Iklim lokal,2018,KOTA CIREBON,Netral,0.215,-3.011969510526036
+Padi,utama,Panel FE,Iklim lokal,2018,KOTA BEKASI,Netral,-7.727,5.473872741346018
+Padi,utama,Panel FE,Iklim lokal,2018,KOTA DEPOK,Netral,-10.9,6.699467308716997
+Padi,utama,Panel FE,Iklim lokal,2018,KOTA CIMAHI,Netral,-11.924,-1.674325673648951
+Padi,utama,Panel FE,Iklim lokal,2018,KOTA TASIKMALAYA,Netral,-6.959,0.039596411161392286
+Padi,utama,Panel FE,Iklim lokal,2018,KOTA BANJAR,Netral,-8.804,-0.40214376298210786
+Padi,utama,Panel FE,Iklim+ENSO,2018,BOGOR,Netral,-8.815,6.205872166884683
+Padi,utama,Panel FE,Iklim+ENSO,2018,SUKABUMI,Netral,-10.297,7.939582155386216
+Padi,utama,Panel FE,Iklim+ENSO,2018,CIANJUR,Netral,-4.926,8.80888322640822
+Padi,utama,Panel FE,Iklim+ENSO,2018,BANDUNG,Netral,-6.134,-0.1927337702680198
+Padi,utama,Panel FE,Iklim+ENSO,2018,GARUT,Netral,-11.399,1.8120998038074196
+Padi,utama,Panel FE,Iklim+ENSO,2018,TASIKMALAYA,Netral,-9.755,1.7432153887728719
+Padi,utama,Panel FE,Iklim+ENSO,2018,CIAMIS,Netral,-4.232,-0.6491925820745988
+Padi,utama,Panel FE,Iklim+ENSO,2018,KUNINGAN,Netral,2.161,-1.7036405006600885
+Padi,utama,Panel FE,Iklim+ENSO,2018,CIREBON,Netral,-9.907,-1.7309074512635878
+Padi,utama,Panel FE,Iklim+ENSO,2018,MAJALENGKA,Netral,-3.662,-4.744567131964743
+Padi,utama,Panel FE,Iklim+ENSO,2018,SUMEDANG,Netral,-8.821,-4.688611473198793
+Padi,utama,Panel FE,Iklim+ENSO,2018,INDRAMAYU,Netral,-5.925,-2.508121587034998
+Padi,utama,Panel FE,Iklim+ENSO,2018,SUBANG,Netral,-9.351,-1.0069886900637623
+Padi,utama,Panel FE,Iklim+ENSO,2018,PURWAKARTA,Netral,-2.708,2.4366527578563297
+Padi,utama,Panel FE,Iklim+ENSO,2018,KARAWANG,Netral,-8.787,1.6137132098409288
+Padi,utama,Panel FE,Iklim+ENSO,2018,BEKASI,Netral,-8.621,4.013193327133675
+Padi,utama,Panel FE,Iklim+ENSO,2018,BANDUNG BARAT,Netral,-9.521,1.6258644887826093
+Padi,utama,Panel FE,Iklim+ENSO,2018,PANGANDARAN,Netral,-0.824,6.065472743493944
+Padi,utama,Panel FE,Iklim+ENSO,2018,KOTA BOGOR,Netral,-12.884,6.460008909970381
+Padi,utama,Panel FE,Iklim+ENSO,2018,KOTA SUKABUMI,Netral,-8.37,6.118485491626209
+Padi,utama,Panel FE,Iklim+ENSO,2018,KOTA BANDUNG,Netral,3.284,-0.4920909930896098
+Padi,utama,Panel FE,Iklim+ENSO,2018,KOTA CIREBON,Netral,0.215,-1.2007325799009902
+Padi,utama,Panel FE,Iklim+ENSO,2018,KOTA BEKASI,Netral,-7.727,5.761529339369003
+Padi,utama,Panel FE,Iklim+ENSO,2018,KOTA DEPOK,Netral,-10.9,6.704556169436756
+Padi,utama,Panel FE,Iklim+ENSO,2018,KOTA CIMAHI,Netral,-11.924,0.18623266135754868
+Padi,utama,Panel FE,Iklim+ENSO,2018,KOTA TASIKMALAYA,Netral,-6.959,0.5880798390757336
+Padi,utama,Panel FE,Iklim+ENSO,2018,KOTA BANJAR,Netral,-8.804,1.2901199499119098
+Padi,utama,Bayes FE,ENSO saja,2018,BOGOR,Netral,-8.815,0.26695148623453835
+Padi,utama,Bayes FE,ENSO saja,2018,SUKABUMI,Netral,-10.297,0.13111815290120524
+Padi,utama,Bayes FE,ENSO saja,2018,CIANJUR,Netral,-4.926,0.23778481956787156
+Padi,utama,Bayes FE,ENSO saja,2018,BANDUNG,Netral,-6.134,0.44561815290120516
+Padi,utama,Bayes FE,ENSO saja,2018,GARUT,Netral,-11.399,0.30161815290120514
+Padi,utama,Bayes FE,ENSO saja,2018,TASIKMALAYA,Netral,-9.755,0.14311815290120503
+Padi,utama,Bayes FE,ENSO saja,2018,CIAMIS,Netral,-4.232,0.19245148623453803
+Padi,utama,Bayes FE,ENSO saja,2018,KUNINGAN,Netral,2.161,0.1487848195678716
+Padi,utama,Bayes FE,ENSO saja,2018,CIREBON,Netral,-9.907,0.29645148623453826
+Padi,utama,Bayes FE,ENSO saja,2018,MAJALENGKA,Netral,-3.662,0.34145148623453864
+Padi,utama,Bayes FE,ENSO saja,2018,SUMEDANG,Netral,-8.821,0.15728481956787163
+Padi,utama,Bayes FE,ENSO saja,2018,INDRAMAYU,Netral,-5.925,0.7129514862345385
+Padi,utama,Bayes FE,ENSO saja,2018,SUBANG,Netral,-9.351,0.4257848195678717
+Padi,utama,Bayes FE,ENSO saja,2018,PURWAKARTA,Netral,-2.708,0.3084514862345385
+Padi,utama,Bayes FE,ENSO saja,2018,KARAWANG,Netral,-8.787,0.38278481956787197
+Padi,utama,Bayes FE,ENSO saja,2018,BEKASI,Netral,-8.621,0.731451486234538
+Padi,utama,Bayes FE,ENSO saja,2018,BANDUNG BARAT,Netral,-9.521,0.17695148623453827
+Padi,utama,Bayes FE,ENSO saja,2018,PANGANDARAN,Netral,-0.824,0.5296181529012053
+Padi,utama,Bayes FE,ENSO saja,2018,KOTA BOGOR,Netral,-12.884,0.4116181529012049
+Padi,utama,Bayes FE,ENSO saja,2018,KOTA SUKABUMI,Netral,-8.37,0.4627848195678718
+Padi,utama,Bayes FE,ENSO saja,2018,KOTA BANDUNG,Netral,3.284,0.4866181529012048
+Padi,utama,Bayes FE,ENSO saja,2018,KOTA CIREBON,Netral,0.215,0.9692848195678712
+Padi,utama,Bayes FE,ENSO saja,2018,KOTA BEKASI,Netral,-7.727,0.47145148623453853
+Padi,utama,Bayes FE,ENSO saja,2018,KOTA DEPOK,Netral,-10.9,0.12478481956787173
+Padi,utama,Bayes FE,ENSO saja,2018,KOTA CIMAHI,Netral,-11.924,0.49261815290120503
+Padi,utama,Bayes FE,ENSO saja,2018,KOTA TASIKMALAYA,Netral,-6.959,0.4232848195678712
+Padi,utama,Bayes FE,ENSO saja,2018,KOTA BANJAR,Netral,-8.804,0.17861815290120497
+Padi,utama,Bayes FE,Iklim lokal,2018,BOGOR,Netral,-8.815,6.011785685487029
+Padi,utama,Bayes FE,Iklim lokal,2018,SUKABUMI,Netral,-10.297,7.499947149454205
+Padi,utama,Bayes FE,Iklim lokal,2018,CIANJUR,Netral,-4.926,6.854780016620438
+Padi,utama,Bayes FE,Iklim lokal,2018,BANDUNG,Netral,-6.134,-1.3928464517867785
+Padi,utama,Bayes FE,Iklim lokal,2018,GARUT,Netral,-11.399,0.43951645724139116
+Padi,utama,Bayes FE,Iklim lokal,2018,TASIKMALAYA,Netral,-9.755,1.3776809546961228
+Padi,utama,Bayes FE,Iklim lokal,2018,CIAMIS,Netral,-4.232,-1.6386694866350169
+Padi,utama,Bayes FE,Iklim lokal,2018,KUNINGAN,Netral,2.161,-3.827165497637109
+Padi,utama,Bayes FE,Iklim lokal,2018,CIREBON,Netral,-9.907,-3.7297979525527634
+Padi,utama,Bayes FE,Iklim lokal,2018,MAJALENGKA,Netral,-3.662,-6.487590000551977
+Padi,utama,Bayes FE,Iklim lokal,2018,SUMEDANG,Netral,-8.821,-6.629028652540572
+Padi,utama,Bayes FE,Iklim lokal,2018,INDRAMAYU,Netral,-5.925,-4.866681032868573
+Padi,utama,Bayes FE,Iklim lokal,2018,SUBANG,Netral,-9.351,-2.731004385440219
+Padi,utama,Bayes FE,Iklim lokal,2018,PURWAKARTA,Netral,-2.708,0.2651633547788879
+Padi,utama,Bayes FE,Iklim lokal,2018,KARAWANG,Netral,-8.787,0.5387257561913685
+Padi,utama,Bayes FE,Iklim lokal,2018,BEKASI,Netral,-8.621,3.195840328005698
+Padi,utama,Bayes FE,Iklim lokal,2018,BANDUNG BARAT,Netral,-9.521,-0.25444456218523626
+Padi,utama,Bayes FE,Iklim lokal,2018,PANGANDARAN,Netral,-0.824,5.75172564350703
+Padi,utama,Bayes FE,Iklim lokal,2018,KOTA BOGOR,Netral,-12.884,7.186330935750521
+Padi,utama,Bayes FE,Iklim lokal,2018,KOTA SUKABUMI,Netral,-8.37,4.463493778129429
+Padi,utama,Bayes FE,Iklim lokal,2018,KOTA BANDUNG,Netral,3.284,-1.9459601736333418
+Padi,utama,Bayes FE,Iklim lokal,2018,KOTA CIREBON,Netral,0.215,-2.8161183803050784
+Padi,utama,Bayes FE,Iklim lokal,2018,KOTA BEKASI,Netral,-7.727,5.566077571054667
+Padi,utama,Bayes FE,Iklim lokal,2018,KOTA DEPOK,Netral,-10.9,6.687226948687613
+Padi,utama,Bayes FE,Iklim lokal,2018,KOTA CIMAHI,Netral,-11.924,-1.3232097497970519
+Padi,utama,Bayes FE,Iklim lokal,2018,KOTA TASIKMALAYA,Netral,-6.959,0.38136566560417445
+Padi,utama,Bayes FE,Iklim lokal,2018,KOTA BANJAR,Netral,-8.804,-0.09045359368805661
+Padi,utama,Bayes FE,Iklim+ENSO,2018,BOGOR,Netral,-8.815,6.195178605483475
+Padi,utama,Bayes FE,Iklim+ENSO,2018,SUKABUMI,Netral,-10.297,7.732477081940125
+Padi,utama,Bayes FE,Iklim+ENSO,2018,CIANJUR,Netral,-4.926,8.422385377137816
+Padi,utama,Bayes FE,Iklim+ENSO,2018,BANDUNG,Netral,-6.134,0.0484681261424072
+Padi,utama,Bayes FE,Iklim+ENSO,2018,GARUT,Netral,-11.399,1.9350071387685022
+Padi,utama,Bayes FE,Iklim+ENSO,2018,TASIKMALAYA,Netral,-9.755,1.957341226464016
+Padi,utama,Bayes FE,Iklim+ENSO,2018,CIAMIS,Netral,-4.232,-0.43515871666843153
+Padi,utama,Bayes FE,Iklim+ENSO,2018,KUNINGAN,Netral,2.161,-1.7864949082494794
+Padi,utama,Bayes FE,Iklim+ENSO,2018,CIREBON,Netral,-9.907,-1.94288878070282
+Padi,utama,Bayes FE,Iklim+ENSO,2018,MAJALENGKA,Netral,-3.662,-4.655166672502711
+Padi,utama,Bayes FE,Iklim+ENSO,2018,SUMEDANG,Netral,-8.821,-4.5487636257199195
+Padi,utama,Bayes FE,Iklim+ENSO,2018,INDRAMAYU,Netral,-5.925,-2.6220410683688495
+Padi,utama,Bayes FE,Iklim+ENSO,2018,SUBANG,Netral,-9.351,-0.9557035902041662
+Padi,utama,Bayes FE,Iklim+ENSO,2018,PURWAKARTA,Netral,-2.708,2.3438961545457864
+Padi,utama,Bayes FE,Iklim+ENSO,2018,KARAWANG,Netral,-8.787,1.714557252408078
+Padi,utama,Bayes FE,Iklim+ENSO,2018,BEKASI,Netral,-8.621,4.16344860275142
+Padi,utama,Bayes FE,Iklim+ENSO,2018,BANDUNG BARAT,Netral,-9.521,1.5909797822252243
+Padi,utama,Bayes FE,Iklim+ENSO,2018,PANGANDARAN,Netral,-0.824,5.945434783195172
+Padi,utama,Bayes FE,Iklim+ENSO,2018,KOTA BOGOR,Netral,-12.884,6.5566225309505155
+Padi,utama,Bayes FE,Iklim+ENSO,2018,KOTA SUKABUMI,Netral,-8.37,6.001770401897615
+Padi,utama,Bayes FE,Iklim+ENSO,2018,KOTA BANDUNG,Netral,3.284,-0.22693093507022954
+Padi,utama,Bayes FE,Iklim+ENSO,2018,KOTA CIREBON,Netral,0.215,-1.391611465974799
+Padi,utama,Bayes FE,Iklim+ENSO,2018,KOTA BEKASI,Netral,-7.727,5.876593679359163
+Padi,utama,Bayes FE,Iklim+ENSO,2018,KOTA DEPOK,Netral,-10.9,6.736340470424745
+Padi,utama,Bayes FE,Iklim+ENSO,2018,KOTA CIMAHI,Netral,-11.924,0.2894292781721477
+Padi,utama,Bayes FE,Iklim+ENSO,2018,KOTA TASIKMALAYA,Netral,-6.959,0.8934808578487885
+Padi,utama,Bayes FE,Iklim+ENSO,2018,KOTA BANJAR,Netral,-8.804,1.3821317498465167
+Padi,utama,Nol,-,2019,BOGOR,Netral,16.43,0.0
+Padi,utama,Nol,-,2019,SUKABUMI,Netral,12.896,0.0
+Padi,utama,Nol,-,2019,CIANJUR,Netral,17.627,0.0
+Padi,utama,Nol,-,2019,BANDUNG,Netral,25.731,0.0
+Padi,utama,Nol,-,2019,GARUT,Netral,17.851,0.0
+Padi,utama,Nol,-,2019,TASIKMALAYA,Netral,12.764,0.0
+Padi,utama,Nol,-,2019,CIAMIS,Netral,14.308,0.0
+Padi,utama,Nol,-,2019,KUNINGAN,Netral,11.676,0.0
+Padi,utama,Nol,-,2019,CIREBON,Netral,21.696,0.0
+Padi,utama,Nol,-,2019,MAJALENGKA,Netral,22.452,0.0
+Padi,utama,Nol,-,2019,SUMEDANG,Netral,15.932,0.0
+Padi,utama,Nol,-,2019,INDRAMAYU,Netral,26.311,0.0
+Padi,utama,Nol,-,2019,SUBANG,Netral,26.257,0.0
+Padi,utama,Nol,-,2019,PURWAKARTA,Netral,21.126,0.0
+Padi,utama,Nol,-,2019,KARAWANG,Netral,24.676,0.0
+Padi,utama,Nol,-,2019,BEKASI,Netral,34.812,0.0
+Padi,utama,Nol,-,2019,BANDUNG BARAT,Netral,15.384,0.0
+Padi,utama,Nol,-,2019,PANGANDARAN,Netral,28.207,0.0
+Padi,utama,Nol,-,2019,KOTA BOGOR,Netral,15.278,0.0
+Padi,utama,Nol,-,2019,KOTA SUKABUMI,Netral,27.538,0.0
+Padi,utama,Nol,-,2019,KOTA BANDUNG,Netral,20.95,0.0
+Padi,utama,Nol,-,2019,KOTA CIREBON,Netral,17.515,0.0
+Padi,utama,Nol,-,2019,KOTA BEKASI,Netral,29.167,0.0
+Padi,utama,Nol,-,2019,KOTA DEPOK,Netral,13.033,0.0
+Padi,utama,Nol,-,2019,KOTA CIMAHI,Netral,21.782,0.0
+Padi,utama,Nol,-,2019,KOTA TASIKMALAYA,Netral,16.03,0.0
+Padi,utama,Nol,-,2019,KOTA BANJAR,Netral,14.931,0.0
+Padi,utama,Rata-rata global,-,2019,BOGOR,Netral,16.43,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,SUKABUMI,Netral,12.896,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,CIANJUR,Netral,17.627,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,BANDUNG,Netral,25.731,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,GARUT,Netral,17.851,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,TASIKMALAYA,Netral,12.764,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,CIAMIS,Netral,14.308,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,KUNINGAN,Netral,11.676,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,CIREBON,Netral,21.696,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,MAJALENGKA,Netral,22.452,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,SUMEDANG,Netral,15.932,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,INDRAMAYU,Netral,26.311,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,SUBANG,Netral,26.257,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,PURWAKARTA,Netral,21.126,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,KARAWANG,Netral,24.676,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,BEKASI,Netral,34.812,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,BANDUNG BARAT,Netral,15.384,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,PANGANDARAN,Netral,28.207,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,KOTA BOGOR,Netral,15.278,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,KOTA SUKABUMI,Netral,27.538,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,KOTA BANDUNG,Netral,20.95,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,KOTA CIREBON,Netral,17.515,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,KOTA BEKASI,Netral,29.167,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,KOTA DEPOK,Netral,13.033,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,KOTA CIMAHI,Netral,21.782,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,KOTA TASIKMALAYA,Netral,16.03,0.1510123456790124
+Padi,utama,Rata-rata global,-,2019,KOTA BANJAR,Netral,14.931,0.1510123456790124
+Padi,utama,Rata-rata per wilayah,-,2019,BOGOR,Netral,16.43,0.15333333333333332
+Padi,utama,Rata-rata per wilayah,-,2019,SUKABUMI,Netral,12.896,0.10000000000000009
+Padi,utama,Rata-rata per wilayah,-,2019,CIANJUR,Netral,17.627,0.054833333333333435
+Padi,utama,Rata-rata per wilayah,-,2019,BANDUNG,Netral,25.731,0.07700000000000011
+Padi,utama,Rata-rata per wilayah,-,2019,GARUT,Netral,17.851,0.20383333333333362
+Padi,utama,Rata-rata per wilayah,-,2019,TASIKMALAYA,Netral,12.764,0.10566666666666658
+Padi,utama,Rata-rata per wilayah,-,2019,CIAMIS,Netral,14.308,0.06816666666666671
+Padi,utama,Rata-rata per wilayah,-,2019,KUNINGAN,Netral,11.676,0.05483333333333329
+Padi,utama,Rata-rata per wilayah,-,2019,CIREBON,Netral,21.696,0.08200000000000023
+Padi,utama,Rata-rata per wilayah,-,2019,MAJALENGKA,Netral,22.452,0.038999999999999924
+Padi,utama,Rata-rata per wilayah,-,2019,SUMEDANG,Netral,15.932,0.049499999999999954
+Padi,utama,Rata-rata per wilayah,-,2019,INDRAMAYU,Netral,26.311,0.336166666666667
+Padi,utama,Rata-rata per wilayah,-,2019,SUBANG,Netral,26.257,0.08316666666666646
+Padi,utama,Rata-rata per wilayah,-,2019,PURWAKARTA,Netral,21.126,0.033166666666666754
+Padi,utama,Rata-rata per wilayah,-,2019,KARAWANG,Netral,24.676,0.07483333333333331
+Padi,utama,Rata-rata per wilayah,-,2019,BEKASI,Netral,34.812,0.10966666666666665
+Padi,utama,Rata-rata per wilayah,-,2019,BANDUNG BARAT,Netral,15.384,0.09100000000000004
+Padi,utama,Rata-rata per wilayah,-,2019,PANGANDARAN,Netral,28.207,0.05733333333333327
+Padi,utama,Rata-rata per wilayah,-,2019,KOTA BOGOR,Netral,15.278,0.4010000000000001
+Padi,utama,Rata-rata per wilayah,-,2019,KOTA SUKABUMI,Netral,27.538,0.06816666666666667
+Padi,utama,Rata-rata per wilayah,-,2019,KOTA BANDUNG,Netral,20.95,0.21900000000000017
+Padi,utama,Rata-rata per wilayah,-,2019,KOTA CIREBON,Netral,17.515,0.784166666666667
+Padi,utama,Rata-rata per wilayah,-,2019,KOTA BEKASI,Netral,29.167,0.01750000000000007
+Padi,utama,Rata-rata per wilayah,-,2019,KOTA DEPOK,Netral,13.033,0.10199999999999991
+Padi,utama,Rata-rata per wilayah,-,2019,KOTA CIMAHI,Netral,21.782,0.32283333333333325
+Padi,utama,Rata-rata per wilayah,-,2019,KOTA TASIKMALAYA,Netral,16.03,0.29866666666666664
+Padi,utama,Rata-rata per wilayah,-,2019,KOTA BANJAR,Netral,14.931,0.09049999999999987
+Padi,utama,Median per wilayah,-,2019,BOGOR,Netral,16.43,2.8815
+Padi,utama,Median per wilayah,-,2019,SUKABUMI,Netral,12.896,2.3280000000000003
+Padi,utama,Median per wilayah,-,2019,CIANJUR,Netral,17.627,-0.35
+Padi,utama,Median per wilayah,-,2019,BANDUNG,Netral,25.731,0.7045
+Padi,utama,Median per wilayah,-,2019,GARUT,Netral,17.851,2.0775
+Padi,utama,Median per wilayah,-,2019,TASIKMALAYA,Netral,12.764,0.629
+Padi,utama,Median per wilayah,-,2019,CIAMIS,Netral,14.308,0.005500000000000005
+Padi,utama,Median per wilayah,-,2019,KUNINGAN,Netral,11.676,0.1479999999999999
+Padi,utama,Median per wilayah,-,2019,CIREBON,Netral,21.696,1.0195
+Padi,utama,Median per wilayah,-,2019,MAJALENGKA,Netral,22.452,0.02100000000000002
+Padi,utama,Median per wilayah,-,2019,SUMEDANG,Netral,15.932,1.153
+Padi,utama,Median per wilayah,-,2019,INDRAMAYU,Netral,26.311,2.232
+Padi,utama,Median per wilayah,-,2019,SUBANG,Netral,26.257,0.9235
+Padi,utama,Median per wilayah,-,2019,PURWAKARTA,Netral,21.126,-0.32299999999999995
+Padi,utama,Median per wilayah,-,2019,KARAWANG,Netral,24.676,0.16700000000000004
+Padi,utama,Median per wilayah,-,2019,BEKASI,Netral,34.812,0.3600000000000001
+Padi,utama,Median per wilayah,-,2019,BANDUNG BARAT,Netral,15.384,0.3015
+Padi,utama,Median per wilayah,-,2019,PANGANDARAN,Netral,28.207,0.22949999999999998
+Padi,utama,Median per wilayah,-,2019,KOTA BOGOR,Netral,15.278,3.3025
+Padi,utama,Median per wilayah,-,2019,KOTA SUKABUMI,Netral,27.538,1.0944999999999998
+Padi,utama,Median per wilayah,-,2019,KOTA BANDUNG,Netral,20.95,0.9805000000000001
+Padi,utama,Median per wilayah,-,2019,KOTA CIREBON,Netral,17.515,3.6315
+Padi,utama,Median per wilayah,-,2019,KOTA BEKASI,Netral,29.167,0.741
+Padi,utama,Median per wilayah,-,2019,KOTA DEPOK,Netral,13.033,1.7810000000000001
+Padi,utama,Median per wilayah,-,2019,KOTA CIMAHI,Netral,21.782,-2.217
+Padi,utama,Median per wilayah,-,2019,KOTA TASIKMALAYA,Netral,16.03,3.0145
+Padi,utama,Median per wilayah,-,2019,KOTA BANJAR,Netral,14.931,2.13
+Padi,utama,Ridge,ENSO saja,2019,BOGOR,Netral,16.43,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,SUKABUMI,Netral,12.896,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,CIANJUR,Netral,17.627,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,BANDUNG,Netral,25.731,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,GARUT,Netral,17.851,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,TASIKMALAYA,Netral,12.764,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,CIAMIS,Netral,14.308,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,KUNINGAN,Netral,11.676,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,CIREBON,Netral,21.696,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,MAJALENGKA,Netral,22.452,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,SUMEDANG,Netral,15.932,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,INDRAMAYU,Netral,26.311,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,SUBANG,Netral,26.257,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,PURWAKARTA,Netral,21.126,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,KARAWANG,Netral,24.676,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,BEKASI,Netral,34.812,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,BANDUNG BARAT,Netral,15.384,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,PANGANDARAN,Netral,28.207,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,KOTA BOGOR,Netral,15.278,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,KOTA SUKABUMI,Netral,27.538,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,KOTA BANDUNG,Netral,20.95,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,KOTA CIREBON,Netral,17.515,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,KOTA BEKASI,Netral,29.167,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,KOTA DEPOK,Netral,13.033,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,KOTA CIMAHI,Netral,21.782,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,KOTA TASIKMALAYA,Netral,16.03,0.21688291695911474
+Padi,utama,Ridge,ENSO saja,2019,KOTA BANJAR,Netral,14.931,0.21688291695911474
+Padi,utama,Ridge,Iklim lokal,2019,BOGOR,Netral,16.43,-0.050525942311819255
+Padi,utama,Ridge,Iklim lokal,2019,SUKABUMI,Netral,12.896,-0.09014498288636424
+Padi,utama,Ridge,Iklim lokal,2019,CIANJUR,Netral,17.627,-0.08303367868292955
+Padi,utama,Ridge,Iklim lokal,2019,BANDUNG,Netral,25.731,-0.15691511319290657
+Padi,utama,Ridge,Iklim lokal,2019,GARUT,Netral,17.851,-0.18198232324812552
+Padi,utama,Ridge,Iklim lokal,2019,TASIKMALAYA,Netral,12.764,-0.24273008015104452
+Padi,utama,Ridge,Iklim lokal,2019,CIAMIS,Netral,14.308,-0.2302054156026166
+Padi,utama,Ridge,Iklim lokal,2019,KUNINGAN,Netral,11.676,-0.059790551449198426
+Padi,utama,Ridge,Iklim lokal,2019,CIREBON,Netral,21.696,-0.06432875258916781
+Padi,utama,Ridge,Iklim lokal,2019,MAJALENGKA,Netral,22.452,-0.12375666013436559
+Padi,utama,Ridge,Iklim lokal,2019,SUMEDANG,Netral,15.932,-0.12917664867475892
+Padi,utama,Ridge,Iklim lokal,2019,INDRAMAYU,Netral,26.311,-0.13358871071598072
+Padi,utama,Ridge,Iklim lokal,2019,SUBANG,Netral,26.257,-0.08741547893385787
+Padi,utama,Ridge,Iklim lokal,2019,PURWAKARTA,Netral,21.126,-0.071712956573109
+Padi,utama,Ridge,Iklim lokal,2019,KARAWANG,Netral,24.676,-0.03040807795172784
+Padi,utama,Ridge,Iklim lokal,2019,BEKASI,Netral,34.812,-0.06397287476608202
+Padi,utama,Ridge,Iklim lokal,2019,BANDUNG BARAT,Netral,15.384,-0.11671923390875644
+Padi,utama,Ridge,Iklim lokal,2019,PANGANDARAN,Netral,28.207,-0.2342016525032748
+Padi,utama,Ridge,Iklim lokal,2019,KOTA BOGOR,Netral,15.278,-0.06718732782942013
+Padi,utama,Ridge,Iklim lokal,2019,KOTA SUKABUMI,Netral,27.538,-0.03766059936263566
+Padi,utama,Ridge,Iklim lokal,2019,KOTA BANDUNG,Netral,20.95,-0.18057958287365916
+Padi,utama,Ridge,Iklim lokal,2019,KOTA CIREBON,Netral,17.515,-0.05125261267082534
+Padi,utama,Ridge,Iklim lokal,2019,KOTA BEKASI,Netral,29.167,-0.02855019868558195
+Padi,utama,Ridge,Iklim lokal,2019,KOTA DEPOK,Netral,13.033,-0.05994525027674813
+Padi,utama,Ridge,Iklim lokal,2019,KOTA CIMAHI,Netral,21.782,-0.1302397560596849
+Padi,utama,Ridge,Iklim lokal,2019,KOTA TASIKMALAYA,Netral,16.03,-0.2820952353497483
+Padi,utama,Ridge,Iklim lokal,2019,KOTA BANJAR,Netral,14.931,-0.195965574984116
+Padi,utama,Ridge,Iklim+ENSO,2019,BOGOR,Netral,16.43,-5.372319925100287
+Padi,utama,Ridge,Iklim+ENSO,2019,SUKABUMI,Netral,12.896,-6.8728936243556085
+Padi,utama,Ridge,Iklim+ENSO,2019,CIANJUR,Netral,17.627,-5.965314583223057
+Padi,utama,Ridge,Iklim+ENSO,2019,BANDUNG,Netral,25.731,-5.50660964726103
+Padi,utama,Ridge,Iklim+ENSO,2019,GARUT,Netral,17.851,-5.65507084490325
+Padi,utama,Ridge,Iklim+ENSO,2019,TASIKMALAYA,Netral,12.764,-7.221886916172826
+Padi,utama,Ridge,Iklim+ENSO,2019,CIAMIS,Netral,14.308,-6.741079556041127
+Padi,utama,Ridge,Iklim+ENSO,2019,KUNINGAN,Netral,11.676,-3.632815448336553
+Padi,utama,Ridge,Iklim+ENSO,2019,CIREBON,Netral,21.696,-2.8664670316178573
+Padi,utama,Ridge,Iklim+ENSO,2019,MAJALENGKA,Netral,22.452,-3.8596086548826563
+Padi,utama,Ridge,Iklim+ENSO,2019,SUMEDANG,Netral,15.932,-4.2906938592838415
+Padi,utama,Ridge,Iklim+ENSO,2019,INDRAMAYU,Netral,26.311,-3.3269206296451554
+Padi,utama,Ridge,Iklim+ENSO,2019,SUBANG,Netral,26.257,-3.9891777673392923
+Padi,utama,Ridge,Iklim+ENSO,2019,PURWAKARTA,Netral,21.126,-4.574500848600296
+Padi,utama,Ridge,Iklim+ENSO,2019,KARAWANG,Netral,24.676,-3.9556148561233595
+Padi,utama,Ridge,Iklim+ENSO,2019,BEKASI,Netral,34.812,-4.637855595003041
+Padi,utama,Ridge,Iklim+ENSO,2019,BANDUNG BARAT,Netral,15.384,-5.649668138925318
+Padi,utama,Ridge,Iklim+ENSO,2019,PANGANDARAN,Netral,28.207,-9.018457958249115
+Padi,utama,Ridge,Iklim+ENSO,2019,KOTA BOGOR,Netral,15.278,-5.81470563310371
+Padi,utama,Ridge,Iklim+ENSO,2019,KOTA SUKABUMI,Netral,27.538,-5.367432612324814
+Padi,utama,Ridge,Iklim+ENSO,2019,KOTA BANDUNG,Netral,20.95,-5.853719680725181
+Padi,utama,Ridge,Iklim+ENSO,2019,KOTA CIREBON,Netral,17.515,-2.5507663751089016
+Padi,utama,Ridge,Iklim+ENSO,2019,KOTA BEKASI,Netral,29.167,-4.804599679698203
+Padi,utama,Ridge,Iklim+ENSO,2019,KOTA DEPOK,Netral,13.033,-5.382700833977994
+Padi,utama,Ridge,Iklim+ENSO,2019,KOTA CIMAHI,Netral,21.782,-6.029121552431565
+Padi,utama,Ridge,Iklim+ENSO,2019,KOTA TASIKMALAYA,Netral,16.03,-7.801792052512856
+Padi,utama,Ridge,Iklim+ENSO,2019,KOTA BANJAR,Netral,14.931,-6.330294550240297
+Padi,utama,Panel FE,ENSO saja,2019,BOGOR,Netral,16.43,0.7079575316226907
+Padi,utama,Panel FE,ENSO saja,2019,SUKABUMI,Netral,12.896,0.6546241982893575
+Padi,utama,Panel FE,ENSO saja,2019,CIANJUR,Netral,17.627,0.6094575316226908
+Padi,utama,Panel FE,ENSO saja,2019,BANDUNG,Netral,25.731,0.6316241982893575
+Padi,utama,Panel FE,ENSO saja,2019,GARUT,Netral,17.851,0.758457531622691
+Padi,utama,Panel FE,ENSO saja,2019,TASIKMALAYA,Netral,12.764,0.660290864956024
+Padi,utama,Panel FE,ENSO saja,2019,CIAMIS,Netral,14.308,0.6227908649560241
+Padi,utama,Panel FE,ENSO saja,2019,KUNINGAN,Netral,11.676,0.6094575316226907
+Padi,utama,Panel FE,ENSO saja,2019,CIREBON,Netral,21.696,0.6366241982893576
+Padi,utama,Panel FE,ENSO saja,2019,MAJALENGKA,Netral,22.452,0.5936241982893573
+Padi,utama,Panel FE,ENSO saja,2019,SUMEDANG,Netral,15.932,0.6041241982893574
+Padi,utama,Panel FE,ENSO saja,2019,INDRAMAYU,Netral,26.311,0.8907908649560243
+Padi,utama,Panel FE,ENSO saja,2019,SUBANG,Netral,26.257,0.6377908649560239
+Padi,utama,Panel FE,ENSO saja,2019,PURWAKARTA,Netral,21.126,0.5877908649560242
+Padi,utama,Panel FE,ENSO saja,2019,KARAWANG,Netral,24.676,0.6294575316226907
+Padi,utama,Panel FE,ENSO saja,2019,BEKASI,Netral,34.812,0.6642908649560241
+Padi,utama,Panel FE,ENSO saja,2019,BANDUNG BARAT,Netral,15.384,0.6456241982893575
+Padi,utama,Panel FE,ENSO saja,2019,PANGANDARAN,Netral,28.207,0.6119575316226906
+Padi,utama,Panel FE,ENSO saja,2019,KOTA BOGOR,Netral,15.278,0.9556241982893574
+Padi,utama,Panel FE,ENSO saja,2019,KOTA SUKABUMI,Netral,27.538,0.6227908649560241
+Padi,utama,Panel FE,ENSO saja,2019,KOTA BANDUNG,Netral,20.95,0.7736241982893576
+Padi,utama,Panel FE,ENSO saja,2019,KOTA CIREBON,Netral,17.515,1.3387908649560245
+Padi,utama,Panel FE,ENSO saja,2019,KOTA BEKASI,Netral,29.167,0.5721241982893575
+Padi,utama,Panel FE,ENSO saja,2019,KOTA DEPOK,Netral,13.033,0.6566241982893573
+Padi,utama,Panel FE,ENSO saja,2019,KOTA CIMAHI,Netral,21.782,0.8774575316226907
+Padi,utama,Panel FE,ENSO saja,2019,KOTA TASIKMALAYA,Netral,16.03,0.853290864956024
+Padi,utama,Panel FE,ENSO saja,2019,KOTA BANJAR,Netral,14.931,0.6451241982893573
+Padi,utama,Panel FE,Iklim lokal,2019,BOGOR,Netral,16.43,2.0632835527270403
+Padi,utama,Panel FE,Iklim lokal,2019,SUKABUMI,Netral,12.896,-2.7149963082812607
+Padi,utama,Panel FE,Iklim lokal,2019,CIANJUR,Netral,17.627,-0.03882845602010162
+Padi,utama,Panel FE,Iklim lokal,2019,BANDUNG,Netral,25.731,1.554017486688329
+Padi,utama,Panel FE,Iklim lokal,2019,GARUT,Netral,17.851,1.256287880812376
+Padi,utama,Panel FE,Iklim lokal,2019,TASIKMALAYA,Netral,12.764,-0.981508390590013
+Padi,utama,Panel FE,Iklim lokal,2019,CIAMIS,Netral,14.308,-1.9649529999452644
+Padi,utama,Panel FE,Iklim lokal,2019,KUNINGAN,Netral,11.676,1.6333372245833542
+Padi,utama,Panel FE,Iklim lokal,2019,CIREBON,Netral,21.696,1.9470002042165349
+Padi,utama,Panel FE,Iklim lokal,2019,MAJALENGKA,Netral,22.452,1.092206574134986
+Padi,utama,Panel FE,Iklim lokal,2019,SUMEDANG,Netral,15.932,1.5434216212669793
+Padi,utama,Panel FE,Iklim lokal,2019,INDRAMAYU,Netral,26.311,1.6870042503319789
+Padi,utama,Panel FE,Iklim lokal,2019,SUBANG,Netral,26.257,2.118100244959582
+Padi,utama,Panel FE,Iklim lokal,2019,PURWAKARTA,Netral,21.126,1.7893162888714849
+Padi,utama,Panel FE,Iklim lokal,2019,KARAWANG,Netral,24.676,3.363193115775071
+Padi,utama,Panel FE,Iklim lokal,2019,BEKASI,Netral,34.812,2.0741285651473307
+Padi,utama,Panel FE,Iklim lokal,2019,BANDUNG BARAT,Netral,15.384,1.139220983410923
+Padi,utama,Panel FE,Iklim lokal,2019,PANGANDARAN,Netral,28.207,-7.41233303784542
+Padi,utama,Panel FE,Iklim lokal,2019,KOTA BOGOR,Netral,15.278,2.117590115204426
+Padi,utama,Panel FE,Iklim lokal,2019,KOTA SUKABUMI,Netral,27.538,0.7688360103991381
+Padi,utama,Panel FE,Iklim lokal,2019,KOTA BANDUNG,Netral,20.95,1.7350422286756355
+Padi,utama,Panel FE,Iklim lokal,2019,KOTA CIREBON,Netral,17.515,2.8608532002146796
+Padi,utama,Panel FE,Iklim lokal,2019,KOTA BEKASI,Netral,29.167,1.4190296385140933
+Padi,utama,Panel FE,Iklim lokal,2019,KOTA DEPOK,Netral,13.033,0.8249999217590047
+Padi,utama,Panel FE,Iklim lokal,2019,KOTA CIMAHI,Netral,21.782,0.8802973833013839
+Padi,utama,Panel FE,Iklim lokal,2019,KOTA TASIKMALAYA,Netral,16.03,-2.1082241522899823
+Padi,utama,Panel FE,Iklim lokal,2019,KOTA BANJAR,Netral,14.931,-1.185919661486161
+Padi,utama,Panel FE,Iklim+ENSO,2019,BOGOR,Netral,16.43,-5.410044419096044
+Padi,utama,Panel FE,Iklim+ENSO,2019,SUKABUMI,Netral,12.896,-8.01890158772565
+Padi,utama,Panel FE,Iklim+ENSO,2019,CIANJUR,Netral,17.627,-6.821701187084047
+Padi,utama,Panel FE,Iklim+ENSO,2019,BANDUNG,Netral,25.731,-5.724503593479078
+Padi,utama,Panel FE,Iklim+ENSO,2019,GARUT,Netral,17.851,-6.132205204284085
+Padi,utama,Panel FE,Iklim+ENSO,2019,TASIKMALAYA,Netral,12.764,-7.827013924559173
+Padi,utama,Panel FE,Iklim+ENSO,2019,CIAMIS,Netral,14.308,-7.728872696348037
+Padi,utama,Panel FE,Iklim+ENSO,2019,KUNINGAN,Netral,11.676,-4.509712731497812
+Padi,utama,Panel FE,Iklim+ENSO,2019,CIREBON,Netral,21.696,-3.2381574417567527
+Padi,utama,Panel FE,Iklim+ENSO,2019,MAJALENGKA,Netral,22.452,-4.500533697777082
+Padi,utama,Panel FE,Iklim+ENSO,2019,SUMEDANG,Netral,15.932,-4.618051225807188
+Padi,utama,Panel FE,Iklim+ENSO,2019,INDRAMAYU,Netral,26.311,-3.0663174927232246
+Padi,utama,Panel FE,Iklim+ENSO,2019,SUBANG,Netral,26.257,-4.34606728981793
+Padi,utama,Panel FE,Iklim+ENSO,2019,PURWAKARTA,Netral,21.126,-4.926318486943123
+Padi,utama,Panel FE,Iklim+ENSO,2019,KARAWANG,Netral,24.676,-4.436228900951653
+Padi,utama,Panel FE,Iklim+ENSO,2019,BEKASI,Netral,34.812,-5.101041271355642
+Padi,utama,Panel FE,Iklim+ENSO,2019,BANDUNG BARAT,Netral,15.384,-5.323817976284919
+Padi,utama,Panel FE,Iklim+ENSO,2019,PANGANDARAN,Netral,28.207,-9.967136579095387
+Padi,utama,Panel FE,Iklim+ENSO,2019,KOTA BOGOR,Netral,15.278,-5.216158799102039
+Padi,utama,Panel FE,Iklim+ENSO,2019,KOTA SUKABUMI,Netral,27.538,-5.766388774981485
+Padi,utama,Panel FE,Iklim+ENSO,2019,KOTA BANDUNG,Netral,20.95,-5.369511228113691
+Padi,utama,Panel FE,Iklim+ENSO,2019,KOTA CIREBON,Netral,17.515,-2.1296721756349073
+Padi,utama,Panel FE,Iklim+ENSO,2019,KOTA BEKASI,Netral,29.167,-5.527288215590066
+Padi,utama,Panel FE,Iklim+ENSO,2019,KOTA DEPOK,Netral,13.033,-5.784478908387591
+Padi,utama,Panel FE,Iklim+ENSO,2019,KOTA CIMAHI,Netral,21.782,-5.420432921171359
+Padi,utama,Panel FE,Iklim+ENSO,2019,KOTA TASIKMALAYA,Netral,16.03,-8.190705629250171
+Padi,utama,Panel FE,Iklim+ENSO,2019,KOTA BANJAR,Netral,14.931,-7.39656628737834
+Padi,utama,Bayes FE,ENSO saja,2019,BOGOR,Netral,16.43,0.6408668095616781
+Padi,utama,Bayes FE,ENSO saja,2019,SUKABUMI,Netral,12.896,0.5875334762283448
+Padi,utama,Bayes FE,ENSO saja,2019,CIANJUR,Netral,17.627,0.5423668095616782
+Padi,utama,Bayes FE,ENSO saja,2019,BANDUNG,Netral,25.731,0.5645334762283448
+Padi,utama,Bayes FE,ENSO saja,2019,GARUT,Netral,17.851,0.6913668095616784
+Padi,utama,Bayes FE,ENSO saja,2019,TASIKMALAYA,Netral,12.764,0.5932001428950113
+Padi,utama,Bayes FE,ENSO saja,2019,CIAMIS,Netral,14.308,0.5557001428950115
+Padi,utama,Bayes FE,ENSO saja,2019,KUNINGAN,Netral,11.676,0.542366809561678
+Padi,utama,Bayes FE,ENSO saja,2019,CIREBON,Netral,21.696,0.5695334762283449
+Padi,utama,Bayes FE,ENSO saja,2019,MAJALENGKA,Netral,22.452,0.5265334762283447
+Padi,utama,Bayes FE,ENSO saja,2019,SUMEDANG,Netral,15.932,0.5370334762283447
+Padi,utama,Bayes FE,ENSO saja,2019,INDRAMAYU,Netral,26.311,0.8237001428950117
+Padi,utama,Bayes FE,ENSO saja,2019,SUBANG,Netral,26.257,0.5707001428950113
+Padi,utama,Bayes FE,ENSO saja,2019,PURWAKARTA,Netral,21.126,0.5207001428950115
+Padi,utama,Bayes FE,ENSO saja,2019,KARAWANG,Netral,24.676,0.5623668095616781
+Padi,utama,Bayes FE,ENSO saja,2019,BEKASI,Netral,34.812,0.5972001428950114
+Padi,utama,Bayes FE,ENSO saja,2019,BANDUNG BARAT,Netral,15.384,0.5785334762283448
+Padi,utama,Bayes FE,ENSO saja,2019,PANGANDARAN,Netral,28.207,0.544866809561678
+Padi,utama,Bayes FE,ENSO saja,2019,KOTA BOGOR,Netral,15.278,0.8885334762283448
+Padi,utama,Bayes FE,ENSO saja,2019,KOTA SUKABUMI,Netral,27.538,0.5557001428950115
+Padi,utama,Bayes FE,ENSO saja,2019,KOTA BANDUNG,Netral,20.95,0.706533476228345
+Padi,utama,Bayes FE,ENSO saja,2019,KOTA CIREBON,Netral,17.515,1.2717001428950119
+Padi,utama,Bayes FE,ENSO saja,2019,KOTA BEKASI,Netral,29.167,0.5050334762283448
+Padi,utama,Bayes FE,ENSO saja,2019,KOTA DEPOK,Netral,13.033,0.5895334762283446
+Padi,utama,Bayes FE,ENSO saja,2019,KOTA CIMAHI,Netral,21.782,0.8103668095616781
+Padi,utama,Bayes FE,ENSO saja,2019,KOTA TASIKMALAYA,Netral,16.03,0.7862001428950114
+Padi,utama,Bayes FE,ENSO saja,2019,KOTA BANJAR,Netral,14.931,0.5780334762283447
+Padi,utama,Bayes FE,Iklim lokal,2019,BOGOR,Netral,16.43,0.32277517533799327
+Padi,utama,Bayes FE,Iklim lokal,2019,SUKABUMI,Netral,12.896,-0.7364084621285737
+Padi,utama,Bayes FE,Iklim lokal,2019,CIANJUR,Netral,17.627,-0.1642524637508241
+Padi,utama,Bayes FE,Iklim lokal,2019,BANDUNG,Netral,25.731,-0.030765730612782274
+Padi,utama,Bayes FE,Iklim lokal,2019,GARUT,Netral,17.851,0.2640194451202311
+Padi,utama,Bayes FE,Iklim lokal,2019,TASIKMALAYA,Netral,12.764,-0.01547672335747674
+Padi,utama,Bayes FE,Iklim lokal,2019,CIAMIS,Netral,14.308,-0.5108588314498325
+Padi,utama,Bayes FE,Iklim lokal,2019,KUNINGAN,Netral,11.676,-0.13081570097045964
+Padi,utama,Bayes FE,Iklim lokal,2019,CIREBON,Netral,21.696,-0.38776141584304086
+Padi,utama,Bayes FE,Iklim lokal,2019,MAJALENGKA,Netral,22.452,-0.5658039751517525
+Padi,utama,Bayes FE,Iklim lokal,2019,SUMEDANG,Netral,15.932,-0.24823500779044386
+Padi,utama,Bayes FE,Iklim lokal,2019,INDRAMAYU,Netral,26.311,-0.5111849658598671
+Padi,utama,Bayes FE,Iklim lokal,2019,SUBANG,Netral,26.257,0.005392364823328014
+Padi,utama,Bayes FE,Iklim lokal,2019,PURWAKARTA,Netral,21.126,-0.05188613051456462
+Padi,utama,Bayes FE,Iklim lokal,2019,KARAWANG,Netral,24.676,0.8043640779079559
+Padi,utama,Bayes FE,Iklim lokal,2019,BEKASI,Netral,34.812,0.440853305572845
+Padi,utama,Bayes FE,Iklim lokal,2019,BANDUNG BARAT,Netral,15.384,-0.2063960099995527
+Padi,utama,Bayes FE,Iklim lokal,2019,PANGANDARAN,Netral,28.207,-0.7075767173943243
+Padi,utama,Bayes FE,Iklim lokal,2019,KOTA BOGOR,Netral,15.278,0.45456748037310796
+Padi,utama,Bayes FE,Iklim lokal,2019,KOTA SUKABUMI,Netral,27.538,-0.05389852824851364
+Padi,utama,Bayes FE,Iklim lokal,2019,KOTA BANDUNG,Netral,20.95,0.12529602327794884
+Padi,utama,Bayes FE,Iklim lokal,2019,KOTA CIREBON,Netral,17.515,0.38637954409567454
+Padi,utama,Bayes FE,Iklim lokal,2019,KOTA BEKASI,Netral,29.167,0.4091790620876624
+Padi,utama,Bayes FE,Iklim lokal,2019,KOTA DEPOK,Netral,13.033,0.02386485577720225
+Padi,utama,Bayes FE,Iklim lokal,2019,KOTA CIMAHI,Netral,21.782,-0.11569189950259678
+Padi,utama,Bayes FE,Iklim lokal,2019,KOTA TASIKMALAYA,Netral,16.03,-0.12200832276019591
+Padi,utama,Bayes FE,Iklim lokal,2019,KOTA BANJAR,Netral,14.931,-0.2339213771734629
+Padi,utama,Bayes FE,Iklim+ENSO,2019,BOGOR,Netral,16.43,-4.887825073458206
+Padi,utama,Bayes FE,Iklim+ENSO,2019,SUKABUMI,Netral,12.896,-6.551963317465837
+Padi,utama,Bayes FE,Iklim+ENSO,2019,CIANJUR,Netral,17.627,-5.8594133913888795
+Padi,utama,Bayes FE,Iklim+ENSO,2019,BANDUNG,Netral,25.731,-5.243584434471486
+Padi,utama,Bayes FE,Iklim+ENSO,2019,GARUT,Netral,17.851,-5.399000435108411
+Padi,utama,Bayes FE,Iklim+ENSO,2019,TASIKMALAYA,Netral,12.764,-6.443387381328984
+Padi,utama,Bayes FE,Iklim+ENSO,2019,CIAMIS,Netral,14.308,-6.393069364476375
+Padi,utama,Bayes FE,Iklim+ENSO,2019,KUNINGAN,Netral,11.676,-4.292095106831411
+Padi,utama,Bayes FE,Iklim+ENSO,2019,CIREBON,Netral,21.696,-3.413308363421986
+Padi,utama,Bayes FE,Iklim+ENSO,2019,MAJALENGKA,Netral,22.452,-4.376725905253108
+Padi,utama,Bayes FE,Iklim+ENSO,2019,SUMEDANG,Netral,15.932,-4.412779701764482
+Padi,utama,Bayes FE,Iklim+ENSO,2019,INDRAMAYU,Netral,26.311,-3.310488739075417
+Padi,utama,Bayes FE,Iklim+ENSO,2019,SUBANG,Netral,26.257,-4.17329264188242
+Padi,utama,Bayes FE,Iklim+ENSO,2019,PURWAKARTA,Netral,21.126,-4.605864190822116
+Padi,utama,Bayes FE,Iklim+ENSO,2019,KARAWANG,Netral,24.676,-4.10956114076921
+Padi,utama,Bayes FE,Iklim+ENSO,2019,BEKASI,Netral,34.812,-4.56458333368364
+Padi,utama,Bayes FE,Iklim+ENSO,2019,BANDUNG BARAT,Netral,15.384,-4.893135390325407
+Padi,utama,Bayes FE,Iklim+ENSO,2019,PANGANDARAN,Netral,28.207,-7.072376137134677
+Padi,utama,Bayes FE,Iklim+ENSO,2019,KOTA BOGOR,Netral,15.278,-4.695121149543895
+Padi,utama,Bayes FE,Iklim+ENSO,2019,KOTA SUKABUMI,Netral,27.538,-5.074109158375211
+Padi,utama,Bayes FE,Iklim+ENSO,2019,KOTA BANDUNG,Netral,20.95,-4.915494514558845
+Padi,utama,Bayes FE,Iklim+ENSO,2019,KOTA CIREBON,Netral,17.515,-2.3776820532122467
+Padi,utama,Bayes FE,Iklim+ENSO,2019,KOTA BEKASI,Netral,29.167,-4.767166169637561
+Padi,utama,Bayes FE,Iklim+ENSO,2019,KOTA DEPOK,Netral,13.033,-5.066212230771321
+Padi,utama,Bayes FE,Iklim+ENSO,2019,KOTA CIMAHI,Netral,21.782,-4.899708146081438
+Padi,utama,Bayes FE,Iklim+ENSO,2019,KOTA TASIKMALAYA,Netral,16.03,-6.577024395927181
+Padi,utama,Bayes FE,Iklim+ENSO,2019,KOTA BANJAR,Netral,14.931,-6.158644507750006
+Padi,utama,Nol,-,2020,BOGOR,La Nina,-13.34,0.0
+Padi,utama,Nol,-,2020,SUKABUMI,La Nina,-7.708,0.0
+Padi,utama,Nol,-,2020,CIANJUR,La Nina,-8.957,0.0
+Padi,utama,Nol,-,2020,BANDUNG,La Nina,-12.219,0.0
+Padi,utama,Nol,-,2020,GARUT,La Nina,-13.073,0.0
+Padi,utama,Nol,-,2020,TASIKMALAYA,La Nina,-2.69,0.0
+Padi,utama,Nol,-,2020,CIAMIS,La Nina,-9.831,0.0
+Padi,utama,Nol,-,2020,KUNINGAN,La Nina,2.515,0.0
+Padi,utama,Nol,-,2020,CIREBON,La Nina,-3.666,0.0
+Padi,utama,Nol,-,2020,MAJALENGKA,La Nina,-6.802,0.0
+Padi,utama,Nol,-,2020,SUMEDANG,La Nina,-5.269,0.0
+Padi,utama,Nol,-,2020,INDRAMAYU,La Nina,-12.566,0.0
+Padi,utama,Nol,-,2020,SUBANG,La Nina,-10.338,0.0
+Padi,utama,Nol,-,2020,PURWAKARTA,La Nina,-7.336,0.0
+Padi,utama,Nol,-,2020,KARAWANG,La Nina,-5.182,0.0
+Padi,utama,Nol,-,2020,BEKASI,La Nina,-8.483,0.0
+Padi,utama,Nol,-,2020,BANDUNG BARAT,La Nina,-6.567,0.0
+Padi,utama,Nol,-,2020,PANGANDARAN,La Nina,-9.479,0.0
+Padi,utama,Nol,-,2020,KOTA BOGOR,La Nina,-18.143,0.0
+Padi,utama,Nol,-,2020,KOTA SUKABUMI,La Nina,-4.179,0.0
+Padi,utama,Nol,-,2020,KOTA BANDUNG,La Nina,-13.526,0.0
+Padi,utama,Nol,-,2020,KOTA CIREBON,La Nina,-11.641,0.0
+Padi,utama,Nol,-,2020,KOTA BEKASI,La Nina,-6.463,0.0
+Padi,utama,Nol,-,2020,KOTA DEPOK,La Nina,3.658,0.0
+Padi,utama,Nol,-,2020,KOTA CIMAHI,La Nina,-11.346,0.0
+Padi,utama,Nol,-,2020,KOTA TASIKMALAYA,La Nina,-19.249,0.0
+Padi,utama,Nol,-,2020,KOTA BANJAR,La Nina,-9.187,0.0
+Padi,utama,Rata-rata global,-,2020,BOGOR,La Nina,-13.34,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,SUKABUMI,La Nina,-7.708,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,CIANJUR,La Nina,-8.957,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,BANDUNG,La Nina,-12.219,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,GARUT,La Nina,-13.073,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,TASIKMALAYA,La Nina,-2.69,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,CIAMIS,La Nina,-9.831,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,KUNINGAN,La Nina,2.515,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,CIREBON,La Nina,-3.666,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,MAJALENGKA,La Nina,-6.802,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,SUMEDANG,La Nina,-5.269,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,INDRAMAYU,La Nina,-12.566,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,SUBANG,La Nina,-10.338,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,PURWAKARTA,La Nina,-7.336,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,KARAWANG,La Nina,-5.182,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,BEKASI,La Nina,-8.483,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,BANDUNG BARAT,La Nina,-6.567,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,PANGANDARAN,La Nina,-9.479,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,KOTA BOGOR,La Nina,-18.143,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,KOTA SUKABUMI,La Nina,-4.179,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,KOTA BANDUNG,La Nina,-13.526,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,KOTA CIREBON,La Nina,-11.641,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,KOTA BEKASI,La Nina,-6.463,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,KOTA DEPOK,La Nina,3.658,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,KOTA CIMAHI,La Nina,-11.346,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,KOTA TASIKMALAYA,La Nina,-19.249,0.3323518518518518
+Padi,utama,Rata-rata global,-,2020,KOTA BANJAR,La Nina,-9.187,0.3323518518518518
+Padi,utama,Rata-rata per wilayah,-,2020,BOGOR,La Nina,-13.34,0.18033333333333365
+Padi,utama,Rata-rata per wilayah,-,2020,SUKABUMI,La Nina,-7.708,0.16066666666666665
+Padi,utama,Rata-rata per wilayah,-,2020,CIANJUR,La Nina,-8.957,0.18666666666666676
+Padi,utama,Rata-rata per wilayah,-,2020,BANDUNG,La Nina,-12.219,0.34816666666666696
+Padi,utama,Rata-rata per wilayah,-,2020,GARUT,La Nina,-13.073,0.2626666666666665
+Padi,utama,Rata-rata per wilayah,-,2020,TASIKMALAYA,La Nina,-2.69,0.2041666666666666
+Padi,utama,Rata-rata per wilayah,-,2020,CIAMIS,La Nina,-9.831,0.12416666666666665
+Padi,utama,Rata-rata per wilayah,-,2020,KUNINGAN,La Nina,2.515,0.1393333333333334
+Padi,utama,Rata-rata per wilayah,-,2020,CIREBON,La Nina,-3.666,0.3561666666666663
+Padi,utama,Rata-rata per wilayah,-,2020,MAJALENGKA,La Nina,-6.802,0.30783333333333357
+Padi,utama,Rata-rata per wilayah,-,2020,SUMEDANG,La Nina,-5.269,0.18833333333333346
+Padi,utama,Rata-rata per wilayah,-,2020,INDRAMAYU,La Nina,-12.566,0.6053333333333337
+Padi,utama,Rata-rata per wilayah,-,2020,SUBANG,La Nina,-10.338,0.403
+Padi,utama,Rata-rata per wilayah,-,2020,PURWAKARTA,La Nina,-7.336,0.2641666666666668
+Padi,utama,Rata-rata per wilayah,-,2020,KARAWANG,La Nina,-5.182,0.41566666666666635
+Padi,utama,Rata-rata per wilayah,-,2020,BEKASI,La Nina,-8.483,0.7261666666666663
+Padi,utama,Rata-rata per wilayah,-,2020,BANDUNG BARAT,La Nina,-6.567,0.20700000000000007
+Padi,utama,Rata-rata per wilayah,-,2020,PANGANDARAN,La Nina,-9.479,0.44883333333333314
+Padi,utama,Rata-rata per wilayah,-,2020,KOTA BOGOR,La Nina,-18.143,0.2694999999999999
+Padi,utama,Rata-rata per wilayah,-,2020,KOTA SUKABUMI,La Nina,-4.179,0.4971666666666667
+Padi,utama,Rata-rata per wilayah,-,2020,KOTA BANDUNG,La Nina,-13.526,0.3361666666666663
+Padi,utama,Rata-rata per wilayah,-,2020,KOTA CIREBON,La Nina,-11.641,0.8458333333333335
+Padi,utama,Rata-rata per wilayah,-,2020,KOTA BEKASI,La Nina,-6.463,0.47783333333333305
+Padi,utama,Rata-rata per wilayah,-,2020,KOTA DEPOK,La Nina,3.658,0.20250000000000024
+Padi,utama,Rata-rata per wilayah,-,2020,KOTA CIMAHI,La Nina,-11.346,0.4998333333333334
+Padi,utama,Rata-rata per wilayah,-,2020,KOTA TASIKMALAYA,La Nina,-19.249,0.1496666666666666
+Padi,utama,Rata-rata per wilayah,-,2020,KOTA BANJAR,La Nina,-9.187,0.1663333333333333
+Padi,utama,Median per wilayah,-,2020,BOGOR,La Nina,-13.34,-0.3205
+Padi,utama,Median per wilayah,-,2020,SUKABUMI,La Nina,-7.708,-0.05299999999999999
+Padi,utama,Median per wilayah,-,2020,CIANJUR,La Nina,-8.957,-2.419
+Padi,utama,Median per wilayah,-,2020,BANDUNG,La Nina,-12.219,-3.3415
+Padi,utama,Median per wilayah,-,2020,GARUT,La Nina,-13.073,-1.024
+Padi,utama,Median per wilayah,-,2020,TASIKMALAYA,La Nina,-2.69,0.938
+Padi,utama,Median per wilayah,-,2020,CIAMIS,La Nina,-9.831,-1.8375
+Padi,utama,Median per wilayah,-,2020,KUNINGAN,La Nina,2.515,-1.0325000000000002
+Padi,utama,Median per wilayah,-,2020,CIREBON,La Nina,-3.666,-1.421
+Padi,utama,Median per wilayah,-,2020,MAJALENGKA,La Nina,-6.802,-2.328
+Padi,utama,Median per wilayah,-,2020,SUMEDANG,La Nina,-5.269,-1.0485
+Padi,utama,Median per wilayah,-,2020,INDRAMAYU,La Nina,-12.566,0.9460000000000001
+Padi,utama,Median per wilayah,-,2020,SUBANG,La Nina,-10.338,-2.737
+Padi,utama,Median per wilayah,-,2020,PURWAKARTA,La Nina,-7.336,-3.3825000000000003
+Padi,utama,Median per wilayah,-,2020,KARAWANG,La Nina,-5.182,-2.358
+Padi,utama,Median per wilayah,-,2020,BEKASI,La Nina,-8.483,-2.214
+Padi,utama,Median per wilayah,-,2020,BANDUNG BARAT,La Nina,-6.567,-0.536
+Padi,utama,Median per wilayah,-,2020,PANGANDARAN,La Nina,-9.479,-3.3955
+Padi,utama,Median per wilayah,-,2020,KOTA BOGOR,La Nina,-18.143,1.5425
+Padi,utama,Median per wilayah,-,2020,KOTA SUKABUMI,La Nina,-4.179,-2.3055
+Padi,utama,Median per wilayah,-,2020,KOTA BANDUNG,La Nina,-13.526,-1.3045
+Padi,utama,Median per wilayah,-,2020,KOTA CIREBON,La Nina,-11.641,0.7395
+Padi,utama,Median per wilayah,-,2020,KOTA BEKASI,La Nina,-6.463,-2.7975000000000003
+Padi,utama,Median per wilayah,-,2020,KOTA DEPOK,La Nina,3.658,0.5265
+Padi,utama,Median per wilayah,-,2020,KOTA CIMAHI,La Nina,-11.346,-1.4184999999999999
+Padi,utama,Median per wilayah,-,2020,KOTA TASIKMALAYA,La Nina,-19.249,-0.03849999999999998
+Padi,utama,Median per wilayah,-,2020,KOTA BANJAR,La Nina,-9.187,-0.15950000000000003
+Padi,utama,Ridge,ENSO saja,2020,BOGOR,La Nina,-13.34,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,SUKABUMI,La Nina,-7.708,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,CIANJUR,La Nina,-8.957,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,BANDUNG,La Nina,-12.219,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,GARUT,La Nina,-13.073,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,TASIKMALAYA,La Nina,-2.69,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,CIAMIS,La Nina,-9.831,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,KUNINGAN,La Nina,2.515,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,CIREBON,La Nina,-3.666,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,MAJALENGKA,La Nina,-6.802,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,SUMEDANG,La Nina,-5.269,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,INDRAMAYU,La Nina,-12.566,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,SUBANG,La Nina,-10.338,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,PURWAKARTA,La Nina,-7.336,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,KARAWANG,La Nina,-5.182,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,BEKASI,La Nina,-8.483,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,BANDUNG BARAT,La Nina,-6.567,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,PANGANDARAN,La Nina,-9.479,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,KOTA BOGOR,La Nina,-18.143,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,KOTA SUKABUMI,La Nina,-4.179,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,KOTA BANDUNG,La Nina,-13.526,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,KOTA CIREBON,La Nina,-11.641,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,KOTA BEKASI,La Nina,-6.463,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,KOTA DEPOK,La Nina,3.658,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,KOTA CIMAHI,La Nina,-11.346,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,KOTA TASIKMALAYA,La Nina,-19.249,0.1812952969012476
+Padi,utama,Ridge,ENSO saja,2020,KOTA BANJAR,La Nina,-9.187,0.1812952969012476
+Padi,utama,Ridge,Iklim lokal,2020,BOGOR,La Nina,-13.34,1.5069285047677523
+Padi,utama,Ridge,Iklim lokal,2020,SUKABUMI,La Nina,-7.708,1.2187424869019723
+Padi,utama,Ridge,Iklim lokal,2020,CIANJUR,La Nina,-8.957,1.4652056940167069
+Padi,utama,Ridge,Iklim lokal,2020,BANDUNG,La Nina,-12.219,1.8719194642508397
+Padi,utama,Ridge,Iklim lokal,2020,GARUT,La Nina,-13.073,2.028417398819242
+Padi,utama,Ridge,Iklim lokal,2020,TASIKMALAYA,La Nina,-2.69,1.74948950034381
+Padi,utama,Ridge,Iklim lokal,2020,CIAMIS,La Nina,-9.831,1.7088289390880522
+Padi,utama,Ridge,Iklim lokal,2020,KUNINGAN,La Nina,2.515,2.388234135048285
+Padi,utama,Ridge,Iklim lokal,2020,CIREBON,La Nina,-3.666,2.406749145602384
+Padi,utama,Ridge,Iklim lokal,2020,MAJALENGKA,La Nina,-6.802,2.3548950674841023
+Padi,utama,Ridge,Iklim lokal,2020,SUMEDANG,La Nina,-5.269,2.241483166305849
+Padi,utama,Ridge,Iklim lokal,2020,INDRAMAYU,La Nina,-12.566,2.556068106255341
+Padi,utama,Ridge,Iklim lokal,2020,SUBANG,La Nina,-10.338,2.4460408089405696
+Padi,utama,Ridge,Iklim lokal,2020,PURWAKARTA,La Nina,-7.336,2.245462939921088
+Padi,utama,Ridge,Iklim lokal,2020,KARAWANG,La Nina,-5.182,2.374167269401505
+Padi,utama,Ridge,Iklim lokal,2020,BEKASI,La Nina,-8.483,2.2900342751734426
+Padi,utama,Ridge,Iklim lokal,2020,BANDUNG BARAT,La Nina,-6.567,1.7121695140544473
+Padi,utama,Ridge,Iklim lokal,2020,PANGANDARAN,La Nina,-9.479,2.0362721444565084
+Padi,utama,Ridge,Iklim lokal,2020,KOTA BOGOR,La Nina,-18.143,1.3682843541226761
+Padi,utama,Ridge,Iklim lokal,2020,KOTA SUKABUMI,La Nina,-4.179,1.3055863359387163
+Padi,utama,Ridge,Iklim lokal,2020,KOTA BANDUNG,La Nina,-13.526,1.7781825493796628
+Padi,utama,Ridge,Iklim lokal,2020,KOTA CIREBON,La Nina,-11.641,2.4360337787697346
+Padi,utama,Ridge,Iklim lokal,2020,KOTA BEKASI,La Nina,-6.463,2.3460511369026977
+Padi,utama,Ridge,Iklim lokal,2020,KOTA DEPOK,La Nina,3.658,1.8692439813041308
+Padi,utama,Ridge,Iklim lokal,2020,KOTA CIMAHI,La Nina,-11.346,1.6617183048339106
+Padi,utama,Ridge,Iklim lokal,2020,KOTA TASIKMALAYA,La Nina,-19.249,1.5374800629263259
+Padi,utama,Ridge,Iklim lokal,2020,KOTA BANJAR,La Nina,-9.187,1.7649228376622235
+Padi,utama,Ridge,Iklim+ENSO,2020,BOGOR,La Nina,-13.34,0.7256952225297699
+Padi,utama,Ridge,Iklim+ENSO,2020,SUKABUMI,La Nina,-7.708,0.5662804335144903
+Padi,utama,Ridge,Iklim+ENSO,2020,CIANJUR,La Nina,-8.957,0.6909307172483132
+Padi,utama,Ridge,Iklim+ENSO,2020,BANDUNG,La Nina,-12.219,0.8960386204655912
+Padi,utama,Ridge,Iklim+ENSO,2020,GARUT,La Nina,-13.073,0.9805292983149649
+Padi,utama,Ridge,Iklim+ENSO,2020,TASIKMALAYA,La Nina,-2.69,0.8792233781273706
+Padi,utama,Ridge,Iklim+ENSO,2020,CIAMIS,La Nina,-9.831,0.795668984302697
+Padi,utama,Ridge,Iklim+ENSO,2020,KUNINGAN,La Nina,2.515,1.0314411499063645
+Padi,utama,Ridge,Iklim+ENSO,2020,CIREBON,La Nina,-3.666,1.0862033982841846
+Padi,utama,Ridge,Iklim+ENSO,2020,MAJALENGKA,La Nina,-6.802,1.0590463151175846
+Padi,utama,Ridge,Iklim+ENSO,2020,SUMEDANG,La Nina,-5.269,1.038078430683857
+Padi,utama,Ridge,Iklim+ENSO,2020,INDRAMAYU,La Nina,-12.566,1.2189160421301568
+Padi,utama,Ridge,Iklim+ENSO,2020,SUBANG,La Nina,-10.338,1.1561131363495736
+Padi,utama,Ridge,Iklim+ENSO,2020,PURWAKARTA,La Nina,-7.336,1.0389267379657012
+Padi,utama,Ridge,Iklim+ENSO,2020,KARAWANG,La Nina,-5.182,1.1233848584917994
+Padi,utama,Ridge,Iklim+ENSO,2020,BEKASI,La Nina,-8.483,1.1007428747169243
+Padi,utama,Ridge,Iklim+ENSO,2020,BANDUNG BARAT,La Nina,-6.567,0.8099516245883218
+Padi,utama,Ridge,Iklim+ENSO,2020,PANGANDARAN,La Nina,-9.479,0.9971800336721572
+Padi,utama,Ridge,Iklim+ENSO,2020,KOTA BOGOR,La Nina,-18.143,0.6718604955456231
+Padi,utama,Ridge,Iklim+ENSO,2020,KOTA SUKABUMI,La Nina,-4.179,0.5804093574581515
+Padi,utama,Ridge,Iklim+ENSO,2020,KOTA BANDUNG,La Nina,-13.526,0.887452262443114
+Padi,utama,Ridge,Iklim+ENSO,2020,KOTA CIREBON,La Nina,-11.641,1.0967303308917737
+Padi,utama,Ridge,Iklim+ENSO,2020,KOTA BEKASI,La Nina,-6.463,1.111607080963352
+Padi,utama,Ridge,Iklim+ENSO,2020,KOTA DEPOK,La Nina,3.658,0.8870551484031435
+Padi,utama,Ridge,Iklim+ENSO,2020,KOTA CIMAHI,La Nina,-11.346,0.7858493184370675
+Padi,utama,Ridge,Iklim+ENSO,2020,KOTA TASIKMALAYA,La Nina,-19.249,0.7814075573101849
+Padi,utama,Ridge,Iklim+ENSO,2020,KOTA BANJAR,La Nina,-9.187,0.8145980084560068
+Padi,utama,Panel FE,ENSO saja,2020,BOGOR,La Nina,-13.34,-1.2852795239092065
+Padi,utama,Panel FE,ENSO saja,2020,SUKABUMI,La Nina,-7.708,-1.3049461905758735
+Padi,utama,Panel FE,ENSO saja,2020,CIANJUR,La Nina,-8.957,-1.2789461905758734
+Padi,utama,Panel FE,ENSO saja,2020,BANDUNG,La Nina,-12.219,-1.1174461905758732
+Padi,utama,Panel FE,ENSO saja,2020,GARUT,La Nina,-13.073,-1.2029461905758736
+Padi,utama,Panel FE,ENSO saja,2020,TASIKMALAYA,La Nina,-2.69,-1.2614461905758736
+Padi,utama,Panel FE,ENSO saja,2020,CIAMIS,La Nina,-9.831,-1.3414461905758737
+Padi,utama,Panel FE,ENSO saja,2020,KUNINGAN,La Nina,2.515,-1.326279523909207
+Padi,utama,Panel FE,ENSO saja,2020,CIREBON,La Nina,-3.666,-1.109446190575874
+Padi,utama,Panel FE,ENSO saja,2020,MAJALENGKA,La Nina,-6.802,-1.1577795239092066
+Padi,utama,Panel FE,ENSO saja,2020,SUMEDANG,La Nina,-5.269,-1.2772795239092067
+Padi,utama,Panel FE,ENSO saja,2020,INDRAMAYU,La Nina,-12.566,-0.8602795239092065
+Padi,utama,Panel FE,ENSO saja,2020,SUBANG,La Nina,-10.338,-1.0626128572425402
+Padi,utama,Panel FE,ENSO saja,2020,PURWAKARTA,La Nina,-7.336,-1.2014461905758733
+Padi,utama,Panel FE,ENSO saja,2020,KARAWANG,La Nina,-5.182,-1.0499461905758738
+Padi,utama,Panel FE,ENSO saja,2020,BEKASI,La Nina,-8.483,-0.7394461905758739
+Padi,utama,Panel FE,ENSO saja,2020,BANDUNG BARAT,La Nina,-6.567,-1.2586128572425401
+Padi,utama,Panel FE,ENSO saja,2020,PANGANDARAN,La Nina,-9.479,-1.016779523909207
+Padi,utama,Panel FE,ENSO saja,2020,KOTA BOGOR,La Nina,-18.143,-1.1961128572425404
+Padi,utama,Panel FE,ENSO saja,2020,KOTA SUKABUMI,La Nina,-4.179,-0.9684461905758734
+Padi,utama,Panel FE,ENSO saja,2020,KOTA BANDUNG,La Nina,-13.526,-1.129446190575874
+Padi,utama,Panel FE,ENSO saja,2020,KOTA CIREBON,La Nina,-11.641,-0.6197795239092067
+Padi,utama,Panel FE,ENSO saja,2020,KOTA BEKASI,La Nina,-6.463,-0.9877795239092071
+Padi,utama,Panel FE,ENSO saja,2020,KOTA DEPOK,La Nina,3.658,-1.26311285724254
+Padi,utama,Panel FE,ENSO saja,2020,KOTA CIMAHI,La Nina,-11.346,-0.9657795239092068
+Padi,utama,Panel FE,ENSO saja,2020,KOTA TASIKMALAYA,La Nina,-19.249,-1.3159461905758736
+Padi,utama,Panel FE,ENSO saja,2020,KOTA BANJAR,La Nina,-9.187,-1.299279523909207
+Padi,utama,Panel FE,Iklim lokal,2020,BOGOR,La Nina,-13.34,1.19694378387932
+Padi,utama,Panel FE,Iklim lokal,2020,SUKABUMI,La Nina,-7.708,3.9736610015485576
+Padi,utama,Panel FE,Iklim lokal,2020,CIANJUR,La Nina,-8.957,2.8995328615754845
+Padi,utama,Panel FE,Iklim lokal,2020,BANDUNG,La Nina,-12.219,2.867544413047294
+Padi,utama,Panel FE,Iklim lokal,2020,GARUT,La Nina,-13.073,2.5343213140302105
+Padi,utama,Panel FE,Iklim lokal,2020,TASIKMALAYA,La Nina,-2.69,0.7210841460596429
+Padi,utama,Panel FE,Iklim lokal,2020,CIAMIS,La Nina,-9.831,4.012076810934304
+Padi,utama,Panel FE,Iklim lokal,2020,KUNINGAN,La Nina,2.515,5.803758118819997
+Padi,utama,Panel FE,Iklim lokal,2020,CIREBON,La Nina,-3.666,4.089258447275695
+Padi,utama,Panel FE,Iklim lokal,2020,MAJALENGKA,La Nina,-6.802,4.650690358722611
+Padi,utama,Panel FE,Iklim lokal,2020,SUMEDANG,La Nina,-5.269,3.4673260649235305
+Padi,utama,Panel FE,Iklim lokal,2020,INDRAMAYU,La Nina,-12.566,1.8149059699852148
+Padi,utama,Panel FE,Iklim lokal,2020,SUBANG,La Nina,-10.338,2.3597548052148327
+Padi,utama,Panel FE,Iklim lokal,2020,PURWAKARTA,La Nina,-7.336,3.119544558209134
+Padi,utama,Panel FE,Iklim lokal,2020,KARAWANG,La Nina,-5.182,1.8658578674059256
+Padi,utama,Panel FE,Iklim lokal,2020,BEKASI,La Nina,-8.483,1.0653287106642755
+Padi,utama,Panel FE,Iklim lokal,2020,BANDUNG BARAT,La Nina,-6.567,2.788013433653134
+Padi,utama,Panel FE,Iklim lokal,2020,PANGANDARAN,La Nina,-9.479,5.687003410391162
+Padi,utama,Panel FE,Iklim lokal,2020,KOTA BOGOR,La Nina,-18.143,0.8685660740540584
+Padi,utama,Panel FE,Iklim lokal,2020,KOTA SUKABUMI,La Nina,-4.179,4.810063525411448
+Padi,utama,Panel FE,Iklim lokal,2020,KOTA BANDUNG,La Nina,-13.526,1.9092940183378682
+Padi,utama,Panel FE,Iklim lokal,2020,KOTA CIREBON,La Nina,-11.641,4.38421445111957
+Padi,utama,Panel FE,Iklim lokal,2020,KOTA BEKASI,La Nina,-6.463,2.13984025663712
+Padi,utama,Panel FE,Iklim lokal,2020,KOTA DEPOK,La Nina,3.658,2.825933400505168
+Padi,utama,Panel FE,Iklim lokal,2020,KOTA CIMAHI,La Nina,-11.346,2.9495265309791363
+Padi,utama,Panel FE,Iklim lokal,2020,KOTA TASIKMALAYA,La Nina,-19.249,0.5861677641850722
+Padi,utama,Panel FE,Iklim lokal,2020,KOTA BANJAR,La Nina,-9.187,4.009518488545173
+Padi,utama,Panel FE,Iklim+ENSO,2020,BOGOR,La Nina,-13.34,11.39886669244542
+Padi,utama,Panel FE,Iklim+ENSO,2020,SUKABUMI,La Nina,-7.708,13.509121865774352
+Padi,utama,Panel FE,Iklim+ENSO,2020,CIANJUR,La Nina,-8.957,12.888319194418107
+Padi,utama,Panel FE,Iklim+ENSO,2020,BANDUNG,La Nina,-12.219,13.061986867396438
+Padi,utama,Panel FE,Iklim+ENSO,2020,GARUT,La Nina,-13.073,14.008260321215039
+Padi,utama,Panel FE,Iklim+ENSO,2020,TASIKMALAYA,La Nina,-2.69,12.686220253193248
+Padi,utama,Panel FE,Iklim+ENSO,2020,CIAMIS,La Nina,-9.831,13.769897891402476
+Padi,utama,Panel FE,Iklim+ENSO,2020,KUNINGAN,La Nina,2.515,14.960544211127644
+Padi,utama,Panel FE,Iklim+ENSO,2020,CIREBON,La Nina,-3.666,14.237061588496182
+Padi,utama,Panel FE,Iklim+ENSO,2020,MAJALENGKA,La Nina,-6.802,14.148237991211976
+Padi,utama,Panel FE,Iklim+ENSO,2020,SUMEDANG,La Nina,-5.269,13.18090429541683
+Padi,utama,Panel FE,Iklim+ENSO,2020,INDRAMAYU,La Nina,-12.566,13.66884047026297
+Padi,utama,Panel FE,Iklim+ENSO,2020,SUBANG,La Nina,-10.338,13.663612204897623
+Padi,utama,Panel FE,Iklim+ENSO,2020,PURWAKARTA,La Nina,-7.336,13.728095010028476
+Padi,utama,Panel FE,Iklim+ENSO,2020,KARAWANG,La Nina,-5.182,13.471786947320773
+Padi,utama,Panel FE,Iklim+ENSO,2020,BEKASI,La Nina,-8.483,13.5665322824229
+Padi,utama,Panel FE,Iklim+ENSO,2020,BANDUNG BARAT,La Nina,-6.567,12.794319354941177
+Padi,utama,Panel FE,Iklim+ENSO,2020,PANGANDARAN,La Nina,-9.479,19.51351643278196
+Padi,utama,Panel FE,Iklim+ENSO,2020,KOTA BOGOR,La Nina,-18.143,10.737823176014267
+Padi,utama,Panel FE,Iklim+ENSO,2020,KOTA SUKABUMI,La Nina,-4.179,12.45598018377005
+Padi,utama,Panel FE,Iklim+ENSO,2020,KOTA BANDUNG,La Nina,-13.526,12.04870807486721
+Padi,utama,Panel FE,Iklim+ENSO,2020,KOTA CIREBON,La Nina,-11.641,14.707216797759427
+Padi,utama,Panel FE,Iklim+ENSO,2020,KOTA BEKASI,La Nina,-6.463,14.731653404755612
+Padi,utama,Panel FE,Iklim+ENSO,2020,KOTA DEPOK,La Nina,3.658,13.749095457682365
+Padi,utama,Panel FE,Iklim+ENSO,2020,KOTA CIMAHI,La Nina,-11.346,12.917175829944169
+Padi,utama,Panel FE,Iklim+ENSO,2020,KOTA TASIKMALAYA,La Nina,-19.249,11.567795061397602
+Padi,utama,Panel FE,Iklim+ENSO,2020,KOTA BANJAR,La Nina,-9.187,13.902390477304905
+Padi,utama,Bayes FE,ENSO saja,2020,BOGOR,La Nina,-13.34,-1.0251781252540206
+Padi,utama,Bayes FE,ENSO saja,2020,SUKABUMI,La Nina,-7.708,-1.0448447919206876
+Padi,utama,Bayes FE,ENSO saja,2020,CIANJUR,La Nina,-8.957,-1.0188447919206876
+Padi,utama,Bayes FE,ENSO saja,2020,BANDUNG,La Nina,-12.219,-0.8573447919206874
+Padi,utama,Bayes FE,ENSO saja,2020,GARUT,La Nina,-13.073,-0.9428447919206878
+Padi,utama,Bayes FE,ENSO saja,2020,TASIKMALAYA,La Nina,-2.69,-1.0013447919206877
+Padi,utama,Bayes FE,ENSO saja,2020,CIAMIS,La Nina,-9.831,-1.0813447919206878
+Padi,utama,Bayes FE,ENSO saja,2020,KUNINGAN,La Nina,2.515,-1.066178125254021
+Padi,utama,Bayes FE,ENSO saja,2020,CIREBON,La Nina,-3.666,-0.849344791920688
+Padi,utama,Bayes FE,ENSO saja,2020,MAJALENGKA,La Nina,-6.802,-0.8976781252540207
+Padi,utama,Bayes FE,ENSO saja,2020,SUMEDANG,La Nina,-5.269,-1.0171781252540208
+Padi,utama,Bayes FE,ENSO saja,2020,INDRAMAYU,La Nina,-12.566,-0.6001781252540206
+Padi,utama,Bayes FE,ENSO saja,2020,SUBANG,La Nina,-10.338,-0.8025114585873543
+Padi,utama,Bayes FE,ENSO saja,2020,PURWAKARTA,La Nina,-7.336,-0.9413447919206874
+Padi,utama,Bayes FE,ENSO saja,2020,KARAWANG,La Nina,-5.182,-0.7898447919206879
+Padi,utama,Bayes FE,ENSO saja,2020,BEKASI,La Nina,-8.483,-0.479344791920688
+Padi,utama,Bayes FE,ENSO saja,2020,BANDUNG BARAT,La Nina,-6.567,-0.9985114585873542
+Padi,utama,Bayes FE,ENSO saja,2020,PANGANDARAN,La Nina,-9.479,-0.7566781252540211
+Padi,utama,Bayes FE,ENSO saja,2020,KOTA BOGOR,La Nina,-18.143,-0.9360114585873545
+Padi,utama,Bayes FE,ENSO saja,2020,KOTA SUKABUMI,La Nina,-4.179,-0.7083447919206876
+Padi,utama,Bayes FE,ENSO saja,2020,KOTA BANDUNG,La Nina,-13.526,-0.869344791920688
+Padi,utama,Bayes FE,ENSO saja,2020,KOTA CIREBON,La Nina,-11.641,-0.35967812525402076
+Padi,utama,Bayes FE,ENSO saja,2020,KOTA BEKASI,La Nina,-6.463,-0.7276781252540212
+Padi,utama,Bayes FE,ENSO saja,2020,KOTA DEPOK,La Nina,3.658,-1.0030114585873542
+Padi,utama,Bayes FE,ENSO saja,2020,KOTA CIMAHI,La Nina,-11.346,-0.705678125254021
+Padi,utama,Bayes FE,ENSO saja,2020,KOTA TASIKMALAYA,La Nina,-19.249,-1.0558447919206877
+Padi,utama,Bayes FE,ENSO saja,2020,KOTA BANJAR,La Nina,-9.187,-1.039178125254021
+Padi,utama,Bayes FE,Iklim lokal,2020,BOGOR,La Nina,-13.34,1.062213640431586
+Padi,utama,Bayes FE,Iklim lokal,2020,SUKABUMI,La Nina,-7.708,3.1266999577769052
+Padi,utama,Bayes FE,Iklim lokal,2020,CIANJUR,La Nina,-8.957,2.684700052609716
+Padi,utama,Bayes FE,Iklim lokal,2020,BANDUNG,La Nina,-12.219,3.424036739918776
+Padi,utama,Bayes FE,Iklim lokal,2020,GARUT,La Nina,-13.073,3.187257466557512
+Padi,utama,Bayes FE,Iklim lokal,2020,TASIKMALAYA,La Nina,-2.69,1.0705541317742346
+Padi,utama,Bayes FE,Iklim lokal,2020,CIAMIS,La Nina,-9.831,4.050789335645992
+Padi,utama,Bayes FE,Iklim lokal,2020,KUNINGAN,La Nina,2.515,6.152830874646144
+Padi,utama,Bayes FE,Iklim lokal,2020,CIREBON,La Nina,-3.666,4.6540728118208
+Padi,utama,Bayes FE,Iklim lokal,2020,MAJALENGKA,La Nina,-6.802,5.14971783084232
+Padi,utama,Bayes FE,Iklim lokal,2020,SUMEDANG,La Nina,-5.269,4.200985875324849
+Padi,utama,Bayes FE,Iklim lokal,2020,INDRAMAYU,La Nina,-12.566,2.5889679333058386
+Padi,utama,Bayes FE,Iklim lokal,2020,SUBANG,La Nina,-10.338,2.8721408784621194
+Padi,utama,Bayes FE,Iklim lokal,2020,PURWAKARTA,La Nina,-7.336,3.4006449783726818
+Padi,utama,Bayes FE,Iklim lokal,2020,KARAWANG,La Nina,-5.182,2.4481420161682252
+Padi,utama,Bayes FE,Iklim lokal,2020,BEKASI,La Nina,-8.483,1.5347409926006033
+Padi,utama,Bayes FE,Iklim lokal,2020,BANDUNG BARAT,La Nina,-6.567,2.4974839889216343
+Padi,utama,Bayes FE,Iklim lokal,2020,PANGANDARAN,La Nina,-9.479,4.20401751212825
+Padi,utama,Bayes FE,Iklim lokal,2020,KOTA BOGOR,La Nina,-18.143,0.4917576425051849
+Padi,utama,Bayes FE,Iklim lokal,2020,KOTA SUKABUMI,La Nina,-4.179,4.588392843194429
+Padi,utama,Bayes FE,Iklim lokal,2020,KOTA BANDUNG,La Nina,-13.526,2.3870842891269604
+Padi,utama,Bayes FE,Iklim lokal,2020,KOTA CIREBON,La Nina,-11.641,4.90134457903302
+Padi,utama,Bayes FE,Iklim lokal,2020,KOTA BEKASI,La Nina,-6.463,2.16808006858055
+Padi,utama,Bayes FE,Iklim lokal,2020,KOTA DEPOK,La Nina,3.658,2.6748069369709335
+Padi,utama,Bayes FE,Iklim lokal,2020,KOTA CIMAHI,La Nina,-11.346,2.602882593878347
+Padi,utama,Bayes FE,Iklim lokal,2020,KOTA TASIKMALAYA,La Nina,-19.249,0.905891689105669
+Padi,utama,Bayes FE,Iklim lokal,2020,KOTA BANJAR,La Nina,-9.187,4.181230957086025
+Padi,utama,Bayes FE,Iklim+ENSO,2020,BOGOR,La Nina,-13.34,10.16686503301984
+Padi,utama,Bayes FE,Iklim+ENSO,2020,SUKABUMI,La Nina,-7.708,11.765491669938223
+Padi,utama,Bayes FE,Iklim+ENSO,2020,CIANJUR,La Nina,-8.957,11.61903646243326
+Padi,utama,Bayes FE,Iklim+ENSO,2020,BANDUNG,La Nina,-12.219,12.45500388954161
+Padi,utama,Bayes FE,Iklim+ENSO,2020,GARUT,La Nina,-13.073,13.279396753526747
+Padi,utama,Bayes FE,Iklim+ENSO,2020,TASIKMALAYA,La Nina,-2.69,11.528880756608537
+Padi,utama,Bayes FE,Iklim+ENSO,2020,CIAMIS,La Nina,-9.831,12.653426762492998
+Padi,utama,Bayes FE,Iklim+ENSO,2020,KUNINGAN,La Nina,2.515,14.323902039826635
+Padi,utama,Bayes FE,Iklim+ENSO,2020,CIREBON,La Nina,-3.666,13.720715394178676
+Padi,utama,Bayes FE,Iklim+ENSO,2020,MAJALENGKA,La Nina,-6.802,13.640869154081255
+Padi,utama,Bayes FE,Iklim+ENSO,2020,SUMEDANG,La Nina,-5.269,12.850020380280434
+Padi,utama,Bayes FE,Iklim+ENSO,2020,INDRAMAYU,La Nina,-12.566,13.163926796281492
+Padi,utama,Bayes FE,Iklim+ENSO,2020,SUBANG,La Nina,-10.338,12.981794794206683
+Padi,utama,Bayes FE,Iklim+ENSO,2020,PURWAKARTA,La Nina,-7.336,12.893357115528316
+Padi,utama,Bayes FE,Iklim+ENSO,2020,KARAWANG,La Nina,-5.182,12.759455631392502
+Padi,utama,Bayes FE,Iklim+ENSO,2020,BEKASI,La Nina,-8.483,12.604016268534286
+Padi,utama,Bayes FE,Iklim+ENSO,2020,BANDUNG BARAT,La Nina,-6.567,11.465765972333443
+Padi,utama,Bayes FE,Iklim+ENSO,2020,PANGANDARAN,La Nina,-9.479,16.589236717487637
+Padi,utama,Bayes FE,Iklim+ENSO,2020,KOTA BOGOR,La Nina,-18.143,9.33700509506958
+Padi,utama,Bayes FE,Iklim+ENSO,2020,KOTA SUKABUMI,La Nina,-4.179,11.503007067936347
+Padi,utama,Bayes FE,Iklim+ENSO,2020,KOTA BANDUNG,La Nina,-13.526,11.41025289405745
+Padi,utama,Bayes FE,Iklim+ENSO,2020,KOTA CIREBON,La Nina,-11.641,14.108698525351757
+Padi,utama,Bayes FE,Iklim+ENSO,2020,KOTA BEKASI,La Nina,-6.463,13.403979061106153
+Padi,utama,Bayes FE,Iklim+ENSO,2020,KOTA DEPOK,La Nina,3.658,12.483897953708324
+Padi,utama,Bayes FE,Iklim+ENSO,2020,KOTA CIMAHI,La Nina,-11.346,11.529473840087222
+Padi,utama,Bayes FE,Iklim+ENSO,2020,KOTA TASIKMALAYA,La Nina,-19.249,10.481975476906737
+Padi,utama,Bayes FE,Iklim+ENSO,2020,KOTA BANJAR,La Nina,-9.187,12.88839625057383
+Padi,utama,Nol,-,2025,BOGOR,Netral,12.54,0.0
+Padi,utama,Nol,-,2025,SUKABUMI,Netral,7.67,0.0
+Padi,utama,Nol,-,2025,CIANJUR,Netral,1.837,0.0
+Padi,utama,Nol,-,2025,BANDUNG,Netral,-0.973,0.0
+Padi,utama,Nol,-,2025,GARUT,Netral,9.15,0.0
+Padi,utama,Nol,-,2025,TASIKMALAYA,Netral,-2.391,0.0
+Padi,utama,Nol,-,2025,CIAMIS,Netral,4.244,0.0
+Padi,utama,Nol,-,2025,KUNINGAN,Netral,-20.395,0.0
+Padi,utama,Nol,-,2025,CIREBON,Netral,-6.419,0.0
+Padi,utama,Nol,-,2025,MAJALENGKA,Netral,-13.616,0.0
+Padi,utama,Nol,-,2025,SUMEDANG,Netral,-2.951,0.0
+Padi,utama,Nol,-,2025,INDRAMAYU,Netral,8.618,0.0
+Padi,utama,Nol,-,2025,SUBANG,Netral,-5.541,0.0
+Padi,utama,Nol,-,2025,PURWAKARTA,Netral,-5.932,0.0
+Padi,utama,Nol,-,2025,KARAWANG,Netral,-5.895,0.0
+Padi,utama,Nol,-,2025,BEKASI,Netral,-8.867,0.0
+Padi,utama,Nol,-,2025,BANDUNG BARAT,Netral,-1.224,0.0
+Padi,utama,Nol,-,2025,PANGANDARAN,Netral,-14.553,0.0
+Padi,utama,Nol,-,2025,KOTA BOGOR,Netral,32.357,0.0
+Padi,utama,Nol,-,2025,KOTA SUKABUMI,Netral,-10.377,0.0
+Padi,utama,Nol,-,2025,KOTA BANDUNG,Netral,2.55,0.0
+Padi,utama,Nol,-,2025,KOTA CIREBON,Netral,14.049,0.0
+Padi,utama,Nol,-,2025,KOTA BEKASI,Netral,-14.021,0.0
+Padi,utama,Nol,-,2025,KOTA DEPOK,Netral,-7.689,0.0
+Padi,utama,Nol,-,2025,KOTA CIMAHI,Netral,11.722,0.0
+Padi,utama,Nol,-,2025,KOTA TASIKMALAYA,Netral,25.663,0.0
+Padi,utama,Nol,-,2025,KOTA BANJAR,Netral,7.227,0.0
+Padi,utama,Rata-rata global,-,2025,BOGOR,Netral,12.54,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,SUKABUMI,Netral,7.67,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,CIANJUR,Netral,1.837,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,BANDUNG,Netral,-0.973,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,GARUT,Netral,9.15,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,TASIKMALAYA,Netral,-2.391,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,CIAMIS,Netral,4.244,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,KUNINGAN,Netral,-20.395,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,CIREBON,Netral,-6.419,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,MAJALENGKA,Netral,-13.616,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,SUMEDANG,Netral,-2.951,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,INDRAMAYU,Netral,8.618,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,SUBANG,Netral,-5.541,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,PURWAKARTA,Netral,-5.932,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,KARAWANG,Netral,-5.895,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,BEKASI,Netral,-8.867,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,BANDUNG BARAT,Netral,-1.224,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,PANGANDARAN,Netral,-14.553,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,KOTA BOGOR,Netral,32.357,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,KOTA SUKABUMI,Netral,-10.377,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,KOTA BANDUNG,Netral,2.55,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,KOTA CIREBON,Netral,14.049,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,KOTA BEKASI,Netral,-14.021,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,KOTA DEPOK,Netral,-7.689,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,KOTA CIMAHI,Netral,11.722,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,KOTA TASIKMALAYA,Netral,25.663,0.38721604938271603
+Padi,utama,Rata-rata global,-,2025,KOTA BANJAR,Netral,7.227,0.38721604938271603
+Padi,utama,Rata-rata per wilayah,-,2025,BOGOR,Netral,12.54,0.30100000000000016
+Padi,utama,Rata-rata per wilayah,-,2025,SUKABUMI,Netral,7.67,0.19800000000000026
+Padi,utama,Rata-rata per wilayah,-,2025,CIANJUR,Netral,1.837,0.24866666666666667
+Padi,utama,Rata-rata per wilayah,-,2025,BANDUNG,Netral,-0.973,0.4676666666666671
+Padi,utama,Rata-rata per wilayah,-,2025,GARUT,Netral,9.15,0.39016666666666683
+Padi,utama,Rata-rata per wilayah,-,2025,TASIKMALAYA,Netral,-2.391,0.20800000000000005
+Padi,utama,Rata-rata per wilayah,-,2025,CIAMIS,Netral,4.244,0.19633333333333347
+Padi,utama,Rata-rata per wilayah,-,2025,KUNINGAN,Netral,-20.395,0.04299999999999985
+Padi,utama,Rata-rata per wilayah,-,2025,CIREBON,Netral,-6.419,0.35583333333333417
+Padi,utama,Rata-rata per wilayah,-,2025,MAJALENGKA,Netral,-13.616,0.2961666666666665
+Padi,utama,Rata-rata per wilayah,-,2025,SUMEDANG,Netral,-2.951,0.20700000000000016
+Padi,utama,Rata-rata per wilayah,-,2025,INDRAMAYU,Netral,8.618,0.7306666666666667
+Padi,utama,Rata-rata per wilayah,-,2025,SUBANG,Netral,-5.541,0.47866666666666663
+Padi,utama,Rata-rata per wilayah,-,2025,PURWAKARTA,Netral,-5.932,0.296
+Padi,utama,Rata-rata per wilayah,-,2025,KARAWANG,Netral,-5.895,0.42716666666666675
+Padi,utama,Rata-rata per wilayah,-,2025,BEKASI,Netral,-8.867,0.7609999999999998
+Padi,utama,Rata-rata per wilayah,-,2025,BANDUNG BARAT,Netral,-1.224,0.23933333333333331
+Padi,utama,Rata-rata per wilayah,-,2025,PANGANDARAN,Netral,-14.553,0.4621666666666666
+Padi,utama,Rata-rata per wilayah,-,2025,KOTA BOGOR,Netral,32.357,0.4128333333333331
+Padi,utama,Rata-rata per wilayah,-,2025,KOTA SUKABUMI,Netral,-10.377,0.4823333333333332
+Padi,utama,Rata-rata per wilayah,-,2025,KOTA BANDUNG,Netral,2.55,0.4833333333333331
+Padi,utama,Rata-rata per wilayah,-,2025,KOTA CIREBON,Netral,14.049,0.9306666666666663
+Padi,utama,Rata-rata per wilayah,-,2025,KOTA BEKASI,Netral,-14.021,0.4568333333333336
+Padi,utama,Rata-rata per wilayah,-,2025,KOTA DEPOK,Netral,-7.689,0.19616666666666638
+Padi,utama,Rata-rata per wilayah,-,2025,KOTA CIMAHI,Netral,11.722,0.5865000000000004
+Padi,utama,Rata-rata per wilayah,-,2025,KOTA TASIKMALAYA,Netral,25.663,0.37466666666666654
+Padi,utama,Rata-rata per wilayah,-,2025,KOTA BANJAR,Netral,7.227,0.2246666666666668
+Padi,utama,Median per wilayah,-,2025,BOGOR,Netral,12.54,-0.3555
+Padi,utama,Median per wilayah,-,2025,SUKABUMI,Netral,7.67,0.191
+Padi,utama,Median per wilayah,-,2025,CIANJUR,Netral,1.837,-2.527
+Padi,utama,Median per wilayah,-,2025,BANDUNG,Netral,-0.973,-2.1784999999999997
+Padi,utama,Median per wilayah,-,2025,GARUT,Netral,9.15,-1.3275000000000001
+Padi,utama,Median per wilayah,-,2025,TASIKMALAYA,Netral,-2.391,0.49849999999999994
+Padi,utama,Median per wilayah,-,2025,CIAMIS,Netral,4.244,-2.1109999999999998
+Padi,utama,Median per wilayah,-,2025,KUNINGAN,Netral,-20.395,-0.461
+Padi,utama,Median per wilayah,-,2025,CIREBON,Netral,-6.419,-1.7614999999999998
+Padi,utama,Median per wilayah,-,2025,MAJALENGKA,Netral,-13.616,-0.8560000000000001
+Padi,utama,Median per wilayah,-,2025,SUMEDANG,Netral,-2.951,-0.259
+Padi,utama,Median per wilayah,-,2025,INDRAMAYU,Netral,8.618,-0.16249999999999964
+Padi,utama,Median per wilayah,-,2025,SUBANG,Netral,-5.541,-1.0405
+Padi,utama,Median per wilayah,-,2025,PURWAKARTA,Netral,-5.932,-2.762
+Padi,utama,Median per wilayah,-,2025,KARAWANG,Netral,-5.895,-3.3445
+Padi,utama,Median per wilayah,-,2025,BEKASI,Netral,-8.867,-3.1255
+Padi,utama,Median per wilayah,-,2025,BANDUNG BARAT,Netral,-1.224,-0.67
+Padi,utama,Median per wilayah,-,2025,PANGANDARAN,Netral,-14.553,-2.763
+Padi,utama,Median per wilayah,-,2025,KOTA BOGOR,Netral,32.357,-1.5979999999999999
+Padi,utama,Median per wilayah,-,2025,KOTA SUKABUMI,Netral,-10.377,-2.9105000000000003
+Padi,utama,Median per wilayah,-,2025,KOTA BANDUNG,Netral,2.55,-0.829
+Padi,utama,Median per wilayah,-,2025,KOTA CIREBON,Netral,14.049,0.691
+Padi,utama,Median per wilayah,-,2025,KOTA BEKASI,Netral,-14.021,-0.6799999999999999
+Padi,utama,Median per wilayah,-,2025,KOTA DEPOK,Netral,-7.689,1.5695000000000001
+Padi,utama,Median per wilayah,-,2025,KOTA CIMAHI,Netral,11.722,-3.6925000000000003
+Padi,utama,Median per wilayah,-,2025,KOTA TASIKMALAYA,Netral,25.663,-1.3755
+Padi,utama,Median per wilayah,-,2025,KOTA BANJAR,Netral,7.227,-0.41
+Padi,utama,Ridge,ENSO saja,2025,BOGOR,Netral,12.54,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,SUKABUMI,Netral,7.67,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,CIANJUR,Netral,1.837,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,BANDUNG,Netral,-0.973,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,GARUT,Netral,9.15,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,TASIKMALAYA,Netral,-2.391,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,CIAMIS,Netral,4.244,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,KUNINGAN,Netral,-20.395,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,CIREBON,Netral,-6.419,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,MAJALENGKA,Netral,-13.616,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,SUMEDANG,Netral,-2.951,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,INDRAMAYU,Netral,8.618,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,SUBANG,Netral,-5.541,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,PURWAKARTA,Netral,-5.932,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,KARAWANG,Netral,-5.895,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,BEKASI,Netral,-8.867,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,BANDUNG BARAT,Netral,-1.224,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,PANGANDARAN,Netral,-14.553,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,KOTA BOGOR,Netral,32.357,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,KOTA SUKABUMI,Netral,-10.377,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,KOTA BANDUNG,Netral,2.55,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,KOTA CIREBON,Netral,14.049,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,KOTA BEKASI,Netral,-14.021,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,KOTA DEPOK,Netral,-7.689,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,KOTA CIMAHI,Netral,11.722,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,KOTA TASIKMALAYA,Netral,25.663,0.04573543941462044
+Padi,utama,Ridge,ENSO saja,2025,KOTA BANJAR,Netral,7.227,0.04573543941462044
+Padi,utama,Ridge,Iklim lokal,2025,BOGOR,Netral,12.54,-0.17367053812464006
+Padi,utama,Ridge,Iklim lokal,2025,SUKABUMI,Netral,7.67,-0.334877065291476
+Padi,utama,Ridge,Iklim lokal,2025,CIANJUR,Netral,1.837,-0.3683397796871446
+Padi,utama,Ridge,Iklim lokal,2025,BANDUNG,Netral,-0.973,-0.44696484859201624
+Padi,utama,Ridge,Iklim lokal,2025,GARUT,Netral,9.15,-0.7797307244113153
+Padi,utama,Ridge,Iklim lokal,2025,TASIKMALAYA,Netral,-2.391,-0.7757408949511314
+Padi,utama,Ridge,Iklim lokal,2025,CIAMIS,Netral,4.244,-0.8971168104282424
+Padi,utama,Ridge,Iklim lokal,2025,KUNINGAN,Netral,-20.395,-0.7765249896163607
+Padi,utama,Ridge,Iklim lokal,2025,CIREBON,Netral,-6.419,-0.6155341342312158
+Padi,utama,Ridge,Iklim lokal,2025,MAJALENGKA,Netral,-13.616,-0.5942130690827848
+Padi,utama,Ridge,Iklim lokal,2025,SUMEDANG,Netral,-2.951,-0.5903957071747624
+Padi,utama,Ridge,Iklim lokal,2025,INDRAMAYU,Netral,8.618,-0.3806826700285336
+Padi,utama,Ridge,Iklim lokal,2025,SUBANG,Netral,-5.541,-0.3575211355117649
+Padi,utama,Ridge,Iklim lokal,2025,PURWAKARTA,Netral,-5.932,-0.24964191494247168
+Padi,utama,Ridge,Iklim lokal,2025,KARAWANG,Netral,-5.895,-0.3243355282878717
+Padi,utama,Ridge,Iklim lokal,2025,BEKASI,Netral,-8.867,-0.2632810279502714
+Padi,utama,Ridge,Iklim lokal,2025,BANDUNG BARAT,Netral,-1.224,-0.10633271552729373
+Padi,utama,Ridge,Iklim lokal,2025,PANGANDARAN,Netral,-14.553,-1.0730570208594759
+Padi,utama,Ridge,Iklim lokal,2025,KOTA BOGOR,Netral,32.357,-0.031801852201683134
+Padi,utama,Ridge,Iklim lokal,2025,KOTA SUKABUMI,Netral,-10.377,-0.3211096344473956
+Padi,utama,Ridge,Iklim lokal,2025,KOTA BANDUNG,Netral,2.55,-0.42648489923546373
+Padi,utama,Ridge,Iklim lokal,2025,KOTA CIREBON,Netral,14.049,-0.5892807399977288
+Padi,utama,Ridge,Iklim lokal,2025,KOTA BEKASI,Netral,-14.021,-0.23535082590994327
+Padi,utama,Ridge,Iklim lokal,2025,KOTA DEPOK,Netral,-7.689,-0.2632141331580883
+Padi,utama,Ridge,Iklim lokal,2025,KOTA CIMAHI,Netral,11.722,-0.09406081736116101
+Padi,utama,Ridge,Iklim lokal,2025,KOTA TASIKMALAYA,Netral,25.663,-0.7139226906538493
+Padi,utama,Ridge,Iklim lokal,2025,KOTA BANJAR,Netral,7.227,-1.052456040630212
+Padi,utama,Ridge,Iklim+ENSO,2025,BOGOR,Netral,12.54,-0.46387181783871884
+Padi,utama,Ridge,Iklim+ENSO,2025,SUKABUMI,Netral,7.67,-0.6204497650288034
+Padi,utama,Ridge,Iklim+ENSO,2025,CIANJUR,Netral,1.837,-0.6592569242587367
+Padi,utama,Ridge,Iklim+ENSO,2025,BANDUNG,Netral,-0.973,-0.7492430820956688
+Padi,utama,Ridge,Iklim+ENSO,2025,GARUT,Netral,9.15,-1.0831470843715998
+Padi,utama,Ridge,Iklim+ENSO,2025,TASIKMALAYA,Netral,-2.391,-1.0768896947618511
+Padi,utama,Ridge,Iklim+ENSO,2025,CIAMIS,Netral,4.244,-1.2013556546184274
+Padi,utama,Ridge,Iklim+ENSO,2025,KUNINGAN,Netral,-20.395,-1.0896763467224582
+Padi,utama,Ridge,Iklim+ENSO,2025,CIREBON,Netral,-6.419,-0.9317454828383582
+Padi,utama,Ridge,Iklim+ENSO,2025,MAJALENGKA,Netral,-13.616,-0.9102023492297455
+Padi,utama,Ridge,Iklim+ENSO,2025,SUMEDANG,Netral,-2.951,-0.9028384803818272
+Padi,utama,Ridge,Iklim+ENSO,2025,INDRAMAYU,Netral,8.618,-0.6946353841350803
+Padi,utama,Ridge,Iklim+ENSO,2025,SUBANG,Netral,-5.541,-0.6653575907692844
+Padi,utama,Ridge,Iklim+ENSO,2025,PURWAKARTA,Netral,-5.932,-0.5494534425283213
+Padi,utama,Ridge,Iklim+ENSO,2025,KARAWANG,Netral,-5.895,-0.6234817138692439
+Padi,utama,Ridge,Iklim+ENSO,2025,BEKASI,Netral,-8.867,-0.5572017133905125
+Padi,utama,Ridge,Iklim+ENSO,2025,BANDUNG BARAT,Netral,-1.224,-0.40290167629495216
+Padi,utama,Ridge,Iklim+ENSO,2025,PANGANDARAN,Netral,-14.553,-1.3799880577505441
+Padi,utama,Ridge,Iklim+ENSO,2025,KOTA BOGOR,Netral,32.357,-0.32669044837542244
+Padi,utama,Ridge,Iklim+ENSO,2025,KOTA SUKABUMI,Netral,-10.377,-0.6120811204126484
+Padi,utama,Ridge,Iklim+ENSO,2025,KOTA BANDUNG,Netral,2.55,-0.7333925066395814
+Padi,utama,Ridge,Iklim+ENSO,2025,KOTA CIREBON,Netral,14.049,-0.9017998213338843
+Padi,utama,Ridge,Iklim+ENSO,2025,KOTA BEKASI,Netral,-14.021,-0.5279652751750068
+Padi,utama,Ridge,Iklim+ENSO,2025,KOTA DEPOK,Netral,-7.689,-0.5528145130714324
+Padi,utama,Ridge,Iklim+ENSO,2025,KOTA CIMAHI,Netral,11.722,-0.3919912663742003
+Padi,utama,Ridge,Iklim+ENSO,2025,KOTA TASIKMALAYA,Netral,25.663,-1.0147515481869525
+Padi,utama,Ridge,Iklim+ENSO,2025,KOTA BANJAR,Netral,7.227,-1.35794636194195
+Padi,utama,Panel FE,ENSO saja,2025,BOGOR,Netral,12.54,-2.7689054486554667
+Padi,utama,Panel FE,ENSO saja,2025,SUKABUMI,Netral,7.67,-2.8719054486554665
+Padi,utama,Panel FE,ENSO saja,2025,CIANJUR,Netral,1.837,-2.8212387819888
+Padi,utama,Panel FE,ENSO saja,2025,BANDUNG,Netral,-0.973,-2.6022387819887998
+Padi,utama,Panel FE,ENSO saja,2025,GARUT,Netral,9.15,-2.6797387819888
+Padi,utama,Panel FE,ENSO saja,2025,TASIKMALAYA,Netral,-2.391,-2.8619054486554667
+Padi,utama,Panel FE,ENSO saja,2025,CIAMIS,Netral,4.244,-2.8735721153221334
+Padi,utama,Panel FE,ENSO saja,2025,KUNINGAN,Netral,-20.395,-3.026905448655467
+Padi,utama,Panel FE,ENSO saja,2025,CIREBON,Netral,-6.419,-2.7140721153221326
+Padi,utama,Panel FE,ENSO saja,2025,MAJALENGKA,Netral,-13.616,-2.7737387819888
+Padi,utama,Panel FE,ENSO saja,2025,SUMEDANG,Netral,-2.951,-2.8629054486554666
+Padi,utama,Panel FE,ENSO saja,2025,INDRAMAYU,Netral,8.618,-2.3392387819888003
+Padi,utama,Panel FE,ENSO saja,2025,SUBANG,Netral,-5.541,-2.5912387819888
+Padi,utama,Panel FE,ENSO saja,2025,PURWAKARTA,Netral,-5.932,-2.773905448655467
+Padi,utama,Panel FE,ENSO saja,2025,KARAWANG,Netral,-5.895,-2.6427387819888
+Padi,utama,Panel FE,ENSO saja,2025,BEKASI,Netral,-8.867,-2.308905448655467
+Padi,utama,Panel FE,ENSO saja,2025,BANDUNG BARAT,Netral,-1.224,-2.8305721153221337
+Padi,utama,Panel FE,ENSO saja,2025,PANGANDARAN,Netral,-14.553,-2.6077387819888003
+Padi,utama,Panel FE,ENSO saja,2025,KOTA BOGOR,Netral,32.357,-2.657072115322134
+Padi,utama,Panel FE,ENSO saja,2025,KOTA SUKABUMI,Netral,-10.377,-2.587572115322134
+Padi,utama,Panel FE,ENSO saja,2025,KOTA BANDUNG,Netral,2.55,-2.586572115322134
+Padi,utama,Panel FE,ENSO saja,2025,KOTA CIREBON,Netral,14.049,-2.1392387819888006
+Padi,utama,Panel FE,ENSO saja,2025,KOTA BEKASI,Netral,-14.021,-2.6130721153221335
+Padi,utama,Panel FE,ENSO saja,2025,KOTA DEPOK,Netral,-7.689,-2.8737387819888003
+Padi,utama,Panel FE,ENSO saja,2025,KOTA CIMAHI,Netral,11.722,-2.4834054486554664
+Padi,utama,Panel FE,ENSO saja,2025,KOTA TASIKMALAYA,Netral,25.663,-2.6952387819888
+Padi,utama,Panel FE,ENSO saja,2025,KOTA BANJAR,Netral,7.227,-2.8452387819888
+Padi,utama,Panel FE,Iklim lokal,2025,BOGOR,Netral,12.54,3.4142095370037944
+Padi,utama,Panel FE,Iklim lokal,2025,SUKABUMI,Netral,7.67,0.33073389671544706
+Padi,utama,Panel FE,Iklim lokal,2025,CIANJUR,Netral,1.837,1.402883908042343
+Padi,utama,Panel FE,Iklim lokal,2025,BANDUNG,Netral,-0.973,4.9011655526427935
+Padi,utama,Panel FE,Iklim lokal,2025,GARUT,Netral,9.15,-1.558570458280317
+Padi,utama,Panel FE,Iklim lokal,2025,TASIKMALAYA,Netral,-2.391,-2.9914402407887453
+Padi,utama,Panel FE,Iklim lokal,2025,CIAMIS,Netral,4.244,-6.084161258506396
+Padi,utama,Panel FE,Iklim lokal,2025,KUNINGAN,Netral,-20.395,-9.14642153959979
+Padi,utama,Panel FE,Iklim lokal,2025,CIREBON,Netral,-6.419,-7.126531383248696
+Padi,utama,Panel FE,Iklim lokal,2025,MAJALENGKA,Netral,-13.616,-3.5518238274150633
+Padi,utama,Panel FE,Iklim lokal,2025,SUMEDANG,Netral,-2.951,-1.545949011300891
+Padi,utama,Panel FE,Iklim lokal,2025,INDRAMAYU,Netral,8.618,-2.460289983014716
+Padi,utama,Panel FE,Iklim lokal,2025,SUBANG,Netral,-5.541,-0.28438581080542996
+Padi,utama,Panel FE,Iklim lokal,2025,PURWAKARTA,Netral,-5.932,3.6562426135295616
+Padi,utama,Panel FE,Iklim lokal,2025,KARAWANG,Netral,-5.895,0.12899884989249505
+Padi,utama,Panel FE,Iklim lokal,2025,BEKASI,Netral,-8.867,4.440331325741352
+Padi,utama,Panel FE,Iklim lokal,2025,BANDUNG BARAT,Netral,-1.224,5.70142444911867
+Padi,utama,Panel FE,Iklim lokal,2025,PANGANDARAN,Netral,-14.553,-7.792116628289891
+Padi,utama,Panel FE,Iklim lokal,2025,KOTA BOGOR,Netral,32.357,4.2442627092138645
+Padi,utama,Panel FE,Iklim lokal,2025,KOTA SUKABUMI,Netral,-10.377,0.1323084523542783
+Padi,utama,Panel FE,Iklim lokal,2025,KOTA BANDUNG,Netral,2.55,4.9126769858613875
+Padi,utama,Panel FE,Iklim lokal,2025,KOTA CIREBON,Netral,14.049,-5.194235355907391
+Padi,utama,Panel FE,Iklim lokal,2025,KOTA BEKASI,Netral,-14.021,3.5509569091387196
+Padi,utama,Panel FE,Iklim lokal,2025,KOTA DEPOK,Netral,-7.689,2.9160218703355447
+Padi,utama,Panel FE,Iklim lokal,2025,KOTA CIMAHI,Netral,11.722,6.162992336844343
+Padi,utama,Panel FE,Iklim lokal,2025,KOTA TASIKMALAYA,Netral,25.663,-1.9140281961789822
+Padi,utama,Panel FE,Iklim lokal,2025,KOTA BANJAR,Netral,7.227,-10.002835986362065
+Padi,utama,Panel FE,Iklim+ENSO,2025,BOGOR,Netral,12.54,-8.004018721478696
+Padi,utama,Panel FE,Iklim+ENSO,2025,SUKABUMI,Netral,7.67,-7.090245405873901
+Padi,utama,Panel FE,Iklim+ENSO,2025,CIANJUR,Netral,1.837,-9.33786387924881
+Padi,utama,Panel FE,Iklim+ENSO,2025,BANDUNG,Netral,-0.973,-8.462534420646278
+Padi,utama,Panel FE,Iklim+ENSO,2025,GARUT,Netral,9.15,-10.748613686031577
+Padi,utama,Panel FE,Iklim+ENSO,2025,TASIKMALAYA,Netral,-2.391,-9.281425170807422
+Padi,utama,Panel FE,Iklim+ENSO,2025,CIAMIS,Netral,4.244,-11.972745776304583
+Padi,utama,Panel FE,Iklim+ENSO,2025,KUNINGAN,Netral,-20.395,-17.24665274160067
+Padi,utama,Panel FE,Iklim+ENSO,2025,CIREBON,Netral,-6.419,-15.41788170457913
+Padi,utama,Panel FE,Iklim+ENSO,2025,MAJALENGKA,Netral,-13.616,-13.76066092914504
+Padi,utama,Panel FE,Iklim+ENSO,2025,SUMEDANG,Netral,-2.951,-13.28304123087435
+Padi,utama,Panel FE,Iklim+ENSO,2025,INDRAMAYU,Netral,8.618,-11.155051044499166
+Padi,utama,Panel FE,Iklim+ENSO,2025,SUBANG,Netral,-5.541,-10.488821860626503
+Padi,utama,Panel FE,Iklim+ENSO,2025,PURWAKARTA,Netral,-5.932,-9.515195044846418
+Padi,utama,Panel FE,Iklim+ENSO,2025,KARAWANG,Netral,-5.895,-8.60324868543262
+Padi,utama,Panel FE,Iklim+ENSO,2025,BEKASI,Netral,-8.867,-6.381420374809607
+Padi,utama,Panel FE,Iklim+ENSO,2025,BANDUNG BARAT,Netral,-1.224,-7.53739992907529
+Padi,utama,Panel FE,Iklim+ENSO,2025,PANGANDARAN,Netral,-14.553,-10.197196699700774
+Padi,utama,Panel FE,Iklim+ENSO,2025,KOTA BOGOR,Netral,32.357,-7.176736887339079
+Padi,utama,Panel FE,Iklim+ENSO,2025,KOTA SUKABUMI,Netral,-10.377,-10.323583014554757
+Padi,utama,Panel FE,Iklim+ENSO,2025,KOTA BANDUNG,Netral,2.55,-9.34668934952125
+Padi,utama,Panel FE,Iklim+ENSO,2025,KOTA CIREBON,Netral,14.049,-13.55298417969129
+Padi,utama,Panel FE,Iklim+ENSO,2025,KOTA BEKASI,Netral,-14.021,-7.064329724053463
+Padi,utama,Panel FE,Iklim+ENSO,2025,KOTA DEPOK,Netral,-7.689,-8.281142545295985
+Padi,utama,Panel FE,Iklim+ENSO,2025,KOTA CIMAHI,Netral,11.722,-7.418035210104192
+Padi,utama,Panel FE,Iklim+ENSO,2025,KOTA TASIKMALAYA,Netral,25.663,-7.776312359260517
+Padi,utama,Panel FE,Iklim+ENSO,2025,KOTA BANJAR,Netral,7.227,-14.413958440644723
+Padi,utama,Bayes FE,ENSO saja,2025,BOGOR,Netral,12.54,-2.4425972843469648
+Padi,utama,Bayes FE,ENSO saja,2025,SUKABUMI,Netral,7.67,-2.5455972843469645
+Padi,utama,Bayes FE,ENSO saja,2025,CIANJUR,Netral,1.837,-2.494930617680298
+Padi,utama,Bayes FE,ENSO saja,2025,BANDUNG,Netral,-0.973,-2.275930617680298
+Padi,utama,Bayes FE,ENSO saja,2025,GARUT,Netral,9.15,-2.353430617680298
+Padi,utama,Bayes FE,ENSO saja,2025,TASIKMALAYA,Netral,-2.391,-2.5355972843469647
+Padi,utama,Bayes FE,ENSO saja,2025,CIAMIS,Netral,4.244,-2.5472639510136315
+Padi,utama,Bayes FE,ENSO saja,2025,KUNINGAN,Netral,-20.395,-2.700597284346965
+Padi,utama,Bayes FE,ENSO saja,2025,CIREBON,Netral,-6.419,-2.3877639510136306
+Padi,utama,Bayes FE,ENSO saja,2025,MAJALENGKA,Netral,-13.616,-2.4474306176802982
+Padi,utama,Bayes FE,ENSO saja,2025,SUMEDANG,Netral,-2.951,-2.5365972843469646
+Padi,utama,Bayes FE,ENSO saja,2025,INDRAMAYU,Netral,8.618,-2.0129306176802984
+Padi,utama,Bayes FE,ENSO saja,2025,SUBANG,Netral,-5.541,-2.264930617680298
+Padi,utama,Bayes FE,ENSO saja,2025,PURWAKARTA,Netral,-5.932,-2.447597284346965
+Padi,utama,Bayes FE,ENSO saja,2025,KARAWANG,Netral,-5.895,-2.316430617680298
+Padi,utama,Bayes FE,ENSO saja,2025,BEKASI,Netral,-8.867,-1.9825972843469652
+Padi,utama,Bayes FE,ENSO saja,2025,BANDUNG BARAT,Netral,-1.224,-2.5042639510136318
+Padi,utama,Bayes FE,ENSO saja,2025,PANGANDARAN,Netral,-14.553,-2.2814306176802983
+Padi,utama,Bayes FE,ENSO saja,2025,KOTA BOGOR,Netral,32.357,-2.330763951013632
+Padi,utama,Bayes FE,ENSO saja,2025,KOTA SUKABUMI,Netral,-10.377,-2.261263951013632
+Padi,utama,Bayes FE,ENSO saja,2025,KOTA BANDUNG,Netral,2.55,-2.260263951013632
+Padi,utama,Bayes FE,ENSO saja,2025,KOTA CIREBON,Netral,14.049,-1.8129306176802986
+Padi,utama,Bayes FE,ENSO saja,2025,KOTA BEKASI,Netral,-14.021,-2.2867639510136315
+Padi,utama,Bayes FE,ENSO saja,2025,KOTA DEPOK,Netral,-7.689,-2.5474306176802983
+Padi,utama,Bayes FE,ENSO saja,2025,KOTA CIMAHI,Netral,11.722,-2.1570972843469645
+Padi,utama,Bayes FE,ENSO saja,2025,KOTA TASIKMALAYA,Netral,25.663,-2.3689306176802982
+Padi,utama,Bayes FE,ENSO saja,2025,KOTA BANJAR,Netral,7.227,-2.518930617680298
+Padi,utama,Bayes FE,Iklim lokal,2025,BOGOR,Netral,12.54,2.980012563621643
+Padi,utama,Bayes FE,Iklim lokal,2025,SUKABUMI,Netral,7.67,-0.5245317181894872
+Padi,utama,Bayes FE,Iklim lokal,2025,CIANJUR,Netral,1.837,0.9605098091933438
+Padi,utama,Bayes FE,Iklim lokal,2025,BANDUNG,Netral,-0.973,4.097485974764108
+Padi,utama,Bayes FE,Iklim lokal,2025,GARUT,Netral,9.15,-2.093861355526735
+Padi,utama,Bayes FE,Iklim lokal,2025,TASIKMALAYA,Netral,-2.391,-3.5713447262643547
+Padi,utama,Bayes FE,Iklim lokal,2025,CIAMIS,Netral,4.244,-6.492991170152774
+Padi,utama,Bayes FE,Iklim lokal,2025,KUNINGAN,Netral,-20.395,-8.81394427704077
+Padi,utama,Bayes FE,Iklim lokal,2025,CIREBON,Netral,-6.419,-6.729123622434153
+Padi,utama,Bayes FE,Iklim lokal,2025,MAJALENGKA,Netral,-13.616,-3.5438854803972366
+Padi,utama,Bayes FE,Iklim lokal,2025,SUMEDANG,Netral,-2.951,-1.807319379261916
+Padi,utama,Bayes FE,Iklim lokal,2025,INDRAMAYU,Netral,8.618,-2.1016556791186622
+Padi,utama,Bayes FE,Iklim lokal,2025,SUBANG,Netral,-5.541,-0.28306062708769647
+Padi,utama,Bayes FE,Iklim lokal,2025,PURWAKARTA,Netral,-5.932,3.272237302580367
+Padi,utama,Bayes FE,Iklim lokal,2025,KARAWANG,Netral,-5.895,-0.028343388049697882
+Padi,utama,Bayes FE,Iklim lokal,2025,BEKASI,Netral,-8.867,3.791016328527186
+Padi,utama,Bayes FE,Iklim lokal,2025,BANDUNG BARAT,Netral,-1.224,5.204871602853569
+Padi,utama,Bayes FE,Iklim lokal,2025,PANGANDARAN,Netral,-14.553,-8.809629121091769
+Padi,utama,Bayes FE,Iklim lokal,2025,KOTA BOGOR,Netral,32.357,3.8307213493184498
+Padi,utama,Bayes FE,Iklim lokal,2025,KOTA SUKABUMI,Netral,-10.377,-0.2650290270208229
+Padi,utama,Bayes FE,Iklim lokal,2025,KOTA BANDUNG,Netral,2.55,4.118033858189961
+Padi,utama,Bayes FE,Iklim lokal,2025,KOTA CIREBON,Netral,14.049,-4.912957106417094
+Padi,utama,Bayes FE,Iklim lokal,2025,KOTA BEKASI,Netral,-14.021,2.9783283992583534
+Padi,utama,Bayes FE,Iklim lokal,2025,KOTA DEPOK,Netral,-7.689,2.3718243169645676
+Padi,utama,Bayes FE,Iklim lokal,2025,KOTA CIMAHI,Netral,11.722,5.567427289164347
+Padi,utama,Bayes FE,Iklim lokal,2025,KOTA TASIKMALAYA,Netral,25.663,-2.608800803354896
+Padi,utama,Bayes FE,Iklim lokal,2025,KOTA BANJAR,Netral,7.227,-10.231052823239388
+Padi,utama,Bayes FE,Iklim+ENSO,2025,BOGOR,Netral,12.54,-7.107085776991799
+Padi,utama,Bayes FE,Iklim+ENSO,2025,SUKABUMI,Netral,7.67,-6.968284197757845
+Padi,utama,Bayes FE,Iklim+ENSO,2025,CIANJUR,Netral,1.837,-8.538958044254626
+Padi,utama,Bayes FE,Iklim+ENSO,2025,BANDUNG,Netral,-0.973,-7.637533828746544
+Padi,utama,Bayes FE,Iklim+ENSO,2025,GARUT,Netral,9.15,-10.223677780808014
+Padi,utama,Bayes FE,Iklim+ENSO,2025,TASIKMALAYA,Netral,-2.391,-9.111339710631912
+Padi,utama,Bayes FE,Iklim+ENSO,2025,CIAMIS,Netral,4.244,-11.743926085552886
+Padi,utama,Bayes FE,Iklim+ENSO,2025,KUNINGAN,Netral,-20.395,-16.25994101064616
+Padi,utama,Bayes FE,Iklim+ENSO,2025,CIREBON,Netral,-6.419,-14.366684911708914
+Padi,utama,Bayes FE,Iklim+ENSO,2025,MAJALENGKA,Netral,-13.616,-12.756096753252569
+Padi,utama,Bayes FE,Iklim+ENSO,2025,SUMEDANG,Netral,-2.951,-12.291792529434721
+Padi,utama,Bayes FE,Iklim+ENSO,2025,INDRAMAYU,Netral,8.618,-10.054165849719997
+Padi,utama,Bayes FE,Iklim+ENSO,2025,SUBANG,Netral,-5.541,-9.453530602667746
+Padi,utama,Bayes FE,Iklim+ENSO,2025,PURWAKARTA,Netral,-5.932,-8.39632461721217
+Padi,utama,Bayes FE,Iklim+ENSO,2025,KARAWANG,Netral,-5.895,-7.8256374227236964
+Padi,utama,Bayes FE,Iklim+ENSO,2025,BEKASI,Netral,-8.867,-5.7014577014634815
+Padi,utama,Bayes FE,Iklim+ENSO,2025,BANDUNG BARAT,Netral,-1.224,-6.483133101514952
+Padi,utama,Bayes FE,Iklim+ENSO,2025,PANGANDARAN,Netral,-14.553,-10.834641210865108
+Padi,utama,Bayes FE,Iklim+ENSO,2025,KOTA BOGOR,Netral,32.357,-6.2762807497008755
+Padi,utama,Bayes FE,Iklim+ENSO,2025,KOTA SUKABUMI,Netral,-10.377,-9.536453596409611
+Padi,utama,Bayes FE,Iklim+ENSO,2025,KOTA BANDUNG,Netral,2.55,-8.430046631705157
+Padi,utama,Bayes FE,Iklim+ENSO,2025,KOTA CIREBON,Netral,14.049,-12.556555792880225
+Padi,utama,Bayes FE,Iklim+ENSO,2025,KOTA BEKASI,Netral,-14.021,-6.353483542816393
+Padi,utama,Bayes FE,Iklim+ENSO,2025,KOTA DEPOK,Netral,-7.689,-7.489939357524724
+Padi,utama,Bayes FE,Iklim+ENSO,2025,KOTA CIMAHI,Netral,11.722,-6.405527135515298
+Padi,utama,Bayes FE,Iklim+ENSO,2025,KOTA TASIKMALAYA,Netral,25.663,-7.731951860794123
+Padi,utama,Bayes FE,Iklim+ENSO,2025,KOTA BANJAR,Netral,7.227,-14.24356659179643

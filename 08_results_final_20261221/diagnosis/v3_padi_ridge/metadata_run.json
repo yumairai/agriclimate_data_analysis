@@ -1,0 +1,75 @@
+{
+  "mulai": "2026-12-17T23:07:14",
+  "python": "3.12.7",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "sklearn": "1.9.1",
+  "scipy": "1.18.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+    "KOM": "Padi",
+    "VERSI_DIAG": [
+      "V0_replika",
+      "V3_bersih"
+    ],
+    "PANGSA_DIAG": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "SEED_DIAG": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "MODEL_DIAG": [
+      "Ridge",
+      "Panel FE",
+      "Bayes FE"
+    ],
+    "SKEN_RINCI": [
+      "V3_bersih",
+      0.2,
+      0
+    ],
+    "SKEN_BANDING": [
+      "V0_replika",
+      0.2,
+      0
+    ],
+    "N_PERMUTASI": 30,
+    "SEED_PERMUTASI": 20260101,
+    "BOOTSTRAP_B": 500,
+    "RIDGE_ALPHAS": [
+      0.01,
+      0.03162277660168379,
+      0.1,
+      0.31622776601683794,
+      1.0,
+      3.1622776601683795,
+      10.0,
+      31.622776601683793,
+      100.0,
+      316.22776601683796,
+      1000.0
+    ],
+    "INNER_SPLITS": 5,
+    "MIN_TITIK_TREN": 5,
+    "MIN_TAHUN_LATIH": 3,
+    "SEED": 42
+  },
+  "sha256_16": {
+    "generator_dummy.py": "f02d2318e836bc65",
+    "oni": "5edfae5aa0130a63",
+    "Iklim_Jabar_Bulanan_v2_1991_2000.csv": "534815ee8807d834",
+    "Iklim_Jabar_Bulanan_v2_2001_2012.csv": "39b77b5faedfab5e",
+    "Iklim_Jabar_Bulanan_v2_2013_2025.csv": "f74e3f8899301bb9",
+    "dataset_model_padi.csv": "667c6f7229da77b0",
+    "yield_anomaly_fold_padi.csv": "28721e8dbacf37ea"
+  },
+  "selesai": "2026-12-17T23:17:38"
+}

@@ -1,0 +1,140 @@
+// ==========================================================
+// EKSTRAKSI IKLIM BULANAN PER KAB/KOTA JAWA BARAT (v2)
+// Perubahan dari versi lama:
+//  - periode panjang (untuk klimatologi 1991-2020), dijalankan per potongan
+//  - rata-rata hanya di area lahan pertanian (ESA WorldCover), fallback ke seluruh wilayah
+//  - tambah: hari hujan, hujan harian maksimum, PET, NDVI
+//  - LST malam dibuang (16% kosong, ada nilai -8 C)
+// ==========================================================
+
+// ---------- 0. PENGATURAN (ubah 2 baris ini, jalankan 3x) ----------
+// Potongan 1: 1991-2000 | Potongan 2: 2001-2012 | Potongan 3: 2013-2025
+var startYear = 1991;
+var endYear   = 2000;
+
+var SCALE = 500;            // meter
+var CROP_MIN_FRAC = 0.10;   // sel dianggap lahan pertanian jika >= 10% cropland
+
+// ---------- 1. AREA ----------
+var jabar = ee.FeatureCollection("FAO/GAUL/2025/level2")
+  .filter(ee.Filter.eq('GAUL1_NAME', 'Jawa Barat'));
+print('Jumlah kabupaten/kota (harus 27):', jabar.size());
+
+// ---------- 2. MASK LAHAN PERTANIAN ----------
+// Kelas 40 = Cropland pada ESA WorldCover
+var wc = ee.ImageCollection('ESA/WorldCover/v200').first().select('Map');
+var cropFrac = wc.eq(40)
+  .reduceResolution({reducer: ee.Reducer.mean(), maxPixels: 4096})
+  .reproject({crs: wc.projection(), scale: SCALE})
+  .rename('Crop_Frac');
+var cropMask = cropFrac.gt(CROP_MIN_FRAC);
+
+// ---------- 3. KOLEKSI SUMBER ----------
+var chirps = ee.ImageCollection("UCSB-CHG/CHIRPS/DAILY").select('precipitation');
+var era5   = ee.ImageCollection("ECMWF/ERA5_LAND/MONTHLY_AGGR");
+
+var lstRaw  = ee.ImageCollection("MODIS/061/MOD11A2").select('LST_Day_1km');
+var ndviRaw = ee.ImageCollection("MODIS/061/MOD13A2").select(['NDVI', 'SummaryQA']);
+
+// Filter tanggal dulu, baru diolah
+function lstBulan(start, end) {
+  return lstRaw.filterDate(start, end).map(function(img) {
+    return img.updateMask(img.gt(0)).multiply(0.02).subtract(273.15);
+  });
+}
+
+function ndviBulan(start, end) {
+  return ndviRaw.filterDate(start, end).map(function(img) {
+    var ok = img.select('SummaryQA').lte(1);   // 0 = bagus, 1 = marginal
+    return img.select('NDVI').updateMask(ok).multiply(0.0001);
+  });
+}
+
+// Rata-rata aman: jika koleksi kosong (mis. MODIS sebelum 2000) hasilnya band kosong, bukan error
+function safeMean(col, bandName) {
+  var empty = ee.Image.constant(0).rename(bandName).updateMask(ee.Image.constant(0));
+  return ee.Image(ee.Algorithms.If(col.size().gt(0), col.mean(), empty)).rename(bandName);
+}
+
+// ---------- 4. DAFTAR VARIABEL ----------
+var BANDS = ['Curah_Hujan_mm', 'Hari_Hujan', 'Hujan_Harian_Max_mm',
+             'Temp_2m_C', 'Soil_Moisture', 'PET_mm', 'LST_Siang_C', 'NDVI'];
+
+// ---------- 5. EKSTRAKSI BULANAN ----------
+var years  = ee.List.sequence(startYear, endYear);
+var months = ee.List.sequence(1, 12);
+
+var monthlyData = years.map(function(y) {
+  var monthFeatures = months.map(function(m) {
+    var start = ee.Date.fromYMD(y, m, 1);
+    var end   = start.advance(1, 'month');
+
+    // Curah hujan (CHIRPS harian)
+    var chM = chirps.filterDate(start, end);
+    var hujan     = chM.sum().rename('Curah_Hujan_mm');
+    var hariHujan = chM.map(function(i) { return i.gte(1).rename('hh'); })
+                       .sum().rename('Hari_Hujan');
+    var hujanMax  = chM.max().rename('Hujan_Harian_Max_mm');
+
+    // ERA5-Land bulanan
+    var e = era5.filterDate(start, end);
+    var temp = safeMean(e.select('temperature_2m'), 'temperature_2m')
+                 .subtract(273.15).rename('Temp_2m_C');
+    var sm   = safeMean(e.select('volumetric_soil_water_layer_1'), 'volumetric_soil_water_layer_1')
+                 .rename('Soil_Moisture');
+    // PET di ERA5-Land bertanda negatif (m), jadi diubah ke mm positif
+    var pet  = safeMean(e.select('potential_evaporation_sum'), 'potential_evaporation_sum')
+                 .abs().multiply(1000).rename('PET_mm');
+
+    // MODIS (mulai 2000)
+    var lstM  = safeMean(lstBulan(start, end), 'LST_Day_1km').rename('LST_Siang_C');
+    var ndviM = safeMean(ndviBulan(start, end), 'NDVI').rename('NDVI');
+
+    var allBands = ee.Image.cat([hujan, hariHujan, hujanMax, temp, sm, pet, lstM, ndviM]);
+
+    // Versi hanya lahan pertanian (nama + '_crop'), plus fraksi cropland per wilayah
+    var cropBands = allBands.updateMask(cropMask)
+      .rename(BANDS.map(function(b) { return b + '_crop'; }));
+    var combined = ee.Image.cat([allBands, cropBands, cropFrac]);
+
+    var stats = combined.reduceRegions({
+      collection: jabar,
+      reducer: ee.Reducer.mean(),
+      scale: SCALE,
+      tileScale: 4
+    });
+
+    return stats.map(function(f) {
+      var props = {};
+      BANDS.forEach(function(b) {
+        var c = f.get(b + '_crop');
+        // pakai nilai lahan pertanian bila ada; jika tidak, pakai seluruh wilayah
+        props[b] = ee.Algorithms.If(ee.Algorithms.IsEqual(c, null), f.get(b), c);
+      });
+      props['Pakai_Mask'] = ee.Algorithms.If(
+        ee.Algorithms.IsEqual(f.get('Curah_Hujan_mm_crop'), null), 0, 1);
+      props['Tahun']   = y;
+      props['Bulan']   = m;
+      props['Tanggal'] = start.format('YYYY-MM-dd');
+      props['Kabupaten_Kota'] = f.get('GAUL2_NAME');
+      return f.set(props);
+    });
+  });
+  return ee.FeatureCollection(monthFeatures).flatten();
+});
+
+var finalCollection = ee.FeatureCollection(monthlyData).flatten();
+
+// ---------- 6. CEK & EKSPOR ----------
+print('Pratinjau:', finalCollection.limit(5));
+print('Nama band ERA5 (cek PET/soil moisture ada):',
+      era5.first().bandNames());
+
+Export.table.toDrive({
+  collection: finalCollection,
+  description: 'Iklim_Jabar_Bulanan_v2_' + startYear + '_' + endYear,
+  fileFormat: 'CSV',
+  selectors: ['Kabupaten_Kota', 'Tahun', 'Bulan', 'Tanggal']
+    .concat(BANDS)
+    .concat(['Crop_Frac', 'Pakai_Mask'])
+});

@@ -1,0 +1,7 @@
+Fitur,Koef_terstandar,SD_posterior,Selang_2SD_memuat_nol
+Hujan_B0,-2.2948,0.8921,False
+Hujan_B1,-4.515,0.6122,False
+SM_B3,0.1893,1.9165,True
+PET_B3,6.2499,2.0073,False
+Nino_JJASON_t,-1.8148,0.7776,False
+Nino_JJASON_tm1,3.927,0.9026,False

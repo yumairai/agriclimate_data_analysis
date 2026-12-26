@@ -1,0 +1,30 @@
+Komoditas,Tahun,N_Ada_Baris,N_Dipakai,N_Dipakai_Kabupaten,Share_Semua_Wilayah,Share_Kabupaten,Sumber_Berbeda,Tahun_Layak
+Padi,2015,27,27,18,1.0,1.0,False,True
+Padi,2016,27,27,18,1.0,1.0,False,True
+Padi,2017,27,27,18,1.0,1.0,False,True
+Padi,2018,27,27,18,1.0,1.0,False,True
+Padi,2019,27,27,18,1.0,1.0,False,True
+Padi,2020,27,27,18,1.0,1.0,False,True
+Padi,2021,0,0,0,0.0,0.0,False,False
+Padi,2022,0,0,0,0.0,0.0,False,False
+Padi,2023,0,0,0,0.0,0.0,False,False
+Padi,2024,0,0,0,0.0,0.0,False,False
+Padi,2025,27,27,18,1.0,1.0,True,True
+Jagung,2015,27,24,18,0.889,1.0,False,True
+Jagung,2016,27,26,18,0.963,1.0,False,True
+Jagung,2017,27,17,16,0.63,0.889,False,True
+Jagung,2018,27,18,17,0.667,0.944,False,True
+Jagung,2019,27,18,17,0.667,0.944,False,True
+Jagung,2020,27,24,17,0.889,0.944,False,True
+Jagung,2021,27,23,17,0.852,0.944,False,True
+Jagung,2022,27,14,13,0.519,0.722,False,True
+Jagung,2023,0,0,0,0.0,0.0,False,False
+Jagung,2024,27,17,14,0.63,0.778,True,True
+Cabai Rawit,2018,27,24,18,0.889,1.0,False,True
+Cabai Rawit,2019,27,26,18,0.963,1.0,False,True
+Cabai Rawit,2020,27,25,18,0.926,1.0,False,True
+Cabai Rawit,2021,27,26,18,0.963,1.0,False,True
+Cabai Rawit,2022,27,26,18,0.963,1.0,False,True
+Cabai Rawit,2023,27,26,18,0.963,1.0,False,True
+Cabai Rawit,2024,27,27,18,1.0,1.0,False,True
+Cabai Rawit,2025,27,27,18,1.0,1.0,False,True

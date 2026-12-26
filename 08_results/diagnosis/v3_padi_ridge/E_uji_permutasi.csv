@@ -1,0 +1,5 @@
+Skenario,Versi,Pangsa,Seed,FiturSet,skill_asli,skill_nol_rata,skill_nol_sd,skill_nol_p05,skill_nol_p95,p_permutasi
+rinci,V3_bersih,0.2,0,Iklim+ENSO,-1.249,-0.324,0.542,-1.695,0.044,0.903
+rinci,V3_bersih,0.2,0,ENSO saja,-1.736,-0.354,0.441,-1.241,0.002,1.0
+banding,V0_replika,0.2,0,Iklim+ENSO,-0.226,-0.526,0.616,-1.592,-0.002,0.484
+banding,V0_replika,0.2,0,ENSO saja,-0.674,-0.39,0.55,-1.636,0.057,0.839

@@ -1,0 +1,21 @@
+Model,FiturSet,n_baris,n_tahun,MAE,RMSE,MedAE,Skill_vs_Nol,Skill_vs_REF,CI_REF_bawah,CI_REF_atas,Tahun_menang_vs_REF,p_tanda,Ada_sinyal,Komoditas,Skenario,n_baris_uji
+Nol,-,144,9,9.9863,13.6436,7.4275,0.0,0.0004,-0.0009,0.0017,7,0.0898,False,Jagung,utama,144
+Rata-rata global,-,144,9,9.988,13.6451,7.4311,-0.0002,0.0001,-0.0014,0.0018,5,0.5,False,Jagung,utama,144
+Rata-rata per wilayah,-,144,9,9.9894,13.6461,7.4229,-0.0004,0.0,0.0,0.0,0,1.0,False,Jagung,utama,144
+Median per wilayah,-,144,9,10.4132,14.3176,7.7662,-0.1012,-0.1008,-0.1438,-0.0417,4,0.7461,False,Jagung,utama,144
+EBM sederhana,Iklim lokal,144,9,9.0684,12.5048,6.8633,0.16,0.1603,0.0635,0.237,7,0.0898,True,Jagung,utama,144
+Nol,-,136,9,10.0533,13.7973,7.3295,0.0,0.0002,-0.0007,0.0008,5,0.5,False,Jagung,tanpa_kota,136
+Rata-rata global,-,136,9,10.0541,13.7983,7.328,-0.0002,0.0,-0.0007,0.0006,4,0.7461,False,Jagung,tanpa_kota,136
+Rata-rata per wilayah,-,136,9,10.0542,13.7983,7.3634,-0.0002,0.0,0.0,0.0,0,1.0,False,Jagung,tanpa_kota,136
+Median per wilayah,-,136,9,10.4681,14.4831,7.6605,-0.1019,-0.1017,-0.1498,-0.0408,4,0.7461,False,Jagung,tanpa_kota,136
+EBM sederhana,Iklim lokal,136,9,8.8858,12.5187,6.2971,0.1767,0.1769,0.0699,0.2567,6,0.2539,True,Jagung,tanpa_kota,136
+Nol,-,112,7,9.7111,13.0385,7.7565,0.0,-0.0242,-0.0394,-0.0053,1,0.9922,False,Jagung,tanpa_leverage_tinggi,112
+Rata-rata global,-,112,7,9.7205,13.0271,7.4372,0.0017,-0.0224,-0.0317,-0.0132,0,1.0,False,Jagung,tanpa_leverage_tinggi,112
+Rata-rata per wilayah,-,112,7,9.6653,12.8838,7.7525,0.0236,0.0,0.0,0.0,0,1.0,False,Jagung,tanpa_leverage_tinggi,112
+Median per wilayah,-,112,7,10.1536,13.5306,8.2378,-0.0769,-0.1029,-0.1683,-0.0269,2,0.9375,False,Jagung,tanpa_leverage_tinggi,112
+EBM sederhana,Iklim lokal,112,7,8.8516,12.0316,7.0822,0.1485,0.1279,0.0217,0.2159,4,0.5,True,Jagung,tanpa_leverage_tinggi,112
+Nol,-,144,9,9.9023,13.376,7.4275,0.0,0.0006,-0.0008,0.002,7,0.0898,False,Jagung,target_di_clip,144
+Rata-rata global,-,144,9,9.9039,13.3775,7.4311,-0.0002,0.0004,-0.0014,0.0023,5,0.5,False,Jagung,target_di_clip,144
+Rata-rata per wilayah,-,144,9,9.9063,13.3799,7.4229,-0.0006,0.0,0.0,0.0,0,1.0,False,Jagung,target_di_clip,144
+Median per wilayah,-,144,9,10.3291,14.0337,7.7662,-0.1008,-0.1001,-0.144,-0.0437,4,0.7461,False,Jagung,target_di_clip,144
+EBM sederhana,Iklim lokal,144,9,8.9838,12.2172,6.8633,0.1658,0.1662,0.0701,0.245,7,0.0898,True,Jagung,target_di_clip,144

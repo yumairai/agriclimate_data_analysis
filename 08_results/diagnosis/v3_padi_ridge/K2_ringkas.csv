@@ -1,0 +1,7 @@
+Versi,Pangsa,skill_gabungan_median,skill_gabungan_min,porsi_fold_terburuk_median,seed_dengan_porsi_di_atas_50persen,skill_tanpa_fold_terburuk_median,alpha_di_tepi_rata_per_skenario,fold_terburuk_juga_z_tertinggi,n_seed
+V0_replika,0.0,-0.258,-0.552,0.305,0.0,-0.224,4.4,0.0,5
+V0_replika,0.2,-0.226,-0.493,0.381,0.0,-0.027,6.0,0.0,5
+V0_replika,0.4,-0.209,-0.78,0.343,0.0,-0.101,5.6,0.2,5
+V3_bersih,0.0,-0.225,-1.216,0.317,0.2,-0.125,5.4,0.0,5
+V3_bersih,0.2,-0.271,-1.249,0.291,0.2,0.009,5.4,0.6,5
+V3_bersih,0.4,-0.333,-1.996,0.383,0.2,0.041,5.2,0.6,5

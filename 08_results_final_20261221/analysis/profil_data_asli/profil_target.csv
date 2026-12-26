@@ -1,0 +1,4 @@
+Komoditas,n_baris,n_tahun,n_wilayah,SD_target,Pct_antar_tahun_marginal,Pct_antar_wilayah_marginal,Pct_tahun_berurutan,Pct_wilayah_setelah_tahun,Pct_sisa_berurutan
+Padi,189,7,27,8.6271,73.4656,0.0385,73.4656,0.0385,26.4958
+Jagung,150,9,18,10.5808,29.3731,0.2459,29.3731,0.558,70.0689
+Cabai Rawit,181,8,26,29.2041,4.2129,20.9003,4.2129,19.7192,76.0679

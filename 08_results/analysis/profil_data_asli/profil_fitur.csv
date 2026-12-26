@@ -1,0 +1,19 @@
+Komoditas,Fitur,Jenis,Pct_variasi_antar_tahun,n_nilai_unik,n_nilai_unik_per_tahun_maks,Korelasi_dalam_tahun_dgn_target
+Padi,Hujan_B0,iklim_lokal,95.2161,187,27,-0.0428
+Padi,Hujan_B1,iklim_lokal,40.8716,186,27,-0.0298
+Padi,SM_B3,iklim_lokal,95.7999,188,27,0.0788
+Padi,PET_B3,iklim_lokal,94.7428,189,27,-0.0257
+Padi,Nino_JJASON_t,ENSO,100.0,7,1,
+Padi,Nino_JJASON_tm1,ENSO,100.0,7,1,
+Jagung,Hujan_B1,iklim_lokal,59.2332,148,18,-0.0615
+Jagung,Hujan_B3,iklim_lokal,97.9333,150,18,0.0229
+Jagung,SM_B3,iklim_lokal,94.3671,149,18,0.0222
+Jagung,PET_B3,iklim_lokal,93.7668,150,18,-0.0552
+Jagung,Nino_JJASON_t,ENSO,100.0,9,1,
+Jagung,Nino_JJASON_tm1,ENSO,100.0,9,1,
+Cabai Rawit,BulanBasah_Tahun,iklim_lokal,79.0827,8,5,-0.1564
+Cabai Rawit,BulanKering_Tahun,iklim_lokal,62.7569,5,3,0.0064
+Cabai Rawit,HujanZ_Max_Tahun,iklim_lokal,81.9462,181,25,-0.0937
+Cabai Rawit,SM_Min_Tahun,iklim_lokal,61.6392,181,25,-0.0291
+Cabai Rawit,Nino_JJASON_t,ENSO,100.0,8,1,
+Cabai Rawit,Nino_JJASON_tm1,ENSO,100.0,8,1,

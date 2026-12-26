@@ -1,0 +1,19 @@
+Faktor,Komoditas,dSkill,dDaya
+Volume tahun (V0->V2c),Padi,1.353763129869252,0.0
+Volume tahun (V0->V2c),Jagung,0.016202636391181913,0.6666666666666666
+Volume tahun (V0->V2c),Cabai Rawit,0.11144495672180876,0.6666666666666667
+"Kualitas, tahun ril (V0->V3)",Padi,-0.6361155000750371,0.0
+"Kualitas, tahun ril (V0->V3)",Jagung,-0.12425370555049786,0.0
+"Kualitas, tahun ril (V0->V3)",Cabai Rawit,-0.03489498976748795,-0.3333333333333333
+"Kualitas, 34 tahun (V2c->V5)",Padi,0.07688249277875392,0.3333333333333333
+"Kualitas, 34 tahun (V2c->V5)",Jagung,0.0016428551635703226,0.0
+"Kualitas, 34 tahun (V2c->V5)",Cabai Rawit,0.016776354837819585,0.0
+"Spasial, tahun ril (V3->V4)",Padi,1.0973504579002513,0.0
+"Spasial, tahun ril (V3->V4)",Jagung,0.2271890797986308,0.0
+"Spasial, tahun ril (V3->V4)",Cabai Rawit,0.17638008435716956,0.6666666666666666
+"Spasial, 34 tahun (V5->V6)",Padi,0.15522315317622715,0.6666666666666667
+"Spasial, 34 tahun (V5->V6)",Jagung,0.15165228356376637,0.33333333333333337
+"Spasial, 34 tahun (V5->V6)",Cabai Rawit,0.1847655407803125,0.0
+Semuanya (V0->V6),Padi,1.5858687758242331,1.0
+Semuanya (V0->V6),Jagung,0.1694977751185186,1.0
+Semuanya (V0->V6),Cabai Rawit,0.31298685233994084,0.6666666666666667

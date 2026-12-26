@@ -1,0 +1,5 @@
+Komoditas,Tahun,Fase,n,y_rata2,pred_Nol|-,RMSE_Nol|-,pred_Rata-rata per wilayah|-,RMSE_Rata-rata per wilayah|-,pred_EBM sederhana|Iklim lokal,RMSE_EBM sederhana|Iklim lokal
+Jagung,2015,El Nino,17,-11.895,0.0,18.892,0.028,18.896,-4.009,15.855
+Jagung,2020,La Nina,17,-8.191,0.0,10.43,0.015,10.435,-0.636,9.995
+Jagung,2021,La Nina,17,-0.66,0.0,9.266,0.01,9.282,-0.848,9.276
+Jagung,2022,La Nina,13,8.418,0.0,14.045,0.027,14.047,8.139,10.679

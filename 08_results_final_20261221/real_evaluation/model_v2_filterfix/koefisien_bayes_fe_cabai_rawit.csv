@@ -1,0 +1,7 @@
+Fitur,Koef_terstandar,SD_posterior,Selang_2SD_memuat_nol
+BulanBasah_Tahun,0.0032,0.1343,True
+BulanKering_Tahun,-0.0114,0.1343,True
+HujanZ_Max_Tahun,0.0074,0.1343,True
+SM_Min_Tahun,-0.0043,0.1343,True
+Nino_JJASON_t,-0.007,0.1343,True
+Nino_JJASON_tm1,-0.0159,0.1343,True

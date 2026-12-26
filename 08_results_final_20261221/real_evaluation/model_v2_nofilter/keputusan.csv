@@ -1,0 +1,4 @@
+Komoditas,Model,FiturSet,Skill_vs_REF,CI_bawah,Tahun_menang,Skenario_dengan_sinyal,Interpretabilitas
+Jagung,Ridge,Iklim lokal,0.106,0.041,8/9,0/0,tinggi
+Jagung,EBM sederhana,Iklim lokal,0.078,0.019,6/9,0/0,sedang-tinggi
+Jagung,EBM sederhana,Iklim+ENSO,0.06,0.006,7/9,0/0,sedang-tinggi

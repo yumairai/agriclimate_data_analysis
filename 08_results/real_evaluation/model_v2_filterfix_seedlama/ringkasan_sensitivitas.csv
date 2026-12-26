@@ -1,0 +1,79 @@
+Model,FiturSet,n_baris,n_tahun,MAE,RMSE,MedAE,Skill_vs_Nol,Skill_vs_REF,CI_REF_bawah,CI_REF_atas,Tahun_menang_vs_REF,p_tanda,Ada_sinyal,Komoditas,Skenario,n_baris_uji
+Nol,-,189,7,8.744,11.3129,7.268,0.0,-0.0001,-0.0002,-0.0,1,0.9922,False,Padi,utama,189
+Rata-rata global,-,189,7,8.7433,11.3121,7.2683,0.0001,0.0,-0.0,0.0001,5,0.2266,False,Padi,utama,189
+Rata-rata per wilayah,-,189,7,8.7433,11.3122,7.2678,0.0001,0.0,0.0,0.0,0,1.0,False,Padi,utama,189
+Median per wilayah,-,189,7,8.3574,10.9564,6.518,0.062,0.0619,0.0045,0.1079,5,0.2266,False,Padi,utama,189
+Ridge,Iklim+ENSO,189,7,9.5943,12.8871,7.4504,-0.2977,-0.2978,-0.4614,-0.0094,2,0.9375,False,Padi,utama,189
+Nol,-,126,7,7.9897,10.4418,6.58,0.0,-0.0001,-0.0002,-0.0001,1,0.9922,False,Padi,tanpa_kota,126
+Rata-rata global,-,126,7,7.9891,10.441,6.5782,0.0001,0.0,-0.0,0.0001,5,0.2266,False,Padi,tanpa_kota,126
+Rata-rata per wilayah,-,126,7,7.9892,10.4411,6.5797,0.0001,0.0,0.0,0.0,0,1.0,False,Padi,tanpa_kota,126
+Median per wilayah,-,126,7,7.5263,9.934,6.1725,0.0949,0.0948,0.0291,0.2067,5,0.2266,False,Padi,tanpa_kota,126
+Ridge,Iklim+ENSO,126,7,8.7834,11.9171,6.6187,-0.3025,-0.3027,-0.4273,0.0001,2,0.9375,False,Padi,tanpa_kota,126
+Panel FE,Iklim+ENSO,126,7,21.1947,30.5175,14.6642,-7.5418,-7.5429,-34.2541,-0.5529,0,1.0,False,Padi,tanpa_kota,126
+Bayes FE,Iklim+ENSO,126,7,19.2065,26.6555,14.5858,-5.5166,-5.5174,-28.5938,-0.4817,0,1.0,False,Padi,tanpa_kota,126
+Nol,-,135,5,9.3525,11.9257,8.088,0.0,0.0543,0.0229,0.0633,5,0.0312,False,Padi,tanpa_leverage_tinggi,135
+Rata-rata global,-,135,5,9.623,12.2677,8.39,-0.0582,-0.0008,-0.0056,0.004,2,0.8125,False,Padi,tanpa_leverage_tinggi,135
+Rata-rata per wilayah,-,135,5,9.6399,12.263,8.4732,-0.0574,0.0,0.0,0.0,0,1.0,False,Padi,tanpa_leverage_tinggi,135
+Median per wilayah,-,135,5,9.1598,11.9001,7.578,0.0043,0.0583,0.0197,0.1544,4,0.1875,False,Padi,tanpa_leverage_tinggi,135
+Ridge,Iklim+ENSO,135,5,9.7185,12.3442,8.4996,-0.0714,-0.0133,-0.063,0.0163,2,0.8125,False,Padi,tanpa_leverage_tinggi,135
+Panel FE,Iklim+ENSO,135,5,29.492,35.412,24.7979,-7.8172,-7.3389,-29.5925,-1.0995,0,1.0,False,Padi,tanpa_leverage_tinggi,135
+Bayes FE,Iklim+ENSO,135,5,26.1032,30.7898,22.9973,-5.6657,-5.3041,-21.6747,-0.7201,0,1.0,False,Padi,tanpa_leverage_tinggi,135
+Nol,-,189,7,8.7028,11.1957,7.268,0.0,-0.0001,-0.0002,-0.0,1,0.9922,False,Padi,target_di_clip,189
+Rata-rata global,-,189,7,8.7021,11.1949,7.2683,0.0001,0.0,-0.0,0.0001,5,0.2266,False,Padi,target_di_clip,189
+Rata-rata per wilayah,-,189,7,8.7021,11.195,7.2678,0.0001,0.0,0.0,0.0,0,1.0,False,Padi,target_di_clip,189
+Median per wilayah,-,189,7,8.3162,10.8336,6.518,0.0636,0.0635,0.0044,0.1091,5,0.2266,False,Padi,target_di_clip,189
+Ridge,Iklim+ENSO,189,7,9.5531,12.774,7.4504,-0.3018,-0.302,-0.4697,-0.0089,2,0.9375,False,Padi,target_di_clip,189
+Panel FE,Iklim+ENSO,189,7,21.4976,29.796,15.448,-6.083,-6.0838,-20.6532,-0.64,0,1.0,False,Padi,target_di_clip,189
+Bayes FE,Iklim+ENSO,189,7,20.1831,27.3666,15.2991,-4.975,-4.9758,-19.0887,-0.5865,1,0.9922,False,Padi,target_di_clip,189
+Nol,-,144,9,9.9863,13.6436,7.4275,0.0,0.0004,-0.0009,0.0016,7,0.0898,False,Jagung,utama,144
+Rata-rata global,-,144,9,9.988,13.6451,7.4311,-0.0002,0.0001,-0.0015,0.0019,5,0.5,False,Jagung,utama,144
+Rata-rata per wilayah,-,144,9,9.9894,13.6461,7.4229,-0.0004,0.0,0.0,0.0,0,1.0,False,Jagung,utama,144
+Median per wilayah,-,144,9,10.4132,14.3176,7.7662,-0.1012,-0.1008,-0.1459,-0.0456,4,0.7461,False,Jagung,utama,144
+Ridge,Iklim+ENSO,144,9,10.9111,14.7903,8.134,-0.1752,-0.1747,-0.2746,-0.0015,4,0.7461,False,Jagung,utama,144
+Nol,-,136,9,10.0533,13.7973,7.3295,0.0,0.0002,-0.0007,0.0008,5,0.5,False,Jagung,tanpa_kota,136
+Rata-rata global,-,136,9,10.0541,13.7983,7.328,-0.0002,0.0,-0.0007,0.0007,4,0.7461,False,Jagung,tanpa_kota,136
+Rata-rata per wilayah,-,136,9,10.0542,13.7983,7.3634,-0.0002,0.0,0.0,0.0,0,1.0,False,Jagung,tanpa_kota,136
+Median per wilayah,-,136,9,10.4681,14.4831,7.6605,-0.1019,-0.1017,-0.1493,-0.0439,4,0.7461,False,Jagung,tanpa_kota,136
+Ridge,Iklim+ENSO,136,9,10.8109,14.8246,7.9523,-0.1545,-0.1543,-0.2633,0.0316,5,0.5,False,Jagung,tanpa_kota,136
+Panel FE,Iklim+ENSO,136,9,13.5736,18.6699,11.0764,-0.831,-0.8308,-1.482,-0.0783,2,0.9805,False,Jagung,tanpa_kota,136
+Bayes FE,Iklim+ENSO,136,9,12.0498,16.501,8.8321,-0.4303,-0.4301,-0.8524,0.0213,4,0.7461,False,Jagung,tanpa_kota,136
+Nol,-,112,7,9.7111,13.0385,7.7565,0.0,-0.0242,-0.04,-0.0057,1,0.9922,False,Jagung,tanpa_leverage_tinggi,112
+Rata-rata global,-,112,7,9.7205,13.0271,7.4372,0.0017,-0.0224,-0.0314,-0.0131,0,1.0,False,Jagung,tanpa_leverage_tinggi,112
+Rata-rata per wilayah,-,112,7,9.6653,12.8838,7.7525,0.0236,0.0,0.0,0.0,0,1.0,False,Jagung,tanpa_leverage_tinggi,112
+Median per wilayah,-,112,7,10.1536,13.5306,8.2378,-0.0769,-0.1029,-0.1695,-0.0203,2,0.9375,False,Jagung,tanpa_leverage_tinggi,112
+Ridge,Iklim+ENSO,112,7,10.3316,13.8239,7.8774,-0.1241,-0.1513,-0.2806,0.0068,2,0.9375,False,Jagung,tanpa_leverage_tinggi,112
+Panel FE,Iklim+ENSO,112,7,12.7768,17.3183,10.5093,-0.7642,-0.8068,-1.5456,-0.022,1,0.9922,False,Jagung,tanpa_leverage_tinggi,112
+Bayes FE,Iklim+ENSO,112,7,11.2859,15.0203,9.5433,-0.3271,-0.3592,-0.7329,0.0959,3,0.7734,False,Jagung,tanpa_leverage_tinggi,112
+Nol,-,144,9,9.9023,13.376,7.4275,0.0,0.0006,-0.0008,0.002,7,0.0898,False,Jagung,target_di_clip,144
+Rata-rata global,-,144,9,9.9039,13.3775,7.4311,-0.0002,0.0004,-0.0014,0.0023,5,0.5,False,Jagung,target_di_clip,144
+Rata-rata per wilayah,-,144,9,9.9063,13.3799,7.4229,-0.0006,0.0,0.0,0.0,0,1.0,False,Jagung,target_di_clip,144
+Median per wilayah,-,144,9,10.3291,14.0337,7.7662,-0.1008,-0.1001,-0.1473,-0.044,4,0.7461,False,Jagung,target_di_clip,144
+Ridge,Iklim+ENSO,144,9,10.827,14.5208,8.134,-0.1785,-0.1778,-0.2829,0.0006,4,0.7461,False,Jagung,target_di_clip,144
+Panel FE,Iklim+ENSO,144,9,13.3801,17.9913,11.0034,-0.8091,-0.8081,-1.4279,-0.1166,2,0.9805,False,Jagung,target_di_clip,144
+Bayes FE,Iklim+ENSO,144,9,11.6718,15.6364,9.105,-0.3665,-0.3657,-0.7256,0.0109,4,0.7461,False,Jagung,target_di_clip,144
+Nol,-,171,8,19.474,28.4282,14.338,0.0,0.0323,-0.0916,0.1512,5,0.3633,False,Cabai Rawit,utama,171
+Rata-rata global,-,171,8,19.5013,28.4206,13.8696,0.0005,0.0329,-0.0969,0.15,4,0.6367,False,Cabai Rawit,utama,171
+Rata-rata per wilayah,-,171,8,19.658,28.8994,14.3321,-0.0334,0.0,0.0,0.0,0,1.0,False,Cabai Rawit,utama,171
+Median per wilayah,-,171,8,19.383,28.7632,12.82,-0.0237,0.0094,-0.0239,0.0505,3,0.8555,False,Cabai Rawit,utama,171
+Ridge,Iklim+ENSO,171,8,20.368,28.703,15.2664,-0.0194,0.0135,-0.0963,0.1272,4,0.6367,False,Cabai Rawit,utama,171
+Nol,-,141,8,18.7609,26.7691,14.546,0.0,0.0302,0.0056,0.0572,6,0.1445,False,Cabai Rawit,tanpa_kota,141
+Rata-rata global,-,141,8,18.7701,26.8085,14.5489,-0.0029,0.0273,0.0021,0.0563,5,0.3633,False,Cabai Rawit,tanpa_kota,141
+Rata-rata per wilayah,-,141,8,18.9082,27.1825,14.6266,-0.0311,0.0,0.0,0.0,0,1.0,False,Cabai Rawit,tanpa_kota,141
+Median per wilayah,-,141,8,18.7454,27.0113,14.0,-0.0182,0.0126,-0.0375,0.0596,5,0.3633,False,Cabai Rawit,tanpa_kota,141
+Ridge,Iklim+ENSO,141,8,18.9753,27.1016,15.1593,-0.025,0.0059,-0.0032,0.0185,5,0.3633,False,Cabai Rawit,tanpa_kota,141
+Panel FE,Iklim+ENSO,141,8,20.2568,28.5836,16.0813,-0.1402,-0.1057,-0.2053,-0.0196,2,0.9648,False,Cabai Rawit,tanpa_kota,141
+Bayes FE,Iklim+ENSO,141,8,18.9863,27.3459,14.363,-0.0436,-0.0121,-0.0269,-0.0013,5,0.3633,False,Cabai Rawit,tanpa_kota,141
+Nol,-,131,6,19.0101,28.8872,12.834,0.0,0.0416,-0.1224,0.1889,4,0.3438,False,Cabai Rawit,tanpa_leverage_tinggi,131
+Rata-rata global,-,131,6,19.0949,28.8721,12.5454,0.0011,0.0426,-0.1185,0.2009,4,0.3438,False,Cabai Rawit,tanpa_leverage_tinggi,131
+Rata-rata per wilayah,-,131,6,19.365,29.5075,13.0682,-0.0434,0.0,0.0,0.0,0,1.0,False,Cabai Rawit,tanpa_leverage_tinggi,131
+Median per wilayah,-,131,6,19.0738,29.2838,11.79,-0.0276,0.0151,-0.0278,0.0696,3,0.6562,False,Cabai Rawit,tanpa_leverage_tinggi,131
+Ridge,Iklim+ENSO,131,6,20.2267,29.3438,14.1054,-0.0319,0.0111,-0.1291,0.1557,3,0.6562,False,Cabai Rawit,tanpa_leverage_tinggi,131
+Panel FE,Iklim+ENSO,131,6,20.488,29.8797,15.1744,-0.0699,-0.0254,-0.0563,0.0132,3,0.6562,False,Cabai Rawit,tanpa_leverage_tinggi,131
+Bayes FE,Iklim+ENSO,131,6,19.5233,29.5443,13.3545,-0.046,-0.0025,-0.0128,0.0071,4,0.3438,False,Cabai Rawit,tanpa_leverage_tinggi,131
+Nol,-,171,8,17.6329,23.2788,14.338,0.0,0.0422,-0.0473,0.1402,5,0.3633,False,Cabai Rawit,target_di_clip,171
+Rata-rata global,-,171,8,17.6286,23.2768,14.0068,0.0002,0.0424,-0.0491,0.144,4,0.6367,False,Cabai Rawit,target_di_clip,171
+Rata-rata per wilayah,-,171,8,17.868,23.7861,14.3321,-0.0441,0.0,0.0,0.0,0,1.0,False,Cabai Rawit,target_di_clip,171
+Median per wilayah,-,171,8,17.6019,23.6594,13.039,-0.033,0.0106,-0.0221,0.0528,4,0.6367,False,Cabai Rawit,target_di_clip,171
+Ridge,Iklim+ENSO,171,8,18.4637,23.6374,14.7909,-0.031,0.0125,-0.0496,0.0725,5,0.3633,False,Cabai Rawit,target_di_clip,171
+Panel FE,Iklim+ENSO,171,8,18.8574,24.1069,15.2166,-0.0724,-0.0272,-0.0718,0.0271,3,0.8555,False,Cabai Rawit,target_di_clip,171
+Bayes FE,Iklim+ENSO,171,8,18.0079,23.7689,14.1469,-0.0426,0.0014,-0.0109,0.0132,5,0.3633,False,Cabai Rawit,target_di_clip,171

@@ -1,0 +1,11 @@
+Komoditas,Kabupaten_Kota,Tahun,Yield,Median_Wilayah,Rasio_ke_Median_Tahun,Z_Robust,Flag_ekstrem_mad,Flag_ekstrem_iqr,Flag_kandidat_kesalahan,Flag_keputusan_manual,Dipakai,Baris_Sumber,File_Sumber
+Cabai Rawit,KOTA BANDUNG,2020,7.2,8.56,0.07,-0.2,False,False,True,False,True,76,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BANDUNG,2021,2.0,8.56,0.02,-1.65,False,False,True,False,True,103,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BANDUNG,2023,5.36,8.56,0.05,-0.53,False,False,True,False,True,157,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BANDUNG,2024,8.56,8.56,0.11,0.0,False,False,True,False,True,184,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BEKASI,2018,3.58,121.44,0.04,-6.83,True,True,True,False,True,24,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA DEPOK,2019,3.5,32.5,0.04,-1.33,False,False,True,False,True,52,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA DEPOK,2020,6.0,32.5,0.06,-0.99,False,False,True,False,True,79,Produktivitas Cabai Rawit Lengkap.csv
+Jagung,BANDUNG,2018,1.0,54.94,0.02,-8.51,True,False,True,False,True,5,Produktivitas Jagung Lengkap.csv
+Jagung,BANDUNG,2019,2.0,54.94,0.03,-7.04,True,False,True,False,True,6,Produktivitas Jagung Lengkap.csv
+Jagung,BANDUNG,2020,3.0,54.94,0.05,-6.18,True,False,True,False,True,7,Produktivitas Jagung Lengkap.csv

@@ -1,0 +1,11 @@
+Komoditas,Tahun,Fase,n,y_rata2,pred_Nol|-,RMSE_Nol|-,pred_Rata-rata per wilayah|-,RMSE_Rata-rata per wilayah|-,pred_Ridge|ENSO saja,RMSE_Ridge|ENSO saja,pred_Bayes FE|Iklim lokal,RMSE_Bayes FE|Iklim lokal,pred_Random Forest|Iklim+ENSO,RMSE_Random Forest|Iklim+ENSO
+Padi,2015,El Nino,27,1.221,0.0,5.916,-0.002,5.916,2.604,5.952,,,,
+Padi,2020,La Nina,27,-8.923,0.0,10.278,-0.002,10.277,-0.156,10.143,,,,
+Jagung,2015,El Nino,17,-11.895,0.0,18.892,0.028,18.896,,,-9.431,14.773,,
+Jagung,2020,La Nina,18,-12.945,0.0,24.315,0.035,24.398,,,1.269,24.873,,
+Jagung,2021,La Nina,18,4.519,0.0,23.602,0.014,23.592,,,1.188,22.706,,
+Jagung,2022,La Nina,14,12.614,0.0,22.48,0.027,22.476,,,11.803,19.014,,
+Cabai Rawit,2020,La Nina,23,1.549,0.0,32.299,0.482,32.922,,,,,-2.776,32.448
+Cabai Rawit,2021,La Nina,23,6.784,0.0,25.146,-0.89,29.104,,,,,4.363,24.312
+Cabai Rawit,2022,La Nina,23,4.773,0.0,33.465,0.763,31.373,,,,,0.64,33.094
+Cabai Rawit,2023,El Nino,23,4.232,0.0,33.524,-0.387,34.015,,,,,-2.984,34.129

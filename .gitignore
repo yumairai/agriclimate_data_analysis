@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Backup
+_backup*/
+backup/
+
+# Temporary files
+*.tmp
+*.log
+
+# Large generated datasets
+01_data/synthetic/
+
+# Model artifacts
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Archives
+*.zip
+*.rar
+*.7z

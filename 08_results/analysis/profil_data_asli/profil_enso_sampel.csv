@@ -1,0 +1,4 @@
+Komoditas,n_tahun_sampel,Tahun_sampel,n_tahun_El_Nino,Tahun_El_Nino,n_tahun_La_Nina,Nilai_unik_fitur_ENSO
+Padi,7,2015 2016 2017 2018 2019 2020 2025,1,2015,1,Nino_JJASON_t=7 Nino_JJASON_tm1=7
+Jagung,9,2015 2016 2017 2018 2019 2020 2021 2022 2024,1,2015,3,Nino_JJASON_t=9 Nino_JJASON_tm1=9
+Cabai Rawit,8,2018 2019 2020 2021 2022 2023 2024 2025,1,2023,3,Nino_JJASON_t=8 Nino_JJASON_tm1=8

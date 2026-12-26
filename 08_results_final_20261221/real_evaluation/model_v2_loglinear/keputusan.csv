@@ -1,0 +1,4 @@
+Komoditas,Model,FiturSet,Skill_vs_REF,CI_bawah,Tahun_menang,Skenario_dengan_sinyal,Interpretabilitas
+Cabai Rawit,Panel FE,ENSO saja,0.013,0.011,6/8,0/0,tinggi
+Cabai Rawit,Bayes FE,ENSO saja,0.006,0.005,6/8,0/0,tinggi
+Cabai Rawit,Bayes FE,Iklim lokal,0.001,0.0,6/8,0/0,tinggi

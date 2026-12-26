@@ -1,0 +1,59 @@
+LANJUTAN DIAGNOSIS (K1, K2) | 2026-12-18T00:31:46
+versi: ['V0_replika', 'V3_bersih'] | pangsa: [0.0, 0.2, 0.4] | seed: [0, 1, 2, 3, 4]
+
+=== K2. Konsentrasi galat di satu fold (Ridge, Iklim+ENSO) ===
+                   skill_gabungan_median  skill_gabungan_min  porsi_fold_terburuk_median  seed_dengan_porsi_di_atas_50persen  skill_tanpa_fold_terburuk_median  alpha_di_tepi_rata_per_skenario  fold_terburuk_juga_z_tertinggi  n_seed
+Versi      Pangsa                                                                                                                                                                                                                      
+V0_replika 0.0                    -0.258              -0.552                       0.305                                 0.0                            -0.224                              4.4                             0.0       5
+           0.2                    -0.226              -0.493                       0.381                                 0.0                            -0.027                              6.0                             0.0       5
+           0.4                    -0.209              -0.780                       0.343                                 0.0                            -0.101                              5.6                             0.2       5
+V3_bersih  0.0                    -0.225              -1.216                       0.317                                 0.2                            -0.125                              5.4                             0.0       5
+           0.2                    -0.271              -1.249                       0.291                                 0.2                             0.009                              5.4                             0.6       5
+           0.4                    -0.333              -1.996                       0.383                                 0.2                             0.041                              5.2                             0.6       5
+
+=== K2. Fold terburuk (jumlah seed) ===
+fold_terburuk      2015  2016  2019  2020  2025
+Versi      Pangsa                              
+V0_replika 0.0        1     0     1     1     2
+           0.2        2     0     0     1     2
+           0.4        3     1     0     0     1
+V3_bersih  0.0        1     0     0     0     4
+           0.2        0     3     1     0     1
+           0.4        0     3     2     0     0
+
+=== K1. Spearman: jarak fitur vs kerugian terhadap acuan ===
+        Versi  n_fold  spearman(z_maks, log rasio RMSE uji)       p
+0  V0_replika     105                                 0.367  0.0001
+1   V3_bersih     105                                 0.122  0.2136
+
+=== K1. Kerugian per kelompok z_maks ===
+                       n_fold  rasio_rmse_median  bias_abs_model_median  bias_abs_REF_median
+Versi      kelompok_z                                                                       
+V0_replika <=1             15              0.999                  5.877                5.567
+           1-2             30              1.015                  9.401                9.859
+           2-3             30              0.993                  4.988                5.253
+           >3              30              1.207                 12.822                6.112
+V3_bersih  <=1             15              1.033                  8.920                7.992
+           1-2             30              0.981                  6.616                6.782
+           2-3             30              0.975                  6.323                6.618
+           >3              30              1.057                 11.066                6.327
+
+=== K1. Jarak fitur per fold V3_bersih p0.2 s0 ===
+     Fold_uji  z_maks     fitur_z_maks  n_fitur_di_luar_rentang     alpha  bias_model  bias_REF  rasio_rmse_uji
+140      2015   5.047    Nino_JJASON_t                        2   316.228     -13.495   -12.843           1.029
+141      2016   5.804  Nino_JJASON_tm1                        3    10.000      41.544     2.046           5.942
+142      2017   2.583         Hujan_B0                        2  1000.000      13.352    14.852           0.922
+143      2018   0.983         Hujan_B0                        0  1000.000      10.025    10.134           0.994
+144      2019   1.486            SM_B3                        1  1000.000      -5.570    -6.570           0.922
+145      2020   2.709         Hujan_B1                        3  1000.000      -9.604    -9.993           0.972
+146      2025   1.776         Hujan_B1                        1   316.228       4.280     8.990           0.919
+
+=== K1. Jarak fitur per fold V0_replika p0.2 s0 ===
+    Fold_uji  z_maks     fitur_z_maks  n_fitur_di_luar_rentang     alpha  bias_model  bias_REF  rasio_rmse_uji
+35      2015   5.047    Nino_JJASON_t                        2   316.228     -21.903   -15.266           1.357
+36      2016   5.804  Nino_JJASON_tm1                        3  1000.000       3.832    -0.676           1.126
+37      2017   2.583         Hujan_B0                        2  1000.000      10.810    11.750           0.942
+38      2018   0.983         Hujan_B0                        0  1000.000       6.785     7.374           0.954
+39      2019   1.486            SM_B3                        1  1000.000      10.269     9.272           1.078
+40      2020   2.709         Hujan_B1                        3  1000.000     -12.383   -12.516           0.994
+41      2025   1.776         Hujan_B1                        1  1000.000      -5.123    -3.853           1.030

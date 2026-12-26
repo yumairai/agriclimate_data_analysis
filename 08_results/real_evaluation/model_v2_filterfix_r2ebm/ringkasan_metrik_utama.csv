@@ -1,0 +1,11 @@
+Model,FiturSet,n_baris,n_tahun,MAE,RMSE,MedAE,Skill_vs_Nol,Skill_vs_REF,CI_REF_bawah,CI_REF_atas,Tahun_menang_vs_REF,p_tanda,Ada_sinyal,Komoditas
+Nol,-,144,9,9.9863,13.6436,7.4275,0.0,0.0004,-0.0009,0.0017,7,0.0898,False,Jagung
+Rata-rata global,-,144,9,9.988,13.6451,7.4311,-0.0002,0.0001,-0.0014,0.0018,5,0.5,False,Jagung
+Rata-rata per wilayah,-,144,9,9.9894,13.6461,7.4229,-0.0004,0.0,0.0,0.0,0,1.0,False,Jagung
+Median per wilayah,-,144,9,10.4132,14.3176,7.7662,-0.1012,-0.1008,-0.1438,-0.0417,4,0.7461,False,Jagung
+Ridge,ENSO saja,144,9,10.6406,14.3234,8.1747,-0.1021,-0.1017,-0.2172,0.0084,5,0.5,False,Jagung
+Ridge,Iklim lokal,144,9,9.4225,13.0691,6.7275,0.0824,0.0828,-0.0093,0.1621,6,0.2539,False,Jagung
+Ridge,Iklim+ENSO,144,9,10.9111,14.7903,8.134,-0.1752,-0.1747,-0.2786,-0.0034,4,0.7461,False,Jagung
+EBM sederhana,ENSO saja,144,9,10.9463,14.549,7.9703,-0.1371,-0.1367,-0.2862,0.0021,3,0.9102,False,Jagung
+EBM sederhana,Iklim lokal,144,9,9.0684,12.5048,6.8633,0.16,0.1603,0.0635,0.237,7,0.0898,True,Jagung
+EBM sederhana,Iklim+ENSO,144,9,9.8896,13.5081,7.5132,0.0198,0.0201,-0.1233,0.1596,4,0.7461,False,Jagung

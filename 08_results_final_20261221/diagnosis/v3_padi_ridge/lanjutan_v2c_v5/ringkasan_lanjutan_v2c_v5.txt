@@ -1,0 +1,66 @@
+LANJUTAN V2c/V5 (L1, L2) | 2026-12-18T01:49:33
+versi L1: ['V2c_34thn', 'V5_34thn_bersih'] | versi L2: ['V0_replika', 'V3_bersih', 'V2c_34thn', 'V5_34thn_bersih'] | pangsa: [0.0, 0.2, 0.4] | seed: [0, 1, 2] | ambang z: 3.0
+
+=== L1. Ridge | Iklim+ENSO ===
+                        Skill_median  Skill_min  Skill_maks  Rasio_RMSE_median   Daya  Plafon_median  n_tahun_uji
+Versi           Pangsa                                                                                           
+V2c_34thn       0.0           -0.023     -0.063      -0.010              1.012  0.000         -0.000         34.0
+                0.2            0.021     -0.032       0.055              0.990  0.000          0.062         34.0
+                0.4            0.166      0.013       0.230              0.913  0.667          0.271         34.0
+V5_34thn_bersih 0.0           -0.021     -0.027      -0.010              1.010  0.000         -0.000         34.0
+                0.2            0.089      0.001       0.213              0.954  0.667          0.194         34.0
+                0.4            0.238      0.138       0.351              0.873  0.667          0.395         34.0
+
+=== L1. Bayes FE | Iklim+ENSO ===
+                        Skill_median  Skill_min  Skill_maks  Rasio_RMSE_median   Daya  Plafon_median  n_tahun_uji
+Versi           Pangsa                                                                                           
+V2c_34thn       0.0           -0.056     -0.074      -0.035              1.028  0.000         -0.000         34.0
+                0.2           -0.003     -0.086       0.070              1.002  0.000          0.062         34.0
+                0.4            0.149      0.027       0.230              0.922  0.667          0.271         34.0
+V5_34thn_bersih 0.0           -0.034     -0.070      -0.006              1.017  0.000         -0.000         34.0
+                0.2            0.075      0.016       0.212              0.962  0.333          0.194         34.0
+                0.4            0.230      0.159       0.351              0.877  0.667          0.395         34.0
+
+=== L1. Ridge | ENSO saja ===
+                        Skill_median  Skill_min  Skill_maks  Rasio_RMSE_median  Daya  Plafon_median  n_tahun_uji
+Versi           Pangsa                                                                                          
+V2c_34thn       0.0           -0.017     -0.028      -0.009              1.008   0.0         -0.000         34.0
+                0.2           -0.018     -0.023       0.019              1.009   0.0          0.062         34.0
+                0.4           -0.002     -0.016       0.064              1.001   0.0          0.271         34.0
+V5_34thn_bersih 0.0           -0.011     -0.019      -0.010              1.005   0.0         -0.000         34.0
+                0.2           -0.002     -0.015       0.045              1.001   0.0          0.194         34.0
+                0.4            0.014     -0.002       0.076              0.993   0.0          0.395         34.0
+
+=== L1. Panel FE | Iklim+ENSO ===
+                        Skill_median  Skill_min  Skill_maks  Rasio_RMSE_median   Daya  Plafon_median  n_tahun_uji
+Versi           Pangsa                                                                                           
+V2c_34thn       0.0           -0.066     -0.076      -0.035              1.033  0.000         -0.000         34.0
+                0.2           -0.021     -0.090       0.069              1.010  0.000          0.062         34.0
+                0.4            0.143      0.024       0.229              0.926  0.667          0.271         34.0
+V5_34thn_bersih 0.0           -0.035     -0.077      -0.006              1.018  0.000         -0.000         34.0
+                0.2            0.068      0.013       0.211              0.965  0.333          0.194         34.0
+                0.4            0.227      0.158       0.350              0.879  0.667          0.395         34.0
+
+=== L2. Skill Ridge Iklim+ENSO: dalam vs luar rentang (z_maks > 3.0) dan per fase ENSO ===
+                        n_fold  skill_gabungan  skill_dalam_rentang  n_fold_dalam  skill_luar_rentang  n_fold_luar  skill_El_Nino  n_El_Nino  skill_La_Nina  skill_Netral  porsi_SSE_fold_terburuk  alpha_di_tepi_porsi
+Versi           Pangsa                                                                                                                                                                                                 
+V0_replika      0.0        7.0          -0.258                0.009           5.0              -1.854          2.0         -1.928        1.0         -0.129         0.020                    0.305                0.714
+                0.2        7.0          -0.226               -0.012           5.0              -0.496          2.0         -0.516        1.0         -0.006        -0.025                    0.344                0.857
+                0.4        7.0          -0.209               -0.040           5.0              -0.390          2.0         -0.301        1.0          0.007        -0.191                    0.295                1.000
+V2c_34thn       0.0       34.0          -0.023               -0.023          34.0                 NaN          0.0         -0.095        7.0         -0.025        -0.016                    0.215                0.941
+                0.2       34.0           0.021                0.021          34.0                 NaN          0.0          0.045        7.0          0.029         0.008                    0.130                0.853
+                0.4       34.0           0.166                0.166          34.0                 NaN          0.0          0.167        7.0          0.141         0.166                    0.098                0.000
+V3_bersih       0.0        7.0          -0.225               -0.032           5.0              -1.148          2.0         -0.622        1.0         -0.042        -0.185                    0.256                0.857
+                0.2        7.0          -0.271               -0.017           5.0              -0.682          2.0         -0.060        1.0         -0.036        -0.389                    0.291                0.857
+                0.4        7.0          -0.612                0.041           5.0              -1.809          2.0          0.072        1.0         -0.013        -0.928                    0.479                0.857
+V5_34thn_bersih 0.0       34.0          -0.021               -0.021          34.0                 NaN          0.0         -0.019        7.0         -0.032        -0.000                    0.069                1.000
+                0.2       34.0           0.089                0.089          34.0                 NaN          0.0          0.070        7.0          0.005         0.142                    0.077                0.235
+                0.4       34.0           0.238                0.238          34.0                 NaN          0.0          0.188        7.0          0.118         0.312                    0.084                0.000
+
+=== L2. Jumlah fold (tahun uji) per fase ENSO ===
+Fase             El Nino  La Nina  Netral
+Versi                                    
+V0_replika             1        1       5
+V2c_34thn              7       10      17
+V3_bersih              1        1       5
+V5_34thn_bersih        7       10      17

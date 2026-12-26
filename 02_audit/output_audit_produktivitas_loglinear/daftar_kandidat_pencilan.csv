@@ -1,0 +1,32 @@
+Komoditas,Kabupaten_Kota,Tahun,Yield,Median_Wilayah,Z_Robust,IQR_Batas_Bawah,IQR_Batas_Atas,Pencilan,Dipakai,Baris_Sumber,File_Sumber
+Cabai Rawit,MAJALENGKA,2024,82.09,119.76,-2.99,84.89,166.64,IQR saja,True,173,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,PANGANDARAN,2018,33.96,57.62,-3.01,41.22,85.98,IQR saja,True,19,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,SUBANG,2024,73.97,134.03,-3.4,88.43,201.11,IQR saja,True,176,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,CIREBON,2025,138.68,77.64,3.7,55.18,117.23,MAD dan IQR,True,199,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BEKASI,2018,3.58,121.44,-6.83,41.13,391.82,MAD dan IQR,True,24,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BOGOR,2019,170.0,129.28,4.84,116.03,145.39,MAD dan IQR,True,47,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA SUKABUMI,2024,13.39,88.33,-6.06,43.79,188.31,MAD dan IQR,True,183,Produktivitas Cabai Rawit Lengkap.csv
+Jagung,BANDUNG BARAT,2015,44.37,68.12,-2.99,46.48,93.82,IQR saja,True,11,Produktivitas Jagung Lengkap.csv
+Jagung,CIAMIS,2016,86.02,70.62,1.36,53.22,85.26,IQR saja,True,39,Produktivitas Jagung Lengkap.csv
+Jagung,KUNINGAN,2024,48.91,67.98,-2.62,50.59,88.74,IQR saja,True,181,Produktivitas Jagung Lengkap.csv
+Jagung,SUMEDANG,2021,91.11,77.23,2.66,67.54,89.49,IQR saja,True,233,Produktivitas Jagung Lengkap.csv
+Jagung,CIREBON,2020,63.12,77.31,-4.06,63.21,90.84,MAD dan IQR,True,61,Produktivitas Jagung Lengkap.csv
+Jagung,PANGANDARAN,2015,34.26,63.6,-8.11,43.35,86.29,MAD dan IQR,True,191,Produktivitas Jagung Lengkap.csv
+Jagung,PURWAKARTA,2015,54.26,66.92,-4.19,60.16,73.12,MAD dan IQR,True,200,Produktivitas Jagung Lengkap.csv
+Jagung,BANDUNG,2018,1.0,54.94,-8.51,0.02,8175.4,MAD saja,True,5,Produktivitas Jagung Lengkap.csv
+Jagung,BANDUNG,2019,2.0,54.94,-7.04,0.02,8175.4,MAD saja,True,6,Produktivitas Jagung Lengkap.csv
+Jagung,BANDUNG,2020,3.0,54.94,-6.18,0.02,8175.4,MAD saja,True,7,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA TASIKMALAYA,2021,75.53,47.14,6.84,23.16,153.53,MAD saja,True,170,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA TASIKMALAYA,2024,75.54,47.14,6.85,23.16,153.53,MAD saja,True,172,Produktivitas Jagung Lengkap.csv
+Padi,CIANJUR,2019,66.52,56.8,3.16,51.53,63.68,IQR saja,True,41,Produktivitas Padi Lengkap.csv
+Padi,CIREBON,2019,70.21,57.96,2.95,50.78,67.13,IQR saja,True,48,Produktivitas Padi Lengkap.csv
+Padi,KOTA BEKASI,2019,68.77,56.01,2.07,45.24,65.41,IQR saja,True,91,Produktivitas Padi Lengkap.csv
+Padi,KUNINGAN,2025,51.73,60.65,-3.18,56.11,67.33,IQR saja,True,142,Produktivitas Padi Lengkap.csv
+Padi,MAJALENGKA,2019,73.56,61.28,2.42,52.01,73.29,IQR saja,True,147,Produktivitas Padi Lengkap.csv
+Padi,PANGANDARAN,2019,71.02,56.16,2.58,47.85,66.39,IQR saja,True,154,Produktivitas Padi Lengkap.csv
+Padi,SUBANG,2019,75.69,61.84,3.39,51.85,71.06,IQR saja,True,168,Produktivitas Padi Lengkap.csv
+Padi,BANDUNG,2019,73.62,58.74,4.52,51.38,68.24,MAD dan IQR,True,6,Produktivitas Padi Lengkap.csv
+Padi,BEKASI,2019,68.09,51.28,4.04,42.6,61.66,MAD dan IQR,True,20,Produktivitas Padi Lengkap.csv
+Padi,KARAWANG,2019,73.91,59.06,4.49,51.32,70.62,MAD dan IQR,True,70,Produktivitas Padi Lengkap.csv
+Padi,KOTA SUKABUMI,2019,76.83,59.8,5.01,50.0,75.23,MAD dan IQR,True,126,Produktivitas Padi Lengkap.csv
+Padi,PURWAKARTA,2019,65.87,54.42,3.82,48.81,61.28,MAD dan IQR,True,161,Produktivitas Padi Lengkap.csv

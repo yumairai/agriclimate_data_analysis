@@ -1,0 +1,40 @@
+Fitur,Jenis,Variabel,Window,Agregasi,Akhir_Bulan_t,Komoditas,Kausal_sampai_Mei
+Hujan_B0,iklim,Hujan,B0,mean,0,semua,True
+Hujan_B1,iklim,Hujan,B1,mean,3,semua,True
+Hujan_B2,iklim,Hujan,B2,mean,6,semua,False
+Hujan_B3,iklim,Hujan,B3,mean,10,semua,False
+Hujan_B3L,iklim,Hujan,B3L,mean,0,semua,True
+SM_B0,iklim,SM,B0,mean,0,semua,True
+SM_B1,iklim,SM,B1,mean,3,semua,True
+SM_B2,iklim,SM,B2,mean,6,semua,False
+SM_B3,iklim,SM,B3,mean,10,semua,False
+SM_B3L,iklim,SM,B3L,mean,0,semua,True
+Suhu_B0,iklim,Suhu,B0,mean,0,semua,True
+Suhu_B1,iklim,Suhu,B1,mean,3,semua,True
+Suhu_B2,iklim,Suhu,B2,mean,6,semua,False
+Suhu_B3,iklim,Suhu,B3,mean,10,semua,False
+Suhu_B3L,iklim,Suhu,B3L,mean,0,semua,True
+PET_B0,iklim,PET,B0,mean,0,semua,True
+PET_B1,iklim,PET,B1,mean,3,semua,True
+PET_B2,iklim,PET,B2,mean,6,semua,False
+PET_B3,iklim,PET,B3,mean,10,semua,False
+PET_B3L,iklim,PET,B3L,mean,0,semua,True
+BulanBasah_Tahun,iklim,Hujan,TAHUN,n_basah,12,semua,False
+BulanKering_Tahun,iklim,Hujan,TAHUN,n_kering,12,semua,False
+BulanKering_B3,iklim,Hujan,B3,n_kering,10,semua,False
+HujanZ_Max_Tahun,iklim,Hujan,TAHUN,max,12,semua,False
+SM_Min_Tahun,iklim,SM,TAHUN,min,12,semua,False
+HujanHarianMax_Max_Tahun,iklim,HujanMax,TAHUN,max,12,semua,False
+HariHujan_Mean_Tahun,iklim,HariHujan,TAHUN,mean,12,semua,False
+Lama_Hujan__padi,iklim_window_lama,Hujan,LAMA_PADI,mean,4,Padi,True
+Lama_SM__padi,iklim_window_lama,SM,LAMA_PADI,mean,4,Padi,True
+Lama_Suhu__padi,iklim_window_lama,Suhu,LAMA_PADI,mean,4,Padi,True
+Lama_Hujan__jagung,iklim_window_lama,Hujan,LAMA_JAGUNG,mean,3,Jagung,True
+Lama_SM__jagung,iklim_window_lama,SM,LAMA_JAGUNG,mean,3,Jagung,True
+Lama_Suhu__jagung,iklim_window_lama,Suhu,LAMA_JAGUNG,mean,3,Jagung,True
+Lama_Hujan__cabai_rawit,iklim_window_lama,Hujan,LAMA_CABAI,mean,12,Cabai Rawit,False
+Lama_SM__cabai_rawit,iklim_window_lama,SM,LAMA_CABAI,mean,12,Cabai Rawit,False
+Lama_Suhu__cabai_rawit,iklim_window_lama,Suhu,LAMA_CABAI,mean,12,Cabai Rawit,False
+Nino_JJASON_t,enso,ONI,"[(0, 6, 11)]",mean,11,semua,False
+Nino_JJASON_tm1,enso,ONI,"[(-1, 6, 11)]",mean,0,semua,True
+Nino_NDJF,enso,ONI,"[(-1, 11, 12), (0, 1, 2)]",mean,2,semua,True

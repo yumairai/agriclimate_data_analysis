@@ -1,0 +1,13 @@
+Komoditas,Versi,FP,MDE,Catatan,Daya_p0.00,Daya_p0.05,Daya_p0.10,Daya_p0.20,Daya_p0.40
+Cabai Rawit,V0_replika,0.0,>0.40,,0.0,0.0,0.05,0.05,0.1
+Cabai Rawit,V2c_34thn,0.0,0.20,,0.0,0.2,0.7,0.9,1.0
+Cabai Rawit,V5_34thn_bersih,0.0,0.20,,0.0,0.25,0.65,0.9,1.0
+Cabai Rawit,V6_ideal,1.0,n/a,FP tidak bermakna (fitur lokal sintetis membawa sinyal pada pangsa 0),1.0,1.0,1.0,1.0,1.0
+Jagung,V0_replika,0.05,>0.40,,0.05,0.2,0.2,0.45,0.55
+Jagung,V2c_34thn,0.0,0.20,,0.0,0.35,0.65,0.8,0.95
+Jagung,V5_34thn_bersih,0.05,0.20,,0.05,0.3,0.5,0.8,0.95
+Jagung,V6_ideal,1.0,n/a,FP tidak bermakna (fitur lokal sintetis membawa sinyal pada pangsa 0),1.0,1.0,1.0,1.0,1.0
+Padi,V0_replika,0.0,>0.40,,0.0,0.0,0.0,0.0,0.05
+Padi,V2c_34thn,0.0,>0.40,,0.0,0.0,0.0,0.05,0.45
+Padi,V5_34thn_bersih,0.0,0.40,,0.0,0.0,0.0,0.45,0.8
+Padi,V6_ideal,1.0,n/a,FP tidak bermakna (fitur lokal sintetis membawa sinyal pada pangsa 0),1.0,1.0,1.0,1.0,1.0

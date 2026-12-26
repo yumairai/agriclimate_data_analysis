@@ -1,0 +1,4 @@
+Komoditas,Baris,Dipakai,Tahun_layak,Tahun_tidak_layak,Rentang_berurutan_terpanjang,Tahun_pergeseran_seragam,%Variansi_oleh_tahun (loglinear_loo),%Leverage_tinggi (loglinear_full),Nol_tidak_panen,Nol_perlu_konfirmasi,Nilai_rendah_ditandai (tetap dipakai)
+Padi,189,189,"[2015, 2016, 2017, 2018, 2019, 2020, 2025]","[2021, 2022, 2023, 2024]",2015-2020 (6 tahun),[2019],60.4,14.3,0,0,0
+Jagung,243,181,"[2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024]",[2023],2015-2022 (8 tahun),[],3.6,7.3,12,23,3
+Cabai Rawit,216,207,"[2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]",[],2018-2025 (8 tahun),[],2.7,1.4,4,5,7

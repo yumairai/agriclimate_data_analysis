@@ -1,0 +1,234 @@
+DIAGNOSIS Padi | mulai 2026-12-17T23:07:14 | selesai 2026-12-17T23:17:38
+versi: ['V0_replika', 'V3_bersih'] | pangsa: [0.0, 0.05, 0.1, 0.2, 0.4] | seed: [0, 1, 2, 3, 4] | permutasi: 30
+sklearn 1.9.1 | pandas 3.1.2 | numpy 2.5.5
+sha256_16: {'generator_dummy.py': 'f02d2318e836bc65', 'oni': '5edfae5aa0130a63', 'Iklim_Jabar_Bulanan_v2_1991_2000.csv': '534815ee8807d834', 'Iklim_Jabar_Bulanan_v2_2001_2012.csv': '39b77b5faedfab5e', 'Iklim_Jabar_Bulanan_v2_2013_2025.csv': 'f74e3f8899301bb9', 'dataset_model_padi.csv': '667c6f7229da77b0', 'yield_anomaly_fold_padi.csv': '28721e8dbacf37ea'}
+
+=== A. Skill median, Ridge, Iklim+ENSO ===
+                   Skill_median  Skill_min  Skill_maks  Rasio_RMSE_median  Daya  Plafon_median
+Versi      Pangsa                                                                             
+V0_replika 0.00          -0.258     -0.552       0.041              1.122   0.0         -0.000
+           0.05          -0.487     -0.538      -0.091              1.219   0.0         -0.112
+           0.10          -0.354     -0.436      -0.140              1.163   0.0         -0.146
+           0.20          -0.226     -0.493      -0.090              1.107   0.0         -0.132
+           0.40          -0.209     -0.780      -0.049              1.099   0.0          0.119
+V3_bersih  0.00          -0.225     -1.216      -0.019              1.107   0.0         -0.000
+           0.05          -0.140     -0.629      -0.033              1.068   0.0          0.104
+           0.10          -0.139     -0.685      -0.029              1.067   0.0          0.172
+           0.20          -0.271     -1.249      -0.015              1.127   0.0          0.274
+           0.40          -0.333     -1.996       0.020              1.154   0.0          0.452
+
+=== A. Skill median, Bayes FE, Iklim+ENSO ===
+                   Skill_median  Skill_min  Skill_maks  Rasio_RMSE_median  Daya  Plafon_median
+Versi      Pangsa                                                                             
+V0_replika 0.00          -0.278     -1.185       0.038              1.130   0.0         -0.000
+           0.05          -0.401     -1.184       0.088              1.184   0.0         -0.112
+           0.10          -0.532     -1.234      -0.016              1.238   0.0         -0.146
+           0.20          -0.824     -1.400      -0.287              1.351   0.0         -0.132
+           0.40          -1.553     -1.917      -0.951              1.598   0.0          0.119
+V3_bersih  0.00          -1.209     -1.372      -0.260              1.486   0.0         -0.000
+           0.05          -2.030     -2.743      -1.231              1.741   0.0          0.104
+           0.10          -2.306     -3.285      -1.759              1.818   0.0          0.172
+           0.20          -2.985     -3.772      -2.261              1.996   0.0          0.274
+           0.40          -3.364     -4.154      -2.901              2.089   0.0          0.452
+
+=== A. Skill median, Ridge, ENSO saja ===
+                   Skill_median  Skill_min  Skill_maks  Rasio_RMSE_median  Daya  Plafon_median
+Versi      Pangsa                                                                             
+V0_replika 0.00          -0.082     -0.635      -0.039              1.040   0.0         -0.000
+           0.05          -0.210     -0.637      -0.029              1.100   0.0         -0.112
+           0.10          -0.458     -0.687      -0.008              1.208   0.0         -0.146
+           0.20          -0.674     -1.093       0.054              1.294   0.0         -0.132
+           0.40          -0.268     -0.611      -0.143              1.126   0.0          0.119
+V3_bersih  0.00          -0.024     -0.823       0.136              1.012   0.0         -0.000
+           0.05          -0.388     -0.849       0.062              1.178   0.0          0.104
+           0.10          -0.121     -1.399       0.005              1.059   0.0          0.172
+           0.20          -0.316     -1.736       0.001              1.147   0.0          0.274
+           0.40          -1.339     -2.030      -0.164              1.529   0.0          0.452
+
+=== B. Ringkasan fold rinci ('V3_bersih', 0.2, 0) ===
+                                     nilai
+folds                               7.0000
+alpha_di_tepi                       4.0000
+alpha_median                     1000.0000
+rmse_uji_dibagi_latih (median)      1.9953
+fold_model_lebih_buruk_dari_REF     2.0000
+porsi_SSE_model_tingkat_tahun       0.8023
+porsi_SSE_REF_tingkat_tahun         0.5550
+maks_selisih_scaler_latih           0.0000
+min_selisih_scaler_gabungan         0.1276
+
+=== B. Rincian fold rinci ('V3_bersih', 0.2, 0) ===
+   Fold_uji  n_tahun_latih  p_fitur  rank_tahunan  share_antar_tahun     alpha  alpha_di_tepi  rmse_cv_dalam  rmse_latih  rmse_uji  rmse_uji_REF  bias_model  bias_REF  sse_tahun_model  sse_dalam_model  sse_tahun_REF  sse_dalam_REF
+0      2015              6        6             5              0.881   316.228          False          9.160       6.459    15.386        14.947     -13.495   -12.843         4916.891         1474.566       4453.622       1578.436
+1      2016              6        6             5              0.872    10.000          False          7.075       5.251    42.066         7.079      41.544     2.046        46598.595         1178.202        112.992       1239.981
+2      2017              6        6             5              0.870  1000.000           True         10.524       7.711    15.385        16.681      13.352    14.852         4813.734         1577.418       5955.755       1557.053
+3      2018              6        6             5              0.885  1000.000           True         10.685       8.047    11.667        11.735      10.025    10.134         2713.780          961.152       2772.990        945.244
+4      2019              6        6             5              0.882  1000.000           True         11.216       8.421     7.904         8.571      -5.570    -6.570          837.530          849.287       1165.440        817.868
+5      2020              6        6             5              0.859  1000.000           True          9.809       7.773    11.796        12.133      -9.604    -9.993         2490.565         1266.204       2696.235       1278.380
+6      2025              6        6             5              0.873   316.228          False         10.299       7.334    17.927        19.506       4.280     8.990          494.595         8182.440       2181.925       8091.369
+
+=== B. Ringkasan fold banding ('V0_replika', 0.2, 0) ===
+                                     nilai
+folds                               7.0000
+alpha_di_tepi                       6.0000
+alpha_median                     1000.0000
+rmse_uji_dibagi_latih (median)      1.5070
+fold_model_lebih_buruk_dari_REF     4.0000
+porsi_SSE_model_tingkat_tahun       0.6691
+porsi_SSE_REF_tingkat_tahun         0.5947
+maks_selisih_scaler_latih           0.0000
+min_selisih_scaler_gabungan         0.1276
+
+=== B. Rincian fold banding ('V0_replika', 0.2, 0) ===
+   Fold_uji  n_tahun_latih  p_fitur  rank_tahunan  share_antar_tahun     alpha  alpha_di_tepi  rmse_cv_dalam  rmse_latih  rmse_uji  rmse_uji_REF  bias_model  bias_REF  sse_tahun_model  sse_dalam_model  sse_tahun_REF  sse_dalam_REF
+0      2015              6        6             5              0.881   316.228          False          8.278       6.213    23.150        17.053     -21.903   -15.266        12952.717         1516.588       6292.038       1560.015
+1      2016              6        6             5              0.872  1000.000           True         11.770       8.968     7.989         7.094       3.832    -0.676          396.507         1326.535         12.332       1346.431
+2      2017              6        6             5              0.870  1000.000           True         11.308       8.661    13.052        13.861      10.810    11.750         3155.369         1444.042       3727.997       1459.183
+3      2018              6        6             5              0.885  1000.000           True         12.097       9.084     8.947         9.379       6.785     7.374         1243.067          918.458       1467.989        907.157
+4      2019              6        6             5              0.882  1000.000           True         11.249       8.458    12.243        11.359      10.269     9.272         2847.102         1199.933       2321.106       1162.803
+5      2020              6        6             5              0.859  1000.000           True          9.631       7.936    14.016        14.107     -12.383   -12.516         4139.988         1163.918       4229.641       1143.655
+6      2025              6        6             5              0.873  1000.000           True         11.110       8.878    14.557        14.136      -5.123    -3.853          708.727         5012.556        400.897       4994.438
+
+=== C. Skill median Ridge per alpha tetap (kolom = versi, pangsa) ===
+Versi     V0_replika               V3_bersih              
+Pangsa           0.0    0.2    0.4       0.0    0.2    0.4
+Alpha                                                     
+0.01          -0.861 -1.031 -1.742    -1.594 -3.770 -4.328
+0.0316228     -0.858 -1.030 -1.739    -1.590 -3.755 -4.308
+0.1           -0.847 -1.028 -1.729    -1.577 -3.707 -4.246
+0.316228      -0.816 -1.021 -1.698    -1.539 -3.563 -4.062
+1             -0.736 -1.003 -1.617    -1.436 -3.177 -3.579
+3.16228       -0.583 -0.969 -1.456    -1.104 -2.610 -2.687
+10            -0.415 -0.900 -1.216    -0.565 -1.420 -1.609
+31.6228       -0.307 -0.740 -0.891    -0.223 -0.635 -0.699
+100           -0.226 -0.488 -0.511    -0.085 -0.212 -0.214
+316.228       -0.125 -0.252 -0.220    -0.055 -0.026 -0.002
+1000          -0.060 -0.103 -0.076    -0.011  0.020  0.037
+CV            -0.258 -0.226 -0.209    -0.225 -0.271 -0.333
+
+=== D. Distorsi target fold rinci ('V3_bersih', 0.2, 0) ===
+   Fold_uji  n_tahun_latih  SD_target_latih  SD_target_uji  SD_selisih_latih  SD_selisih_uji  Rata_selisih_uji  Rata_y_uji  Rata_A_benar_uji  Rata_E_iklim_uji  Leverage_uji_rata
+0      2015              6            8.191          7.792             3.340           2.974            -1.187     -12.842           -11.655            -5.156              0.508
+1      2016              6            9.613          6.904             3.410           3.253             3.200       2.044            -1.156             1.468              0.322
+2      2017              6            8.085          7.740             4.033           3.638             5.616      14.852             9.236             2.880              0.220
+3      2018              6            9.039          6.030             3.711           3.421             3.793      10.134             6.342             1.468              0.173
+4      2019              6            9.239          5.608             3.275           2.309             0.601      -6.573            -7.173            -7.931              0.170
+5      2020              6            8.618          7.011             3.342           2.236            -0.443      -9.997            -9.553            -2.557              0.211
+6      2025              6            9.445         17.636             3.607          16.523             7.150       8.984             1.834             2.501              3.381
+
+=== D. Korelasi target uji vs komponen sebenarnya rinci ('V3_bersih', 0.2, 0) ===
+                                   nilai
+korelasi_baris(y_uji, A_benar)     0.857
+korelasi_baris(y_uji, E_iklim)     0.616
+korelasi_tahunan(y_uji, A_benar)   0.990
+korelasi_tahunan(y_uji, E_iklim)   0.848
+SD_E_iklim_tahunan                 4.227
+SD_y_uji_tahunan                  10.878
+
+=== D. Distorsi target fold banding ('V0_replika', 0.2, 0) ===
+   Fold_uji  n_tahun_latih  SD_target_latih  SD_target_uji  SD_selisih_latih  SD_selisih_uji  Rata_selisih_uji  Rata_y_uji  Rata_A_benar_uji  Rata_E_iklim_uji  Leverage_uji_rata
+0      2015              6            7.892          7.746             6.741           2.986            -3.577     -15.265           -11.688            -5.156              0.508
+1      2016              6            9.751          7.193             6.793           3.284             0.514      -0.681            -1.196             1.468              0.322
+2      2017              6            8.901          7.491             7.124           3.562             2.615      11.744             9.130             2.880              0.220
+3      2018              6            9.566          5.908             6.953           3.366             0.985       7.369             6.385             1.468              0.173
+4      2019              6            9.276          6.687             3.363           2.730            16.518       9.269            -7.249            -7.931              0.170
+5      2020              6            8.353          6.630             6.657           2.261            -2.923     -12.527            -9.604            -2.557              0.211
+6      2025              6            9.584         13.864             6.452          12.744            -5.647      -3.863             1.784             2.501              3.381
+
+=== D. Korelasi target uji vs komponen sebenarnya banding ('V0_replika', 0.2, 0) ===
+                                   nilai
+korelasi_baris(y_uji, A_benar)     0.731
+korelasi_baris(y_uji, E_iklim)     0.224
+korelasi_tahunan(y_uji, A_benar)   0.725
+korelasi_tahunan(y_uji, E_iklim)   0.248
+SD_E_iklim_tahunan                 4.227
+SD_y_uji_tahunan                  10.656
+
+=== E. Uji permutasi tahun fitur (Ridge) ===
+  Skenario       Versi  Pangsa  Seed    FiturSet  skill_asli  skill_nol_rata  skill_nol_sd  skill_nol_p05  skill_nol_p95  p_permutasi
+0    rinci   V3_bersih     0.2     0  Iklim+ENSO      -1.249          -0.324         0.542         -1.695          0.044        0.903
+1    rinci   V3_bersih     0.2     0   ENSO saja      -1.736          -0.354         0.441         -1.241          0.002        1.000
+2  banding  V0_replika     0.2     0  Iklim+ENSO      -0.226          -0.526         0.616         -1.592         -0.002        0.484
+3  banding  V0_replika     0.2     0   ENSO saja      -0.674          -0.390         0.550         -1.636          0.057        0.839
+
+=== F. Oracle (satu fitur E_iklim sebenarnya) vs 6 fitur asli vs plafon ===
+                   Oracle_Bayes FE  Oracle_Panel FE  Oracle_Ridge  Plafon_median  Skill_6fitur_Ridge
+Versi      Pangsa                                                                                   
+V0_replika 0.0               0.000            0.000        -0.000         -0.000              -0.258
+           0.2              -0.335           -0.342        -0.294         -0.132              -0.226
+           0.4              -0.024           -0.024        -0.142          0.119              -0.209
+V3_bersih  0.0               0.000            0.000        -0.000         -0.000              -0.225
+           0.2               0.259            0.261         0.113          0.274              -0.271
+           0.4               0.460            0.460         0.401          0.452              -0.333
+
+=== G. Jackknife tahun uji rinci ('V3_bersih', 0.2, 0) (Ridge, Iklim+ENSO) ===
+             Fase    n        SSE    SSE_REF  Skill_tahun  Porsi_SSE_REF  Skill_tanpa_tahun_ini
+Tahun                                                                                          
+2015      El Nino   27   6391.457   6032.058       -0.060          0.173                 -1.497
+2016       Netral   27  47776.797   1352.973      -34.312          0.039                  0.087
+2017       Netral   27   6391.152   7512.808        0.149          0.216                 -1.633
+2018       Netral   27   3674.933   3718.235        0.012          0.107                 -1.399
+2019       Netral   27   1686.818   1983.308        0.149          0.057                 -1.333
+2020      La Nina   27   3756.769   3974.615        0.055          0.114                 -1.416
+2025       Netral   27   8677.036  10273.293        0.155          0.295                 -1.835
+GABUNGAN      NaN  189  78354.962  34847.290       -1.249          1.000                    NaN
+
+=== G. Jackknife tahun uji banding ('V0_replika', 0.2, 0) (Ridge, Iklim+ENSO) ===
+             Fase    n        SSE    SSE_REF  Skill_tahun  Porsi_SSE_REF  Skill_tanpa_tahun_ini
+Tahun                                                                                          
+2015      El Nino   27  14469.306   7852.053       -0.843          0.253                 -0.017
+2016       Netral   27   1723.042   1358.763       -0.268          0.044                 -0.224
+2017       Netral   27   4599.411   5187.181        0.113          0.167                 -0.294
+2018       Netral   27   2161.524   2375.146        0.090          0.077                 -0.252
+2019       Netral   27   4047.035   3483.908       -0.162          0.112                 -0.234
+2020      La Nina   27   5303.906   5373.295        0.013          0.173                 -0.276
+2025       Netral   27   5721.283   5395.335       -0.060          0.174                 -0.260
+GABUNGAN      NaN  189  38025.507  31025.681       -0.226          1.000                    NaN
+
+=== H. Padi data asli, ringkasan ===
+       Model     FiturSet  n_tahun  Skill_vs_REF  CI_REF_bawah  CI_REF_atas  Tahun_menang_vs_REF    RMSE     MAE  Ada_sinyal
+4      Ridge    ENSO saja        7        -0.002        -0.031        0.011                    3  11.327   8.723       False
+5      Ridge  Iklim lokal        7        -0.058        -0.146       -0.017                    2  11.638   9.021       False
+6      Ridge   Iklim+ENSO        7        -0.298        -0.456       -0.020                    1  12.890   9.581       False
+7   Panel FE    ENSO saja        7        -0.941        -3.725        0.063                    4  15.766  13.141       False
+8   Panel FE  Iklim lokal        7        -0.207        -0.593       -0.037                    1  12.429  10.401       False
+9   Panel FE   Iklim+ENSO        7        -6.004       -18.909       -0.662                    0  29.945  21.632       False
+10  Bayes FE    ENSO saja        7        -0.863        -3.304        0.037                    3  15.446  12.917       False
+11  Bayes FE  Iklim lokal        7        -0.224        -0.564       -0.079                    0  12.520  10.439       False
+12  Bayes FE   Iklim+ENSO        7        -4.906       -17.284       -0.667                    1  27.497  20.299       False
+
+=== H. Padi data asli, jackknife (Ridge, Iklim+ENSO) ===
+             Fase    n        SSE    SSE_REF  Skill_tahun  Porsi_SSE_REF  Skill_tanpa_tahun_ini
+Tahun                                                                                          
+2015      El Nino   27   1076.668    983.863       -0.094          0.041                 -0.306
+2016       Netral   27   1179.979   1156.256       -0.021          0.048                 -0.312
+2017       Netral   27   1629.614   1756.397        0.072          0.073                 -0.327
+2018       Netral   27   2138.455   1874.552       -0.141          0.077                 -0.311
+2019       Netral   27  18325.874  11697.963       -0.567          0.483                 -0.046
+2020      La Nina   27   3129.107   2854.138       -0.096          0.118                 -0.325
+2025       Netral   27   3922.184   3873.758       -0.013          0.160                 -0.352
+GABUNGAN      NaN  189  31401.881  24196.927       -0.298          1.000                    NaN
+
+=== I. Skill acuan per-wilayah / global terhadap tebak nol ===
+Versi                         V0_replika  V3_bersih
+Model                 Pangsa                       
+Rata-rata global      0.00           0.0        0.0
+                      0.05           0.0        0.0
+                      0.10           0.0        0.0
+                      0.20           0.0        0.0
+                      0.40          -0.0       -0.0
+Rata-rata per wilayah 0.00           0.0        0.0
+                      0.05           0.0        0.0
+                      0.10           0.0        0.0
+                      0.20           0.0        0.0
+                      0.40           0.0        0.0
+
+=== I. Selisih Skill_vs_Nol - Skill_vs_REF ===
+                     median    min    max
+Versi      Model                         
+V0_replika Bayes FE     0.0 -0.000  0.001
+           Panel FE     0.0 -0.000  0.001
+           Ridge        0.0 -0.000  0.001
+V3_bersih  Bayes FE     0.0 -0.001  0.001
+           Panel FE     0.0 -0.001  0.002
+           Ridge        0.0 -0.001  0.000

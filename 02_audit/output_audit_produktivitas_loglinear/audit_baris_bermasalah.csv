@@ -1,0 +1,120 @@
+Komoditas,Kabupaten_Kota,Tahun,Yield,Dipakai,Catatan_Audit,N_Wilayah_Nilai_Sama,Rasio_ke_Median_Tahun,Z_Robust,Baris_Sumber,File_Sumber
+Cabai Rawit,CIREBON,2025,138.68,True,"ekstrem_mad, ekstrem_iqr",1.0,1.183478409284861,3.699745328573886,199,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,MAJALENGKA,2024,82.09,True,ekstrem_iqr,1.0,1.0875728669846316,-2.990051298905394,173,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,SUBANG,2024,73.97,True,ekstrem_iqr,1.0,0.9799947005829358,-3.4006400654649864,176,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KARAWANG,2022,16.11,True,rendah_relatif,1.0,0.15736263736263736,-3.3139260352427016,124,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KARAWANG,2025,23.38,True,rendah_relatif,1.0,0.19952210274790919,-1.7446984987328311,205,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,PANGANDARAN,2018,33.96,True,ekstrem_iqr,1.0,0.4037089871611983,-3.0112425301624683,19,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BOGOR,2019,170.0,True,"ekstrem_mad, ekstrem_iqr",1.0,1.8982748031935681,4.837115512221373,47,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA SUKABUMI,2020,0.0,False,nol_perlu_konfirmasi,,,,75,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA SUKABUMI,2021,0.0,False,nol_perlu_konfirmasi,,,,102,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA SUKABUMI,2022,0.0,False,nol_perlu_konfirmasi,,,,129,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA SUKABUMI,2024,13.39,True,"rendah_relatif, ekstrem_mad, ekstrem_iqr",1.0,0.17739798622151562,-6.059612771212009,183,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BANDUNG,2018,0.0,False,nol_perlu_konfirmasi,,,,22,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BANDUNG,2019,15.5,True,rendah_relatif,1.0,0.1730779967617665,0.6744907594765952,49,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BANDUNG,2020,7.2,True,"rendah_absolut, rendah_relatif, kandidat_kesalahan",1.0,0.07497656982193064,-0.19655044310882147,76,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BANDUNG,2021,2.0,True,"rendah_absolut, rendah_relatif, kandidat_kesalahan",1.0,0.01874414245548266,-1.6516962715044468,103,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BANDUNG,2023,5.36,True,"rendah_absolut, rendah_relatif, kandidat_kesalahan",1.0,0.05368052078117176,-0.5318045603172172,157,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BANDUNG,2024,8.56,True,"rendah_absolut, rendah_relatif, kandidat_kesalahan",1.0,0.11340752517223106,0.0,184,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA CIREBON,2018,0.0,False,nol_tidak_panen,,,,23,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA CIREBON,2019,0.0,False,nol_tidak_panen,,,,50,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA CIREBON,2020,0.0,False,nol_tidak_panen,,,,77,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA CIREBON,2023,0.0,False,nol_tidak_panen,,,,158,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA CIREBON,2024,10.0,True,rendah_relatif,1.0,0.13248542660307366,-0.8139931085647086,185,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA CIREBON,2025,15.17,True,rendah_relatif,1.0,0.1294589520395972,-0.5349884103884818,212,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA BEKASI,2018,3.58,True,"rendah_absolut, rendah_relatif, ekstrem_mad, ekstrem_iqr, kandidat_kesalahan",1.0,0.042558250118877795,-6.831439444545883,24,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA DEPOK,2019,3.5,True,"rendah_absolut, rendah_relatif, kandidat_kesalahan",1.0,0.03908212830104405,-1.3260868387140314,52,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA DEPOK,2020,6.0,True,"rendah_absolut, rendah_relatif, kandidat_kesalahan",1.0,0.062480474851608875,-0.993399854483042,79,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA DEPOK,2021,20.0,True,rendah_relatif,1.0,0.18744142455482662,-0.2502668641522347,106,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA DEPOK,2022,15.0,True,rendah_relatif,1.0,0.14652014652014653,-0.4278340301193659,133,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA CIMAHI,2018,0.0,False,nol_perlu_konfirmasi,,,,26,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA CIMAHI,2023,21.98,True,rendah_relatif,1.0,0.22013019529293942,-0.9777109544075551,161,Produktivitas Cabai Rawit Lengkap.csv
+Cabai Rawit,KOTA CIMAHI,2025,21.83,True,rendah_relatif,1.0,0.18629458952039596,-0.9832416295336894,215,Produktivitas Cabai Rawit Lengkap.csv
+Jagung,BOGOR,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,36,Produktivitas Jagung Lengkap.csv
+Jagung,BOGOR,2024,73.44,False,nilai_sama_antar_wilayah,10.0,1.0,,37,Produktivitas Jagung Lengkap.csv
+Jagung,BANDUNG,2017,0.0,False,nol_perlu_konfirmasi,,,,4,Produktivitas Jagung Lengkap.csv
+Jagung,BANDUNG,2018,1.0,True,"rendah_absolut, rendah_relatif, ekstrem_mad, kandidat_kesalahan",1.0,0.01506704836522525,-8.511785456364612,5,Produktivitas Jagung Lengkap.csv
+Jagung,BANDUNG,2019,2.0,True,"rendah_absolut, rendah_relatif, ekstrem_mad, kandidat_kesalahan",1.0,0.030974136595942392,-7.037554253853837,6,Produktivitas Jagung Lengkap.csv
+Jagung,BANDUNG,2020,3.0,True,"rendah_absolut, rendah_relatif, ekstrem_mad, kandidat_kesalahan",1.0,0.04912395611593254,-6.175184282991976,7,Produktivitas Jagung Lengkap.csv
+Jagung,CIAMIS,2016,86.02,True,ekstrem_iqr,1.0,1.263606316562615,1.358229120939656,39,Produktivitas Jagung Lengkap.csv
+Jagung,KUNINGAN,2024,48.91,True,ekstrem_iqr,1.0,0.6659858387799564,-2.622164138680098,181,Produktivitas Jagung Lengkap.csv
+Jagung,CIREBON,2020,63.12,True,"ekstrem_mad, ekstrem_iqr",1.0,1.0335680366792206,-4.0557127358952805,61,Produktivitas Jagung Lengkap.csv
+Jagung,SUMEDANG,2021,91.11,True,ekstrem_iqr,1.0,1.299158705261657,2.664310433928276,233,Produktivitas Jagung Lengkap.csv
+Jagung,PURWAKARTA,2015,54.26,True,"ekstrem_mad, ekstrem_iqr",1.0,0.8868911408957175,-4.19421137775676,200,Produktivitas Jagung Lengkap.csv
+Jagung,PURWAKARTA,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,207,Produktivitas Jagung Lengkap.csv
+Jagung,PURWAKARTA,2024,73.44,False,nilai_sama_antar_wilayah,10.0,1.0,,208,Produktivitas Jagung Lengkap.csv
+Jagung,KARAWANG,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,90,Produktivitas Jagung Lengkap.csv
+Jagung,KARAWANG,2024,73.44,False,nilai_sama_antar_wilayah,10.0,1.0,,91,Produktivitas Jagung Lengkap.csv
+Jagung,BEKASI,2017,60.0,False,nilai_beku,1.0,0.8817046289493018,,22,Produktivitas Jagung Lengkap.csv
+Jagung,BEKASI,2018,60.0,False,nilai_beku,1.0,0.9040229019135151,,23,Produktivitas Jagung Lengkap.csv
+Jagung,BEKASI,2019,60.0,False,nilai_beku,1.0,0.9292240978782718,,24,Produktivitas Jagung Lengkap.csv
+Jagung,BEKASI,2020,60.0,False,nilai_beku,1.0,0.9824791223186508,,25,Produktivitas Jagung Lengkap.csv
+Jagung,BEKASI,2021,0.0,False,nol_perlu_konfirmasi,,,,26,Produktivitas Jagung Lengkap.csv
+Jagung,BEKASI,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,27,Produktivitas Jagung Lengkap.csv
+Jagung,BEKASI,2024,73.44,False,nilai_sama_antar_wilayah,10.0,1.0,,28,Produktivitas Jagung Lengkap.csv
+Jagung,BANDUNG BARAT,2015,44.37,True,ekstrem_iqr,1.0,0.7252370055573717,-2.9887107416523686,11,Produktivitas Jagung Lengkap.csv
+Jagung,PANGANDARAN,2015,34.26,True,"ekstrem_mad, ekstrem_iqr",1.0,0.5599869238313174,-8.111154683708227,191,Produktivitas Jagung Lengkap.csv
+Jagung,PANGANDARAN,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,198,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BOGOR,2017,0.0,False,nol_perlu_konfirmasi,,,,121,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BOGOR,2018,0.0,False,nol_perlu_konfirmasi,,,,122,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BOGOR,2019,0.0,False,nol_perlu_konfirmasi,,,,123,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BOGOR,2021,0.0,False,nol_perlu_konfirmasi,,,,125,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BOGOR,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,126,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BOGOR,2024,73.44,False,nilai_sama_antar_wilayah,10.0,1.0,,127,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA SUKABUMI,2017,0.0,False,nol_perlu_konfirmasi,,,,157,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA SUKABUMI,2018,0.0,False,nol_perlu_konfirmasi,,,,158,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA SUKABUMI,2019,0.0,False,nol_perlu_konfirmasi,,,,159,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA SUKABUMI,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,162,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA SUKABUMI,2024,73.44,False,nilai_sama_antar_wilayah,10.0,1.0,,163,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BANDUNG,2015,0.0,False,nol_tidak_panen,,,,92,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BANDUNG,2016,0.0,False,nol_tidak_panen,,,,93,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BANDUNG,2017,0.0,False,nol_tidak_panen,,,,94,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BANDUNG,2018,0.0,False,nol_tidak_panen,,,,95,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BANDUNG,2019,0.0,False,nol_tidak_panen,,,,96,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BANDUNG,2020,0.0,False,nol_tidak_panen,,,,97,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BANDUNG,2021,0.0,False,nol_tidak_panen,,,,98,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BANDUNG,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,99,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BANDUNG,2024,73.44,False,nilai_sama_antar_wilayah,10.0,1.0,,100,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIREBON,2017,0.0,False,nol_tidak_panen,,,,139,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIREBON,2018,0.0,False,nol_tidak_panen,,,,140,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIREBON,2019,0.0,False,nol_tidak_panen,,,,141,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIREBON,2020,0.0,False,nol_tidak_panen,,,,142,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIREBON,2021,0.0,False,nol_tidak_panen,,,,143,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIREBON,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,144,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIREBON,2024,73.44,False,nilai_sama_antar_wilayah,10.0,1.0,,145,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BEKASI,2017,0.0,False,nol_perlu_konfirmasi,,,,112,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BEKASI,2018,0.0,False,nol_perlu_konfirmasi,,,,113,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BEKASI,2019,0.0,False,nol_perlu_konfirmasi,,,,114,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BEKASI,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,117,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA BEKASI,2024,73.44,False,nilai_sama_antar_wilayah,10.0,1.0,,118,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA DEPOK,2015,0.0,False,nol_perlu_konfirmasi,,,,146,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA DEPOK,2017,0.0,False,nol_perlu_konfirmasi,,,,148,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA DEPOK,2018,0.0,False,nol_perlu_konfirmasi,,,,149,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA DEPOK,2019,0.0,False,nol_perlu_konfirmasi,,,,150,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA DEPOK,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,153,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA DEPOK,2024,73.44,False,nilai_sama_antar_wilayah,10.0,1.0,,154,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIMAHI,2015,0.0,False,nol_perlu_konfirmasi,,,,128,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIMAHI,2017,0.0,False,nol_perlu_konfirmasi,,,,130,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIMAHI,2018,0.0,False,nol_perlu_konfirmasi,,,,131,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIMAHI,2019,0.0,False,nol_perlu_konfirmasi,,,,132,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA CIMAHI,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,135,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA TASIKMALAYA,2017,0.0,False,nol_perlu_konfirmasi,,,,166,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA TASIKMALAYA,2018,0.0,False,nol_perlu_konfirmasi,,,,167,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA TASIKMALAYA,2019,0.0,False,nol_perlu_konfirmasi,,,,168,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA TASIKMALAYA,2021,75.53,True,ekstrem_mad,1.0,1.0769998574076716,6.843831555596843,170,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA TASIKMALAYA,2022,75.7,False,nilai_sama_antar_wilayah,13.0,1.0,,171,Produktivitas Jagung Lengkap.csv
+Jagung,KOTA TASIKMALAYA,2024,75.54,True,ekstrem_mad,1.0,1.0285947712418302,6.845753558778111,172,Produktivitas Jagung Lengkap.csv
+Padi,CIANJUR,2019,66.52,True,ekstrem_iqr,1.0,0.9769422822734615,3.1593265719524233,41,Produktivitas Padi Lengkap.csv
+Padi,BANDUNG,2019,73.62,True,"ekstrem_mad, ekstrem_iqr",1.0,1.0812160375972977,4.515916043608019,6,Produktivitas Padi Lengkap.csv
+Padi,KUNINGAN,2025,51.73,True,ekstrem_iqr,1.0,0.8900550584996558,-3.1816350274927085,142,Produktivitas Padi Lengkap.csv
+Padi,CIREBON,2019,70.21,True,ekstrem_iqr,1.0,1.0311352621530325,2.9471482657005748,48,Produktivitas Padi Lengkap.csv
+Padi,MAJALENGKA,2019,73.56,True,ekstrem_iqr,1.0,1.0803348509325892,2.4202455201569455,147,Produktivitas Padi Lengkap.csv
+Padi,SUBANG,2019,75.69,True,ekstrem_iqr,1.0,1.11161697752974,3.3861050287247587,168,Produktivitas Padi Lengkap.csv
+Padi,PURWAKARTA,2019,65.87,True,"ekstrem_mad, ekstrem_iqr",1.0,0.9673960934057865,3.819027385950031,161,Produktivitas Padi Lengkap.csv
+Padi,KARAWANG,2019,73.91,True,"ekstrem_mad, ekstrem_iqr",1.0,1.0854751064767219,4.4858852096203705,70,Produktivitas Padi Lengkap.csv
+Padi,BEKASI,2019,68.09,True,"ekstrem_mad, ekstrem_iqr",1.0,1.0,4.041469805676407,20,Produktivitas Padi Lengkap.csv
+Padi,PANGANDARAN,2019,71.02,True,ekstrem_iqr,1.0,1.043031282126597,2.5824292687285717,154,Produktivitas Padi Lengkap.csv
+Padi,KOTA SUKABUMI,2019,76.83,True,"ekstrem_mad, ekstrem_iqr",1.0,1.128359524159201,5.0117905584591504,126,Produktivitas Padi Lengkap.csv
+Padi,KOTA BEKASI,2019,68.77,True,ekstrem_iqr,1.0,1.0099867822000292,2.065963133040418,91,Produktivitas Padi Lengkap.csv
+Padi,KOTA DEPOK,2025,53.69,True,"konsistensi_tidak_cocok, luas_kecil",1.0,0.923778389538885,-0.9122334098032154,121,Produktivitas Padi Lengkap.csv
+Padi,KOTA CIMAHI,2025,59.33,True,luas_kecil,1.0,1.0208189951823814,0.0,107,Produktivitas Padi Lengkap.csv

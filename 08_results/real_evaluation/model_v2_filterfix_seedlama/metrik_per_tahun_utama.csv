@@ -1,0 +1,241 @@
+Model,FiturSet,Tahun,n,RMSE,MAE
+EBM sederhana,ENSO saja,2015,27,5.8553,4.2103
+EBM sederhana,ENSO saja,2016,27,12.7999,11.8167
+EBM sederhana,ENSO saja,2017,27,7.3646,5.8538
+EBM sederhana,ENSO saja,2018,27,13.1586,12.4996
+EBM sederhana,ENSO saja,2019,27,21.7304,20.8878
+EBM sederhana,ENSO saja,2020,27,8.1121,7.0989
+EBM sederhana,ENSO saja,2025,27,16.5046,12.689
+EBM sederhana,Iklim lokal,2015,27,11.6681,10.3823
+EBM sederhana,Iklim lokal,2016,27,7.3564,5.4718
+EBM sederhana,Iklim lokal,2017,27,7.365,5.9329
+EBM sederhana,Iklim lokal,2018,27,9.9106,8.5778
+EBM sederhana,Iklim lokal,2019,27,19.0916,18.0356
+EBM sederhana,Iklim lokal,2020,27,14.6907,13.8096
+EBM sederhana,Iklim lokal,2025,27,14.2349,10.7502
+EBM sederhana,Iklim+ENSO,2015,27,7.4655,6.3279
+EBM sederhana,Iklim+ENSO,2016,27,12.1333,11.0319
+EBM sederhana,Iklim+ENSO,2017,27,7.2804,5.6923
+EBM sederhana,Iklim+ENSO,2018,27,10.2745,9.3133
+EBM sederhana,Iklim+ENSO,2019,27,20.9046,19.999
+EBM sederhana,Iklim+ENSO,2020,27,11.6873,10.7242
+EBM sederhana,Iklim+ENSO,2025,27,15.6657,11.7477
+Median per wilayah,-,2015,27,6.7267,5.1089
+Median per wilayah,-,2016,27,6.5581,4.8219
+Median per wilayah,-,2017,27,7.692,5.3534
+Median per wilayah,-,2018,27,7.7571,6.8926
+Median per wilayah,-,2019,27,19.9756,18.9064
+Median per wilayah,-,2020,27,9.2067,7.8921
+Median per wilayah,-,2025,27,12.2032,9.5267
+Nol,-,2015,27,5.9164,4.6335
+Nol,-,2016,27,6.4695,4.5783
+Nol,-,2017,27,8.0292,5.4297
+Nol,-,2018,27,8.3202,7.5783
+Nol,-,2019,27,20.7347,19.85
+Nol,-,2020,27,10.2779,9.3265
+Nol,-,2025,27,12.2375,9.8115
+Rata-rata global,-,2015,27,5.9167,4.6339
+Rata-rata global,-,2016,27,6.4696,4.5784
+Rata-rata global,-,2017,27,8.0287,5.4293
+Rata-rata global,-,2018,27,8.3188,7.5769
+Rata-rata global,-,2019,27,20.7332,19.8483
+Rata-rata global,-,2020,27,10.2763,9.3249
+Rata-rata global,-,2025,27,12.2374,9.8115
+Rata-rata per wilayah,-,2015,27,5.9158,4.633
+Rata-rata per wilayah,-,2016,27,6.4694,4.5775
+Rata-rata per wilayah,-,2017,27,8.0289,5.4297
+Rata-rata per wilayah,-,2018,27,8.3192,7.5774
+Rata-rata per wilayah,-,2019,27,20.7332,19.8483
+Rata-rata per wilayah,-,2020,27,10.2768,9.3255
+Rata-rata per wilayah,-,2025,27,12.2379,9.8117
+Ridge,ENSO saja,2015,27,5.952,4.2404
+Ridge,ENSO saja,2016,27,6.9292,5.0697
+Ridge,ENSO saja,2017,27,7.8903,5.3297
+Ridge,ENSO saja,2018,27,8.3369,7.5946
+Ridge,ENSO saja,2019,27,20.6704,19.7827
+Ridge,ENSO saja,2020,27,10.1427,9.1936
+Ridge,ENSO saja,2025,27,12.2295,9.7715
+Ridge,Iklim lokal,2015,27,5.7809,4.3589
+Ridge,Iklim lokal,2016,27,6.6889,4.8195
+Ridge,Iklim lokal,2017,27,7.8824,5.2827
+Ridge,Iklim lokal,2018,27,8.907,8.1198
+Ridge,Iklim lokal,2019,27,20.9923,20.1236
+Ridge,Iklim lokal,2020,27,11.6795,10.6842
+Ridge,Iklim lokal,2025,27,12.1934,9.7275
+Ridge,Iklim+ENSO,2015,27,6.1128,4.4379
+Ridge,Iklim+ENSO,2016,27,6.4767,4.5351
+Ridge,Iklim+ENSO,2017,27,7.7642,5.2157
+Ridge,Iklim+ENSO,2018,27,8.8622,8.0761
+Ridge,Iklim+ENSO,2019,27,26.0626,25.3857
+Ridge,Iklim+ENSO,2020,27,10.7769,9.8184
+Ridge,Iklim+ENSO,2025,27,12.2065,9.6913
+EBM sederhana,ENSO saja,2015,17,17.533,11.9985
+EBM sederhana,ENSO saja,2016,17,21.8093,18.0383
+EBM sederhana,ENSO saja,2017,17,10.232,8.4096
+EBM sederhana,ENSO saja,2018,17,14.0238,8.2217
+EBM sederhana,ENSO saja,2019,17,11.259,8.9624
+EBM sederhana,ENSO saja,2020,17,12.4116,10.6705
+EBM sederhana,ENSO saja,2021,17,11.1195,9.2857
+EBM sederhana,ENSO saja,2022,13,15.2644,12.4341
+EBM sederhana,ENSO saja,2024,12,13.3576,10.8036
+EBM sederhana,Iklim lokal,2015,17,15.8548,10.6778
+EBM sederhana,Iklim lokal,2016,17,17.3308,12.555
+EBM sederhana,Iklim lokal,2017,17,11.0028,9.1394
+EBM sederhana,Iklim lokal,2018,17,13.6226,8.1724
+EBM sederhana,Iklim lokal,2019,17,10.8281,8.4363
+EBM sederhana,Iklim lokal,2020,17,9.9948,8.5192
+EBM sederhana,Iklim lokal,2021,17,9.2759,7.2623
+EBM sederhana,Iklim lokal,2022,13,10.6786,8.3708
+EBM sederhana,Iklim lokal,2024,12,10.3627,8.0053
+EBM sederhana,Iklim+ENSO,2015,17,15.9634,10.6765
+EBM sederhana,Iklim+ENSO,2016,17,21.3118,17.5318
+EBM sederhana,Iklim+ENSO,2017,17,10.5359,8.7479
+EBM sederhana,Iklim+ENSO,2018,17,13.4868,8.166
+EBM sederhana,Iklim+ENSO,2019,17,11.1736,8.7922
+EBM sederhana,Iklim+ENSO,2020,17,10.8425,9.0697
+EBM sederhana,Iklim+ENSO,2021,17,9.7629,7.3752
+EBM sederhana,Iklim+ENSO,2022,13,12.7033,9.7236
+EBM sederhana,Iklim+ENSO,2024,12,10.816,8.4656
+Median per wilayah,-,2015,17,20.4385,14.9114
+Median per wilayah,-,2016,17,20.0388,15.3196
+Median per wilayah,-,2017,17,10.9079,8.8562
+Median per wilayah,-,2018,17,14.373,8.2767
+Median per wilayah,-,2019,17,11.9397,9.3148
+Median per wilayah,-,2020,17,10.3402,8.8188
+Median per wilayah,-,2021,17,10.8547,8.5589
+Median per wilayah,-,2022,13,13.9976,11.0855
+Median per wilayah,-,2024,12,10.2681,8.0355
+Nol,-,2015,17,18.8919,13.4891
+Nol,-,2016,17,18.9148,14.4051
+Nol,-,2017,17,10.6783,9.0315
+Nol,-,2018,17,13.4495,8.2786
+Nol,-,2019,17,11.9841,9.3871
+Nol,-,2020,17,10.43,8.8074
+Nol,-,2021,17,9.2659,6.9854
+Nol,-,2022,13,14.0454,11.1144
+Nol,-,2024,12,10.5169,8.0842
+Rata-rata global,-,2015,17,18.9099,13.5075
+Rata-rata global,-,2016,17,18.9078,14.396
+Rata-rata global,-,2017,17,10.6709,9.0244
+Rata-rata global,-,2018,17,13.443,8.2833
+Rata-rata global,-,2019,17,11.9937,9.3916
+Rata-rata global,-,2020,17,10.4429,8.82
+Rata-rata global,-,2021,17,9.2667,6.9875
+Rata-rata global,-,2022,13,14.0341,11.1013
+Rata-rata global,-,2024,12,10.5171,8.0823
+Rata-rata per wilayah,-,2015,17,18.8961,13.5055
+Rata-rata per wilayah,-,2016,17,18.9222,14.3982
+Rata-rata per wilayah,-,2017,17,10.7119,9.0588
+Rata-rata per wilayah,-,2018,17,13.4339,8.2539
+Rata-rata per wilayah,-,2019,17,11.9589,9.3652
+Rata-rata per wilayah,-,2020,17,10.435,8.8221
+Rata-rata per wilayah,-,2021,17,9.2822,6.9978
+Rata-rata per wilayah,-,2022,13,14.0466,11.1289
+Rata-rata per wilayah,-,2024,12,10.5175,8.0816
+Ridge,ENSO saja,2015,17,18.5881,13.1729
+Ridge,ENSO saja,2016,17,21.5936,17.777
+Ridge,ENSO saja,2017,17,10.7057,9.0576
+Ridge,ENSO saja,2018,17,13.5222,8.2289
+Ridge,ENSO saja,2019,17,11.9586,9.3748
+Ridge,ENSO saja,2020,17,13.1093,11.4085
+Ridge,ENSO saja,2021,17,9.273,7.0019
+Ridge,ENSO saja,2022,13,13.9818,11.0407
+Ridge,ENSO saja,2024,12,10.5264,8.0292
+Ridge,Iklim lokal,2015,17,16.736,11.234
+Ridge,Iklim lokal,2016,17,18.3199,13.6098
+Ridge,Iklim lokal,2017,17,10.6497,8.8569
+Ridge,Iklim lokal,2018,17,14.6312,9.0527
+Ridge,Iklim lokal,2019,17,11.3439,8.9519
+Ridge,Iklim lokal,2020,17,10.6628,8.9744
+Ridge,Iklim lokal,2021,17,9.2206,6.9859
+Ridge,Iklim lokal,2022,13,11.2824,8.6143
+Ridge,Iklim lokal,2024,12,10.5685,7.8784
+Ridge,Iklim+ENSO,2015,17,22.3299,17.6842
+Ridge,Iklim+ENSO,2016,17,21.9823,18.1547
+Ridge,Iklim+ENSO,2017,17,10.698,9.0283
+Ridge,Iklim+ENSO,2018,17,14.2932,8.5951
+Ridge,Iklim+ENSO,2019,17,11.5425,9.1298
+Ridge,Iklim+ENSO,2020,17,11.1605,9.4866
+Ridge,Iklim+ENSO,2021,17,9.2543,6.9832
+Ridge,Iklim+ENSO,2022,13,13.0813,10.1269
+Ridge,Iklim+ENSO,2024,12,10.5179,7.9583
+EBM sederhana,ENSO saja,2018,20,25.4649,20.4834
+EBM sederhana,ENSO saja,2019,21,15.886,12.1528
+EBM sederhana,ENSO saja,2020,21,27.8642,21.4369
+EBM sederhana,ENSO saja,2021,23,24.4011,16.3725
+EBM sederhana,ENSO saja,2022,23,33.1596,23.0832
+EBM sederhana,ENSO saja,2023,23,33.4925,20.6253
+EBM sederhana,ENSO saja,2024,20,32.6494,20.495
+EBM sederhana,ENSO saja,2025,20,28.2158,21.5744
+EBM sederhana,Iklim lokal,2018,20,24.9962,20.0687
+EBM sederhana,Iklim lokal,2019,21,21.2826,18.1635
+EBM sederhana,Iklim lokal,2020,21,28.8694,22.585
+EBM sederhana,Iklim lokal,2021,23,25.0605,16.4069
+EBM sederhana,Iklim lokal,2022,23,33.1778,22.7797
+EBM sederhana,Iklim lokal,2023,23,34.1485,21.5607
+EBM sederhana,Iklim lokal,2024,20,33.0095,20.8965
+EBM sederhana,Iklim lokal,2025,20,27.5654,21.8952
+EBM sederhana,Iklim+ENSO,2018,20,24.9307,20.0283
+EBM sederhana,Iklim+ENSO,2019,21,19.6268,16.4498
+EBM sederhana,Iklim+ENSO,2020,21,28.592,22.0682
+EBM sederhana,Iklim+ENSO,2021,23,24.3015,17.2968
+EBM sederhana,Iklim+ENSO,2022,23,32.528,24.7114
+EBM sederhana,Iklim+ENSO,2023,23,33.6934,21.1677
+EBM sederhana,Iklim+ENSO,2024,20,32.2909,19.1741
+EBM sederhana,Iklim+ENSO,2025,20,27.7408,21.6087
+Median per wilayah,-,2018,20,25.386,19.9368
+Median per wilayah,-,2019,21,16.4445,12.363
+Median per wilayah,-,2020,21,27.9864,21.0911
+Median per wilayah,-,2021,23,32.6346,20.5669
+Median per wilayah,-,2022,23,28.9802,20.8924
+Median per wilayah,-,2023,23,35.0844,19.4988
+Median per wilayah,-,2024,20,30.2789,18.5298
+Median per wilayah,-,2025,20,28.2816,22.03
+Nol,-,2018,20,25.405,20.4124
+Nol,-,2019,21,15.9074,12.179
+Nol,-,2020,21,28.0687,21.6434
+Nol,-,2021,23,25.1461,16.3613
+Nol,-,2022,23,33.4651,22.64
+Nol,-,2023,23,33.5244,20.5913
+Nol,-,2024,20,32.6391,20.471
+Nol,-,2025,20,28.2594,21.5744
+Rata-rata global,-,2018,20,25.4557,20.4686
+Rata-rata global,-,2019,21,16.0556,12.3561
+Rata-rata global,-,2020,21,27.8562,21.4283
+Rata-rata global,-,2021,23,25.031,16.2656
+Rata-rata global,-,2022,23,33.4592,22.6455
+Rata-rata global,-,2023,23,33.4335,20.7195
+Rata-rata global,-,2024,20,32.7061,20.6243
+Rata-rata global,-,2025,20,28.4524,21.5947
+Rata-rata per wilayah,-,2018,20,25.3626,20.3838
+Rata-rata per wilayah,-,2019,21,16.6065,12.4062
+Rata-rata per wilayah,-,2020,21,28.695,21.9226
+Rata-rata per wilayah,-,2021,23,31.7586,20.1519
+Rata-rata per wilayah,-,2022,23,28.8806,20.9559
+Rata-rata per wilayah,-,2023,23,34.484,19.5331
+Rata-rata per wilayah,-,2024,20,32.5222,20.3414
+Rata-rata per wilayah,-,2025,20,28.2672,21.5687
+Ridge,ENSO saja,2018,20,25.4545,20.4667
+Ridge,ENSO saja,2019,21,15.9613,12.2431
+Ridge,ENSO saja,2020,21,28.3033,21.8685
+Ridge,ENSO saja,2021,23,24.2266,16.8564
+Ridge,ENSO saja,2022,23,33.2818,22.839
+Ridge,ENSO saja,2023,23,34.163,20.9653
+Ridge,ENSO saja,2024,20,32.6619,20.5238
+Ridge,ENSO saja,2025,20,28.1993,21.5744
+Ridge,Iklim lokal,2018,20,25.3878,20.4072
+Ridge,Iklim lokal,2019,21,15.9662,12.2769
+Ridge,Iklim lokal,2020,21,27.8729,21.4582
+Ridge,Iklim lokal,2021,23,24.9963,16.2766
+Ridge,Iklim lokal,2022,23,33.4325,22.6799
+Ridge,Iklim lokal,2023,23,34.2892,21.3604
+Ridge,Iklim lokal,2024,20,32.679,20.6056
+Ridge,Iklim lokal,2025,20,27.7724,21.7598
+Ridge,Iklim+ENSO,2018,20,25.3914,20.4116
+Ridge,Iklim+ENSO,2019,21,15.8911,12.1881
+Ridge,Iklim+ENSO,2020,21,28.306,21.9125
+Ridge,Iklim+ENSO,2021,23,25.9391,21.4104
+Ridge,Iklim+ENSO,2022,23,33.3672,22.7487
+Ridge,Iklim+ENSO,2023,23,34.8312,21.532
+Ridge,Iklim+ENSO,2024,20,32.637,20.5105
+Ridge,Iklim+ENSO,2025,20,27.8989,21.874

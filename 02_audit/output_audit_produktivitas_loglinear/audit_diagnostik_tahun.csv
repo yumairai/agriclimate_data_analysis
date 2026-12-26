@@ -1,0 +1,25 @@
+Komoditas,Tahun,N,Median_Yield,Median_Rasio,Q25_Rasio,Q75_Rasio,Share_Arah,Sumber_Berbeda,Pergeseran_Seragam
+Cabai Rawit,2018,24,84.12,0.937,0.798,1.069,0.58,False,False
+Cabai Rawit,2019,26,89.56,0.958,0.827,1.049,0.58,False,False
+Cabai Rawit,2020,25,96.03,1.073,0.841,1.198,0.64,False,False
+Cabai Rawit,2021,26,106.7,1.015,0.923,1.123,0.58,False,False
+Cabai Rawit,2022,26,102.38,1.041,0.938,1.178,0.58,False,False
+Cabai Rawit,2023,26,99.85,1.002,0.944,1.138,0.5,False,False
+Cabai Rawit,2024,27,75.48,0.968,0.857,1.045,0.63,False,False
+Cabai Rawit,2025,27,117.18,1.003,0.906,1.344,0.52,False,False
+Jagung,2015,24,61.18,0.951,0.805,1.0,0.71,False,False
+Jagung,2016,26,68.07,1.066,1.003,1.131,0.73,False,False
+Jagung,2017,17,68.12,1.011,1.0,1.072,0.53,False,False
+Jagung,2018,18,67.44,1.0,0.945,1.051,,False,False
+Jagung,2019,18,65.04,0.978,0.905,1.017,0.56,False,False
+Jagung,2020,24,61.61,0.943,0.883,1.0,0.67,False,False
+Jagung,2021,23,70.13,1.027,0.934,1.194,0.61,False,False
+Jagung,2022,14,71.97,1.05,0.966,1.099,0.57,False,False
+Jagung,2024,17,70.64,1.024,0.935,1.054,0.59,True,False
+Padi,2015,27,59.76,1.015,1.0,1.032,0.67,False,False
+Padi,2016,27,60.29,1.021,1.0,1.043,0.63,False,False
+Padi,2017,27,58.04,1.0,0.967,1.01,,False,False
+Padi,2018,27,55.45,0.935,0.914,0.977,0.85,False,False
+Padi,2019,27,68.09,1.165,1.117,1.218,1.0,False,True
+Padi,2020,27,54.34,0.922,0.902,0.956,0.93,False,False
+Padi,2025,27,58.12,0.991,0.94,1.019,0.52,True,False

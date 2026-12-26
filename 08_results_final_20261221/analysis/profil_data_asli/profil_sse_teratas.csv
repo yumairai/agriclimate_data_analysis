@@ -1,0 +1,4 @@
+Komoditas,n_baris_uji,n_tahun_uji,Porsi_top1_baris,Porsi_top5_baris,Porsi_top5pct_baris,Porsi_top10pct_baris,Tahun_terbesar,Porsi_tahun_terbesar
+Padi,189,7,0.0497,0.1933,0.3305,0.5004,2019,0.4799
+Jagung,144,9,0.0801,0.3132,0.4362,0.6106,2016,0.2269
+Cabai Rawit,171,8,0.0973,0.3611,0.4721,0.6497,2023,0.187

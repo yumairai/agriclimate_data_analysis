@@ -1,0 +1,37 @@
+Bagian,Item,Nilai,Keterangan
+Iklim,Baris Tahun/Bulan tidak valid dibuang,0,
+Iklim,Duplikat identik dibuang,0,
+ONI,Tanggal tidak terbaca,0,
+ONI,Nilai format rusak -> NaN,0,
+ONI,Kode missing -> NaN,5,
+Validasi iklim,"Hujan di luar [0, 3000] -> NaN",0,
+Validasi iklim,"HariHujan di luar [0, 31] -> NaN",0,
+Validasi iklim,"HujanMax di luar [0, 600] -> NaN",0,
+Validasi iklim,"Suhu di luar [10, 40] -> NaN",0,
+Validasi iklim,"SM di luar [0, 1] -> NaN",0,
+Validasi iklim,"PET di luar [0, 800] -> NaN",0,
+Validasi iklim,"LST di luar [0, 60] -> NaN",0,
+Validasi iklim,"NDVI di luar [-0.2, 1] -> NaN",0,
+Validasi iklim,Cakupan Hujan pada klimatologi,100.0,dipakai
+Validasi iklim,Cakupan HariHujan pada klimatologi,100.0,dipakai
+Validasi iklim,Cakupan HujanMax pada klimatologi,100.0,dipakai
+Validasi iklim,Cakupan Suhu pada klimatologi,100.0,dipakai
+Validasi iklim,Cakupan SM pada klimatologi,100.0,dipakai
+Validasi iklim,Cakupan PET pada klimatologi,100.0,dipakai
+Validasi iklim,Cakupan LST pada klimatologi,0.0,dilewati
+Validasi iklim,Cakupan NDVI pada klimatologi,0.0,dilewati
+Validasi iklim,Wilayah dengan Crop_Frac < 0.05,5,"KOTA BEKASI, KOTA BOGOR, KOTA CIMAHI, KOTA CIREBON, KOTA DEPOK"
+Validasi iklim,r hujan Jul-Nov vs Nino JJASON,-0.637,n=35
+Target,Padi | metode Expected,loglinear_full,
+Target,Padi | baris / anomali terisi / layak,189 / 189 / 189,
+Target,Jagung | metode Expected,loglinear_full,
+Target,Jagung | baris / anomali terisi / layak,243 / 168 / 150,
+Target,Cabai Rawit | metode Expected,loglinear_full,
+Target,Cabai Rawit | baris / anomali terisi / layak,216 / 181 / 181,
+Validasi,Semua pemeriksaan lolos,ya,
+ENSO,Padi | tahun El Nino / Netral / La Nina,1 / 5 / 1,
+ENSO,Jagung | tahun El Nino / Netral / La Nina,1 / 5 / 3,
+ENSO,Cabai Rawit | tahun El Nino / Netral / La Nina,1 / 4 / 3,
+Eksplorasi,Padi | |r| terbesar dalam-tahun,0.242,acuan kebetulan ±0.18
+Eksplorasi,Jagung | |r| terbesar dalam-tahun,0.265,acuan kebetulan ±0.20
+Eksplorasi,Cabai Rawit | |r| terbesar dalam-tahun,0.292,acuan kebetulan ±0.19
