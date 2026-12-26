@@ -1,10 +1,14 @@
 [theme]
 base = "dark"
-primaryColor = "#3459D1"
-backgroundColor = "#0B1120"
-secondaryBackgroundColor = "#151F32"
-textColor = "#F1F5F9"
+primaryColor = "#DBE64C"
+backgroundColor = "#00182F"
+secondaryBackgroundColor = "#082740"
+textColor = "#F6F7ED"
 font = "sans serif"
 
 [browser]
 gatherUsageStats = false
+
+# Tema lain: ubah THEME di utils/style.py ("atlas" / "navy") dan nilai warna di atas.
+# atlas : primary #F4D44D, background #101318, secondary #1B2028, text #F5F5F0
+# navy  : primary #3459D1, background #0B1120, secondary #151F32, text #F1F5F9

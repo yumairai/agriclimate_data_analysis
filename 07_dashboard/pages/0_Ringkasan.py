@@ -2,7 +2,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 from utils import data as D
-from utils.style import (C, KOMODITAS_WARNA, STATUS_WARNA, header, kpi, kartu, insight, kosong, tampil, garis_nol)
+from utils.style import (hero, C, KOMODITAS_WARNA, STATUS_WARNA, header, kpi, kartu, insight, kosong, tampil, garis_nol)
 
 # ASUMSI: D.REAL / D.SAP adalah subfolder relatif terhadap ROOT yang dipakai D.muat. Ubah di sini bila berbeda.
 REAL = getattr(D, "REAL", "real_evaluation/model_v2_filterfix")
@@ -20,11 +20,9 @@ def benar(s):
     return s.astype(str).str.strip().str.lower().isin(["true", "1", "ya", "yes"])
 
 
-st.markdown(
-    '<div class="hero"><div class="tag">AgriClimate Analytics</div>'
-    '<h1>Apakah Data Kita Sudah Cukup?</h1>'
-    '<p>Eksplorasi kecukupan data untuk memahami hubungan El Niño dan produktivitas pangan di Jawa Barat.</p></div>',
-    unsafe_allow_html=True)
+hero("Climate research / West Java", "Apakah Data Kita Sudah Cukup?",
+     "Memahami kecukupan data untuk mengevaluasi hubungan iklim dan produktivitas pangan di Jawa Barat.",
+     "Eksplorasi penelitian", "#alur-penelitian")
 
 utama = D.muat(f"{REAL}/ringkasan_metrik_utama.csv")
 
@@ -41,24 +39,24 @@ else:
     n_mod = utama[cM].nunique() if cM else "–"
     n_komb = len(utama)
     n_sinyal = int(benar(utama[cA]).sum()) if cA else None
-    with k[0]: kpi("Komoditas", n_kom, "padi, jagung, cabai rawit", "biru")
-    with k[1]: kpi("Model dievaluasi", n_mod, "Ridge dan EBM terhadap baseline REF", "biru")
-    with k[2]: kpi("Kombinasi dievaluasi", n_komb, "komoditas × model × set fitur", "abu")
+    with k[0]: kpi("Komoditas", n_kom, "padi, jagung, cabai rawit", "biru", "leaf")
+    with k[1]: kpi("Model dievaluasi", n_mod, "Ridge dan EBM terhadap baseline REF", "biru", "chart-no-axes-combined")
+    with k[2]: kpi("Kombinasi dievaluasi", n_komb, "komoditas × model × set fitur", "abu", "database")
     with k[3]:
         if n_sinyal is None:
             kpi("Berstatus Ada_sinyal", "–", "kolom tidak ditemukan", "abu")
         else:
-            kpi("Berstatus Ada_sinyal", f"{n_sinyal} dari {n_komb}", "tanpa koreksi uji berganda", "kuning" if n_sinyal else "abu")
+            kpi("Berstatus Ada_sinyal", f"{n_sinyal} dari {n_komb}", "tanpa koreksi uji berganda", "kuning" if n_sinyal else "abu", "target")
 
 st.markdown("## Alur penelitian")
-alur = [("1_Kecukupan_Data", "Kecukupan Data", "Seberapa baik data yang tersedia?", ":material/fact_check:"),
-        ("2_Evaluasi_Data_Riil", "Evaluasi Data Riil", "Apakah model mengungguli baseline?", ":material/analytics:"),
-        ("3_Eksperimen_Sintetis", "Eksperimen Sintetis", "Bagaimana jika data lebih baik?", ":material/science:"),
-        ("4_Interpretasi", "Interpretasi", "Pola apa di balik hasil model?", ":material/insights:")]
+alur = [("1_Kecukupan_Data", "Kecukupan Data", "Seberapa baik data yang tersedia?", ":material/fact_check:", "clipboard-check"),
+        ("2_Evaluasi_Data_Riil", "Evaluasi Data Riil", "Apakah model mengungguli baseline?", ":material/analytics:", "chart-no-axes-combined"),
+        ("3_Eksperimen_Sintetis", "Eksperimen Sintetis", "Bagaimana jika data lebih baik?", ":material/science:", "flask-conical"),
+        ("4_Interpretasi", "Interpretasi", "Pola apa di balik hasil model?", ":material/insights:", "lightbulb")]
 cols = st.columns(4)
-for c, (f, nama, desk, ik) in zip(cols, alur):
+for c, (f, nama, desk, ik, lu) in zip(cols, alur):
     with c:
-        kartu(nama, desk)
+        kartu(nama, desk, ikon_nama=lu)
         st.page_link(f"pages/{f}.py", label="Buka halaman", icon=ik)
 
 st.markdown("## Gambaran hasil")
@@ -73,7 +71,7 @@ with kiri:
             fig = go.Figure(go.Bar(x=g["Tahun uji"], y=g["Komoditas"], orientation="h",
                                    marker_color=[KOMODITAS_WARNA.get(x, "#91D5F5") for x in g["Komoditas"]],
                                    text=g["Tahun uji"], textposition="outside"))
-            fig.update_layout(title="Berapa tahun uji yang tersedia per komoditas?", xaxis_title="Jumlah tahun uji LOYO", height=300)
+            fig.update_layout(title="Berapa tahun uji yang tersedia per komoditas?", xaxis_title="Jumlah tahun uji LOYO", height=340)
             tampil(fig, key="r_tahun")
         except Exception:
             kosong("Jumlah tahun uji tidak dapat dihitung dari file yang tersedia.")
