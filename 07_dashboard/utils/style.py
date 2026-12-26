@@ -86,7 +86,11 @@ button[kind="secondary"]:hover, [data-testid="stBaseButton-secondary"]:hover { b
 [data-baseweb="select"] > div:focus-within, [data-baseweb="input"] > div:focus-within { border-color: $aksen !important; box-shadow: 0 0 0 2px rgba(219,230,76,.25) !important; }
 [data-baseweb="tag"], [data-baseweb="tag"] *, [data-testid="stMultiSelect"] [data-baseweb="tag"] span,
 [data-testid="stMultiSelect"] [data-baseweb="tag"] p { color: #00182F !important; font-weight: 600 !important; }
+[data-tag], [data-tag] span, [data-tag] button { color: #00182F !important; font-weight: 600 !important; }
+[data-tag] svg path { stroke: #00182F !important; }
 [data-baseweb="tag"] svg, [data-baseweb="tag"] svg * { fill: #00182F !important; color: #00182F !important; }
+[data-testid="stMultiSelect"] [data-baseweb="select"] :not(input) { color: #00182F !important; }
+[data-testid="stMultiSelect"] [data-baseweb="select"] svg, [data-testid="stMultiSelect"] [data-baseweb="select"] svg * { fill: #00182F !important; }
 button[data-baseweb="tab"] { font-size: 13px; font-weight: 500; color: $teks2; }
 button[data-baseweb="tab"][aria-selected="true"] { color: $aksen; }
 [data-baseweb="tab-highlight"] { background-color: $aksen !important; height: 2px !important; }
